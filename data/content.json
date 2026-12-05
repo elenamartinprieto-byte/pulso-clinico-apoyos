@@ -1,115 +1,79 @@
 {
-  "updated_at": "2026-12-06T07:00:00Z",
+  "updated_at": "2026-12-05T23:39:02Z",
   "stats": {
-    "total": 12,
-    "Evidencia en Fisioterapia": 4,
-    "Grandes Necesidades de Apoyo": 4,
-    "Impresión 3D y Ayudas Técnicas": 4
+    "total": 84,
+    "Evidencia en Fisioterapia": 35,
+    "Grandes Necesidades de Apoyo": 19,
+    "Impresión 3D y Ayudas Técnicas": 30
   },
   "items": [
     {
-      "id": "demo-fisio-01",
-      "title": "State of the Evidence Traffic Lights 2019–2024: Systematic Review of Interventions for Preventing and Treating Children with Cerebral Palsy",
-      "summary": "Actualización de la guía de referencia con semáforo de evidencia en fisioterapia pediátrica y rehabilitación neurológica: entrenamiento orientado a tareas, terapia bimanual, entrenamiento de fuerza progresivo, control postural y manejo multimodal de la espasticidad.",
-      "source": "Current Neurology and Neuroscience Reports · PubMed",
-      "authors": "Novak I, Morgan C, Fahey M, Finch-Edmondson M, Galea C, et al.",
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/32086598/",
+      "id": "dc6b17e60f2a",
+      "title": "Treatment of the Ambulatory Child With Cerebral Palsy: Identifying, Understanding, and Managing Lower Extremity Deformities",
+      "summary": "It is important to provide a comprehensive review of lower extremity deformity in ambulatory children with cerebral palsy, emphasizing a structured and pathomechanically grounded approach to evaluation and management. Cerebral palsy represents a heterogeneous group of disorders arising from injury to the developing brain. Its musculoskeletal consequences…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Tabaie SA, Rajjoub R.",
+      "date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076628/",
       "category": "Evidencia en Fisioterapia",
       "language": "en",
       "type": "cientifico",
-      "tags": ["Revisión sistemática", "Guía clínica", "Acceso abierto"]
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Revisión"
+      ]
     },
     {
-      "id": "demo-fisio-02",
-      "title": "High-Intensity Functional Gait and Balance Training in Children and Adolescents with Cerebral Palsy (GMFCS I–IV): Randomized Controlled Trial",
-      "summary": "Ensayo clínico controlado que evalúa protocolos de entrenamiento funcional intensivo de marcha, transferencias y equilibrio en entornos naturales, mostrando mejoras significativas en la escala GMFM-66 y en la participación cotidiana frente a terapias convencionales de baja intensidad.",
-      "source": "Developmental Medicine & Child Neurology",
-      "authors": "Jackman M, Sakzewski L, Morgan C, Boyd RN, et al.",
-      "date": "2026-11-28",
-      "url": "https://europepmc.org/search?query=%22cerebral+palsy%22+AND+%22physical+therapy%22",
+      "id": "6ade902169b0",
+      "title": "Effects of Dual-Task Training With and Without Backward Walking on Balance, Functional Mobility, and Participation in Ambulatory Children With Spastic Diplegic Cerebral Palsy: A Randomized Controlled Trial",
+      "summary": "Background and purpose Children with cerebral palsy (CP) commonly have impairments in balance, functional mobility, and participation. Whether adding backward walking (BW) to dual-task training (DTT) provides additional benefit is unclear; this study compared DTT alone with DTT + BW. Methods Forty-four children aged 6-12 years with spastic diplegic CP…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Butt A, Pervez M, Nisar A, Batool U, Shakeel E, Wahab F, Tubassam S, Dawood MH.",
+      "date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42967331/",
       "category": "Evidencia en Fisioterapia",
       "language": "en",
       "type": "cientifico",
-      "tags": ["Ensayo clínico", "Movilidad", "GMFCS"]
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Ensayo clínico"
+      ]
     },
     {
-      "id": "demo-fisio-03",
-      "title": "Manejo postural 24 horas y prevención de deformidades musculoesqueléticas en parálisis cerebral con afectación motora severa",
-      "summary": "Síntesis clínica orientada a equipos de fisioterapia sobre programas de control postural en sedestación, bipedestación asistida y decúbito, vigilancia de cadera y coordinación con familias y centros educativos para reducir el dolor y favorecer la función respiratoria.",
-      "source": "Revista de Fisioterapia Neurológica · Divulgación",
-      "authors": "Grupo de Trabajo en Fisioterapia Pediátrica",
-      "date": "2026-11-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cerebral+palsy+postural+management+24+hour",
-      "category": "Evidencia en Fisioterapia",
-      "language": "es",
-      "type": "noticia",
-      "tags": ["Control postural", "GMFCS IV-V", "Práctica clínica"]
-    },
-    {
-      "id": "demo-fisio-04",
-      "title": "Combined Botulinum Toxin-A and Goal-Directed Physiotherapy for Lower Limb Spasticity in Cerebral Palsy: Clinical Outcomes",
-      "summary": "Revisión de resultados funcionales al combinar infiltración de toxina botulínica con programas intensivos de fisioterapia activa orientada a objetivos, destacando la importancia de definir metas medibles con GAS (Goal Attainment Scaling) y seguimiento ortésico.",
-      "source": "Archives of Physical Medicine and Rehabilitation",
-      "authors": "Multicenter Neurorehabilitation Consortium",
-      "date": "2026-11-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cerebral+palsy+botulinum+toxin+goal+directed+physiotherapy",
+      "id": "d918ebca151b",
+      "title": "Associations Between Motor Development and Caregiver-Child Interaction in Early Childhood: A Systematic Review",
+      "summary": "The association between motor development and caregiver-child interaction is central to early development; motor abilities support children's exploration of the environment, and caregiver actions change with the acquisition of new motor milestones. Although empirical studies suggest that interaction may contribute to early motor development, findings have…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Briet RN, Oliveira DS, Borges LB, Silva-Barbosa RN, Santos LHFR, Mendes TB, Shephard E.",
+      "date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108675/",
       "category": "Evidencia en Fisioterapia",
       "language": "en",
       "type": "cientifico",
-      "tags": ["Espasticidad", "Revisión", "Tono muscular"]
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Revisión",
+        "Acceso abierto"
+      ]
     },
     {
-      "id": "demo-apoyo-01",
-      "title": "Microswitch-Aided Programs for People with Profound Intellectual and Multiple Disabilities: Promoting Functional Gestures and Environmental Control",
-      "summary": "Estudio sobre intervenciones con micropulsadores de mínima fuerza y sensores ópticos/de inclinación que permiten a personas con restos funcionales muy reducidos activar estímulos motivadores, música, luz o comunicación básica, reforzando la relación causa-efecto y la autodeterminación.",
-      "source": "Research in Developmental Disabilities · PubMed",
-      "authors": "Lancioni GE, Singh NN, O'Reilly MF, Sigafoos J, et al.",
-      "date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=microswitch+profound+intellectual+multiple+disabilities",
-      "category": "Grandes Necesidades de Apoyo",
+      "id": "2ca090b3b961",
+      "title": "The Role of Posterior Drooling in the Mortality of Youth with Cerebral Palsy: A Retrospective Study",
+      "summary": "Objective This study investigates how posterior drooling impacts the mortality of patients with cerebral palsy (CP) and explores the plausible causal pathways. Study design Retrospective survival study with causal pathway analysis. Setting The study included 410 patients with CP who drool. Demographics were obtained from a prospectively gathered database of…",
+      "source": "PubMed / Europe PMC",
+      "authors": "van den Nieuwenhof DWA, Erasmus CE, van Hulst K, Bekkers S, van den Hoogen FJA.",
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136166/",
+      "category": "Evidencia en Fisioterapia",
       "language": "en",
       "type": "cientifico",
-      "tags": ["Causa-efecto", "Micropulsadores", "Control del entorno"]
-    },
-    {
-      "id": "demo-apoyo-02",
-      "title": "Tecnología de bajo coste y pequeños gestos con gran impacto: proyectos de participación activa en centros ASPACE",
-      "summary": "Guía práctica de oportunidades para implementar entornos responsivos mediante pulsadores adaptados, enchufes inteligentes, juguetes con adaptador de pila y comunicadores sencillos, logrando que personas con grandes necesidades de apoyo inicien acciones significativas con mínima colaboración motora.",
-      "source": "Confederación ASPACE · Innovación y Apoyos",
-      "authors": "Red de Tecnología y CAA",
-      "date": "2026-11-29",
-      "url": "https://aspace.org/",
-      "category": "Grandes Necesidades de Apoyo",
-      "language": "es",
-      "type": "noticia",
-      "tags": ["Grandes apoyos", "Bajo coste", "Motivación"]
-    },
-    {
-      "id": "demo-apoyo-03",
-      "title": "Comunicación Aumentativa y Alternativa (CAA) y acceso por barrido en personas con pluridiscapacidad: evaluación de restos funcionales",
-      "summary": "Criterios prácticos para valorar movimientos voluntarios reproducibles (cabeza, mirada, mano, barbilla o vocalización) y seleccionar el punto de acceso menos fatigante para iniciar comunicación, elección de ocio y control del entorno inmediato.",
-      "source": "CEAPAT · Centro de Referencia Estatal de Autonomía Personal",
-      "authors": "Área de Tecnología de Apoyo y Comunicación",
-      "date": "2026-11-22",
-      "url": "https://ceapat.imserso.es/",
-      "category": "Grandes Necesidades de Apoyo",
-      "language": "es",
-      "type": "noticia",
-      "tags": ["CAA", "Restos funcionales", "Accesibilidad"]
-    },
-    {
-      "id": "demo-apoyo-04",
-      "title": "Switch-Adapted Leisure and Cause-and-Effect Learning in Severe Motor Impairment: Impact on Engagement and Positive Affect",
-      "summary": "Análisis de programas de ocio adaptado y juego accesible mediante tecnología sencilla (relés, pulsadores de baja presión y tableros interactivos), demostrando aumentos sostenidos en atención, iniciativa motora y disfrute en niños y adultos con grandes necesidades de apoyo.",
-      "source": "Assistive Technology Journal",
-      "authors": "International Society for Augmentative and Alternative Communication",
-      "date": "2026-11-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=switch+adapted+leisure+severe+motor+impairment",
-      "category": "Grandes Necesidades de Apoyo",
-      "language": "en",
-      "type": "cientifico",
-      "tags": ["Ocio adaptado", "Aprendizaje", "Causa-efecto"]
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
     },
     {
       "id": "demo-3d-01",
@@ -122,7 +86,339 @@
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "en",
       "type": "recurso_3d",
-      "tags": ["Archivos STL", "Pulsadores 3D", "Diseño abierto"]
+      "tags": [
+        "Archivos STL",
+        "Pulsadores 3D",
+        "Diseño abierto"
+      ]
+    },
+    {
+      "id": "1375da42f364",
+      "title": "Presumed perinatal asphyxia among children with cerebral palsy in rural Malawi: A mixed-methods study",
+      "summary": "Aim To identify and understand factors associated with presumed perinatal asphyxia among children with cerebral palsy (CP) in rural Malawi. Method We used an explanatory sequential mixed-methods study to analyse Malawi CP Register data from Mulanje District to identify patterns of presumed perinatal asphyxia. Given the highest proportion in Traditional…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Katangwe-Chirwa T, Katangwe-Chigamba T, Jahan I, Khan N, Chitedze A, Mallewa M, Badawi N, Khandaker G, Malawi Cerebral…",
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133159/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "demo-apoyo-01",
+      "title": "Microswitch-Aided Programs for People with Profound Intellectual and Multiple Disabilities: Promoting Functional Gestures and Environmental Control",
+      "summary": "Estudio sobre intervenciones con micropulsadores de mínima fuerza y sensores ópticos/de inclinación que permiten a personas con restos funcionales muy reducidos activar estímulos motivadores, música, luz o comunicación básica, reforzando la relación causa-efecto y la autodeterminación.",
+      "source": "Research in Developmental Disabilities · PubMed",
+      "authors": "Lancioni GE, Singh NN, O'Reilly MF, Sigafoos J, et al.",
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=microswitch+profound+intellectual+multiple+disabilities",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "Causa-efecto",
+        "Micropulsadores",
+        "Control del entorno"
+      ]
+    },
+    {
+      "id": "0844f2471aab",
+      "title": "Impresión 3D ayuda a artesanos con discapacidad a completar productos",
+      "summary": "Artículo publicado en 新华网. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "新华网",
+      "authors": "",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1od2JrWTZkWWRYUms5ZXNhMDFFamFiRjFPUlZuQnZ2T0tqN0hBLW12NXRsSWJLQy1yODFtcFpsc0N2N0h3c255ejNObGdiVk5yY1Z6S0VEeTJfQ3JCaW1Jb2lNb1NETzB5dG9rblVmQ2pjeXBFMGRBSUVyeHU?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "369182b4229e",
+      "title": "ASPACE Jaén presenta su Calendario Solidario 2027",
+      "summary": "Artículo publicado en Hora Jaén. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Hora Jaén",
+      "authors": "",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHdBbTJwUktzcm90cmdleEpEbGNGR3pvQUYxaUNsYzBVd3NHbG1kUUVkOGZoWGpnWmJaSFRWQzR1cWFJb1ZhdFdIVC1LbzN3My1fXzVXNldGclNsN05lOUNRLXBmRGpSZFBlYzBHajZzRXdoYy1hVWxucy1FMUtIVmZDWEJ6NzBlTEIxUEIwbC1WR1VnU1BVWmgtYWVJdGRXZXZOcW5wQ213M21RMXh0aUVR?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
+      "id": "492475d96b25",
+      "title": "“Dilo sin voz” gana el VI Concurso de productos de apoyo de bajo coste de la Universidad de Burgos",
+      "summary": "Artículo publicado en Universidad de Burgos. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Universidad de Burgos",
+      "authors": "",
+      "date": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElnNHdsQWJwQ0IxVkc4ZmlzdkZ0UWlMVkRSWHpNTEZnUGFzaWpPclZJSkUyVEl4VnBlUmI3VFVpYTV1Q3NuWDhXZTNwb3hXenNMVnJvRk5QMy1HX01EZlViVHVwcEtyUGQzZVE2eTFFcUZGaVJsU19jVTNrMnRMTFdhX2JQZzJuZ0pBMHFMWDEyUUNXWU5ONEpLTmN1N29EaG05N2Zvc2VTVG5GTGxVakZLX25TZ3lXRkRTaWtJOEI1dw?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "demo-fisio-01",
+      "title": "State of the Evidence Traffic Lights 2019–2024: Systematic Review of Interventions for Preventing and Treating Children with Cerebral Palsy",
+      "summary": "Actualización de la guía de referencia con semáforo de evidencia en fisioterapia pediátrica y rehabilitación neurológica: entrenamiento orientado a tareas, terapia bimanual, entrenamiento de fuerza progresivo, control postural y manejo multimodal de la espasticidad.",
+      "source": "Current Neurology and Neuroscience Reports · PubMed",
+      "authors": "Novak I, Morgan C, Fahey M, Finch-Edmondson M, Galea C, et al.",
+      "date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32086598/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "Revisión sistemática",
+        "Guía clínica",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "861525c80b1b",
+      "title": "Hyperselective Neurectomy in Isolated Elbow Flexor Spasticity",
+      "summary": "Purpose Hyperselective neurectomy (HSN) is an established surgical treatment for focal upper limb spasticity. However, assessment of its independent effect is often confounded by diffuse upper limb involvement and concomitant multilevel procedures. This study evaluated the clinical and functional outcomes of HSN in patients with isolated elbow flexor…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Haroun A, Shafik A, Atef A, Shafik M, Kotb MM.",
+      "date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130541/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "1e77c6af3cb4",
+      "title": "Demographic differences in the documentation of home rescue medication availability among children hospitalized for refractory convulsive status epilepticus",
+      "summary": "Background Prompt treatment of status epilepticus improves outcomes, yet most episodes begin outside the hospital where timely administration depends on the availability of a prescribed rescue medication. We evaluated demographic and clinical factors associated with the absence of a home rescue medication among children at high risk for status epilepticus…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Bichell L, Aldridge C, Anderson A, Appavu B, Arya R, Benedetti GM, Brenton JN, Chapman K, Eschbach K, Farias-Moeller R…",
+      "date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125984/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "781e8738e3c5",
+      "title": "A qualitative study on maternal constraints and preferences for discharge education interventions for premature infants transitioning from the neonatal intensive care unit to home",
+      "summary": "Background Transitional care for premature babies after leaving the neonatal intensive care unit (NICU) primarily aims to improve parental care skills and to build parent-child attachment. Evidence from the previous research suggests that proper post-discharge care may significantly increase the survival rate of infants, particularly in countries with…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Msisiri LS, Masoud NS, Masika GM.",
+      "date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127649/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "33a56fdd8da1",
+      "title": "User Satisfaction with an Instrumented Standing Frame Providing Real-Time Weight-Bearing Feedback: A Controlled One-Arm Feasibility Study in Children with Cerebral Palsy",
+      "summary": "Aims Supported standing is common in non-ambulant children with cerebral palsy (CP), but visual assessment may not reflect actual loading. This study investigated the feasibility of integrating real-time load feedback into routine standing-frame use and changes in user satisfaction compared with usual practice. Methods Twenty children with CP aged 3-17…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Krarup LH, Mätzke Rasmussen H, Skau Pawlowski C, Østergaard Kyed S, Holsgaard-Larsen A.",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118394/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo"
+      ]
+    },
+    {
+      "id": "779ee495f3ed",
+      "title": "Selective Dorsal Rhizotomy in Children with Hereditary Spastic Paraplegia",
+      "summary": "Introduction While selective dorsal rhizotomy (SDR) improves spasticity, the benefit in hereditary spastic paraplegia (HSP) remains unclear. This study describes a single institution's outcomes and experience with SDR in children with HSP. Methods We conducted a retrospective chart review of pediatric patients (≤18 years) with HSP who underwent SDR at…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Stanton AN, Fredricks NS, Price AM, Koutsouras GW, Martin M, Chen H, Lawrence AP, Martin EN, Naftel RP.",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130388/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "0b7c404a8a43",
+      "title": "Reliability and Validity of Gait Analysis Using Mechanography in Pediatric Patients with CP",
+      "summary": "Objectives To determine the reliability and construct validity of the mechanographic gait analysis (Leonardo Mechanograph®-Gangway) in pediatric cerebral palsy (CP) patients compared to standardized clinical tests for the evaluation of the gross motor skills (GMFM-66, 1MWT, 6MWT). Methods Retrospective study of 846 CP patients (GMFCS I-III, mean age 7.5…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Bougadaki A, Duran I, Schoenau E, Martakis K.",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114987/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "d779c265cd20",
+      "title": "Instrumented lower limb phantom with 3D printed soft sensor to measure forces applied by a soft exosuit",
+      "summary": "Background Development of physical rehabilitation devices, such as exoskeletons and exosuits, can be a tedious process involving multiple iterations of testing prototype designs on humans. The impact of the device on the human body, for example in terms of increased joint forces, is hard to measure and quantify at the design stage. This study develops an…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Bottin-Noonan J, Alici G, Sreenivasa M.",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120326/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "d9d8ded7c39c",
+      "title": "Co-Development of a Shared Decision-Making Training Anchored in an Interprofessional Approach in Physical Rehabilitation: A Research and Development Study",
+      "summary": "Rationale Training opportunities to refine interprofessional shared decision-making (SDM) are rare. Clinical decisions often involve uncertainty, which is challenging to address in training. In health professions, particularly in the field of physical rehabilitation, interdisciplinarity requires understanding and articulating each discipline's contribution…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Deschênes MF, Dyer JO, Anglade C, Dollé S, Akremi H, Rochette A.",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116687/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "67fac1e891bf",
+      "title": "Así son los nuevos exoesqueletos pediátricos de Andalucía para la rehabilitación de menores",
+      "summary": "Artículo publicado en Gaceta Médica. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Gaceta Médica",
+      "authors": "",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSGszQU5kWnNWdF80WVZpV2JUWGVtT2RTckY2dkMybU11bGJWalMxNlMwSVhURWJoSVZlUGlrb2l2QkpmYndobkthVDBZaGVlRnVvalJhRGl6eDl3bEV1UWtCMTh1RXVQeU1EQ054aHhQWmQyc0RYa1Zpc1lSM0tlNGFqMHdkNVI0aVgxdGhWTFJxcTRfRjJLdEs2TjNOV1E?oc=5",
+      "category": "Evidencia en Fisioterapia",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Divulgación",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "eda60af672b6",
+      "title": "Andalucía trata ya a cinco menores con exoesqueletos pediátricos y ampliará la terapia a niños con parálisis cerebral en 2027",
+      "summary": "Artículo publicado en Servimedia. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Servimedia",
+      "authors": "",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVXo1NDNZYXBLdTlvUDN1SUFwVEF6UlJvaVNJYzBlX0lpVi1YVEZFdVFpa2RYbC15YUZ1U09lWXAyZnJJcDRSanV2aEUza09aM2dYenhqY1FZT3dfUTZMVHZyYXZFaEFrZTBJV2Z6cF9heHpKQkw4ZE00MUNjQWNjdDBweVFPbHUtbl92OWJnNlJxZ1Q0TnlCbnZtVTdZbnVIaWJYX3VyMjJYVWFxT3MxdlJPbXJZSm9uTVhsbWRKYnFNOUFFdm8tbEI4MkdfTjNwQzlHaW5YVG9zbW15S09SbU5nQlZZUQ?oc=5",
+      "category": "Evidencia en Fisioterapia",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Divulgación",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "5803725bdac2",
+      "title": "Andalucía ampliará en 2027 los exoesqueletos pediátricos a niños con parálisis cerebral",
+      "summary": "Artículo publicado en ABC. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "ABC",
+      "authors": "",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd05XM2J0RTVFZUY3R3RLTm05M25nOVlHdlRXcnNtTVg5TmxHbDlUWHNVNThHY3R0UmF4U2p2VVdVaVc3NHdIMTdKREdxMTZESXJicDROR1FTb0YtbW1WSHdjcWJaaGpqYlpNdDF1dEhZamlXN2JpQjlESjJva1gyUThkdXZRcFFtQVFBaHBqZC1TeHByS3dfdmtITWNLVzh5VGJOTi0wRVJ1M09JLU13ZmVzTFgyckJ2T25aa0FXTdIBxAFBVV95cUxPaThqcEFjX3Rac1JfMFJ6ZDY5UG5lbkx3QzlMSnQ1QUhwVWJCT1R1dDN1d1pqaFQtWWVvUUUtUmoyQnpVcXZVQmhuSF9NSERDTXQ5ZnVjS1BYejlWQXdmZ2Z0SlNFNWgxejZseEwyMzlPRHJJbFFYWEFzMkk5NXNCXzJlcnZ4VmVHaG8tQ1YtbkJxT2UzT2ZyOE94RVFoQWhodjIya2lVUmpaTHJ3ZllfeXVnU0VxZ0VJcDBLRUhOVXBGaWZt?oc=5",
+      "category": "Evidencia en Fisioterapia",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Divulgación",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "7641d8f0323c",
+      "title": "\"They're always gonna see the chair and they're always gonna see my skin\": Exploring experiences of intersectional stigma and resilience among Black Americans with disabilities",
+      "summary": "Purpose/objective Black/African American people with disabilities (Black PWD) disproportionately experience poor physical and mental health outcomes due to compounding socioeconomic challenges and stigma-related stressors. Intersectionality posits that such magnified health inequities may be in part driven by experiences shaped by both racism and ableism…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Wang K, Mitchell C, Heck L, Whang J, Mananah M, Bowleg L, Jackson SD.",
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111953/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo"
+      ]
+    },
+    {
+      "id": "demo-apoyo-02",
+      "title": "Tecnología de bajo coste y pequeños gestos con gran impacto: proyectos de participación activa en centros ASPACE",
+      "summary": "Guía práctica de oportunidades para implementar entornos responsivos mediante pulsadores adaptados, enchufes inteligentes, juguetes con adaptador de pila y comunicadores sencillos, logrando que personas con grandes necesidades de apoyo inicien acciones significativas con mínima colaboración motora.",
+      "source": "Confederación ASPACE · Innovación y Apoyos",
+      "authors": "Red de Tecnología y CAA",
+      "date": "2026-11-29",
+      "url": "https://aspace.org/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Bajo coste",
+        "Motivación"
+      ]
+    },
+    {
+      "id": "demo-fisio-02",
+      "title": "High-Intensity Functional Gait and Balance Training in Children and Adolescents with Cerebral Palsy (GMFCS I–IV): Randomized Controlled Trial",
+      "summary": "Ensayo clínico controlado que evalúa protocolos de entrenamiento funcional intensivo de marcha, transferencias y equilibrio en entornos naturales, mostrando mejoras significativas en la escala GMFM-66 y en la participación cotidiana frente a terapias convencionales de baja intensidad.",
+      "source": "Developmental Medicine & Child Neurology",
+      "authors": "Jackman M, Sakzewski L, Morgan C, Boyd RN, et al.",
+      "date": "2026-11-28",
+      "url": "https://europepmc.org/search?query=%22cerebral+palsy%22+AND+%22physical+therapy%22",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "Ensayo clínico",
+        "Movilidad",
+        "GMFCS"
+      ]
     },
     {
       "id": "demo-3d-02",
@@ -135,7 +431,111 @@
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "es",
       "type": "recurso_3d",
-      "tags": ["Alimentación", "Keyguards", "Nivel intermedio"]
+      "tags": [
+        "Alimentación",
+        "Keyguards",
+        "Nivel intermedio"
+      ]
+    },
+    {
+      "id": "54e55d7b8327",
+      "title": "Self-perceived device fault and community follow-up among assistive technology users in Japan: a cross-sectional analytic survey",
+      "summary": "Objective To describe device-specific use and follow-up and examine associations with self-perceived device fault in a municipal sample. Design Cross-sectional analytic survey. Subjects 62 community-dwelling users of assistive devices provided through a Japanese municipal disability-welfare system. Methods Device-specific outcomes used valid item-level…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Sawa K, Hirano M, Katoh M, Arai S, Imamura S, Bonkohara S, Hiiragi Y, Yamanoguchi M, Tsutsui S.",
+      "date": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43081807/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "demo-fisio-03",
+      "title": "Manejo postural 24 horas y prevención de deformidades musculoesqueléticas en parálisis cerebral con afectación motora severa",
+      "summary": "Síntesis clínica orientada a equipos de fisioterapia sobre programas de control postural en sedestación, bipedestación asistida y decúbito, vigilancia de cadera y coordinación con familias y centros educativos para reducir el dolor y favorecer la función respiratoria.",
+      "source": "Revista de Fisioterapia Neurológica · Divulgación",
+      "authors": "Grupo de Trabajo en Fisioterapia Pediátrica",
+      "date": "2026-11-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cerebral+palsy+postural+management+24+hour",
+      "category": "Evidencia en Fisioterapia",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Control postural",
+        "GMFCS IV-V",
+        "Práctica clínica"
+      ]
+    },
+    {
+      "id": "5a84c0ed4b4a",
+      "title": "Fellowship Bible Church to Give Away More Than 150 Switch-Adapted Toys",
+      "summary": "Artículo publicado en The Manila Times. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "The Manila Times",
+      "authors": "",
+      "date": "2026-11-24",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdTVJRWd3RG1oVUUxTjFRbzVLa1VSQnhBWEYyZzhuT2xyY1RyNWc2VjN3ZTV6UTJ0UnN6UFJ3Yjg1WUk2UjNubThfM1c2YUxoMldUSmJaNWhGVEtVMXRPWHlRbzVpT19rLUI1TFhzZ2ZtUUlTem9JOHpqU0tOMTRhQkczbW5idW05LVRCQ1ZPanl3aFAyaDIzaWE0VTFZU1EzTFhqMDVCTmZYNll0ckhEaHFTVi1tcDQtUnFRbWpVY1VhdjVCelpmdFZUS0JmTDF3ZzBuREd3dG1oZGFM0gHiAUFVX3lxTE14dWg3U2tEaWlMZlJtNzhncGFyTVFrQnllbUYwVHBibkJ3bWp4QkdDcGk2U0tHLTA4VEQxWTRWMlUzVkp2Q0lzUjdJRWRmUVVodHVTWnVzdi1keW9VS0JCV2EwM04ydUE2d21Oa2hXMk03cl85WWcyczJFbXdaVGU1S1l5X3ppalBkQzFpc3FYWmNwU2RvZ1RRV3FTOWpBU3g0WGZaWnVWSW81YU45ZTF1Z2VOMnBheEpIVkl2dzN0X0ZpcWhPMkxDZm9EQ1VWN3lnUUdQMGdCQTViLVE4MFJNMkE?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
+    },
+    {
+      "id": "ab71ab4ce8fa",
+      "title": "Living R3D acerca la impresión 3D al alumnado con discapacidad del Colegio de Educación Especial Cambrils",
+      "summary": "Artículo publicado en Universidad Pontificia Comillas. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Universidad Pontificia Comillas",
+      "authors": "",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORjhtU1FlQnBOeW9RbVF3QzJJR0NYajZpQmFOWTJ6NnZod1E1cE9ESFAyVk5oYTRIWGtfOXlVa0drSDdwWUJwOTgtS2tqd1NWU0hkaTdBcldrZVZpY25JV1QyMWtKTFA2Zk5RODNGU0lUSjZORmlENjdPZEY0bkFCa3VhbFRCZG50d1Btdk1PTXUxVUpLWHo3Rjc2R2JCNTREUnZaZ1hBdExpd1B3ZXF0OEJOU3dfcTFvaHpoak94bmtfb1VqLUpqSG1HckV4aE5DWnV2Smhnbw?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "aa29c916a364",
+      "title": "Exploring social determinants of health and quality of life among individuals with functional limitations in low income communities in the United States",
+      "summary": "Purpose Adults with limitations in activities of daily living (ADLs) in low-income communities face elevated risk for poor quality of life (QOL), yet most quality-of-life research using the WHOQOL-BREF has been conducted in general or non-U.S. Populations This study examined associations between social determinants of health (SDOH) and QOL among adults with…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Kim W, Suzuki R, Lim Y, Gasser B, Parker S, Meade MA.",
+      "date": "2026-11-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43068430/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "demo-apoyo-03",
+      "title": "Comunicación Aumentativa y Alternativa (CAA) y acceso por barrido en personas con pluridiscapacidad: evaluación de restos funcionales",
+      "summary": "Criterios prácticos para valorar movimientos voluntarios reproducibles (cabeza, mirada, mano, barbilla o vocalización) y seleccionar el punto de acceso menos fatigante para iniciar comunicación, elección de ocio y control del entorno inmediato.",
+      "source": "CEAPAT · Centro de Referencia Estatal de Autonomía Personal",
+      "authors": "Área de Tecnología de Apoyo y Comunicación",
+      "date": "2026-11-22",
+      "url": "https://ceapat.imserso.es/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "CAA",
+        "Restos funcionales",
+        "Accesibilidad"
+      ]
     },
     {
       "id": "demo-3d-03",
@@ -148,7 +548,111 @@
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "en",
       "type": "recurso_3d",
-      "tags": ["Codiseño clínico", "Impresión 3D", "Evidencia"]
+      "tags": [
+        "Codiseño clínico",
+        "Impresión 3D",
+        "Evidencia"
+      ]
+    },
+    {
+      "id": "demo-fisio-04",
+      "title": "Combined Botulinum Toxin-A and Goal-Directed Physiotherapy for Lower Limb Spasticity in Cerebral Palsy: Clinical Outcomes",
+      "summary": "Revisión de resultados funcionales al combinar infiltración de toxina botulínica con programas intensivos de fisioterapia activa orientada a objetivos, destacando la importancia de definir metas medibles con GAS (Goal Attainment Scaling) y seguimiento ortésico.",
+      "source": "Archives of Physical Medicine and Rehabilitation",
+      "authors": "Multicenter Neurorehabilitation Consortium",
+      "date": "2026-11-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cerebral+palsy+botulinum+toxin+goal+directed+physiotherapy",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "Espasticidad",
+        "Revisión",
+        "Tono muscular"
+      ]
+    },
+    {
+      "id": "ecb6f45043e8",
+      "title": "Aspace Badajoz pone en marcha una vivienda domótica para facilitar la vida independiente",
+      "summary": "Artículo publicado en Canal Extremadura. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Canal Extremadura",
+      "authors": "",
+      "date": "2026-11-18",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYnlmUDNjMExub1MtYUh3N1J5WHhXSlN5czhrTjJGWTZmRFU5NFhjaUpFMFJObjNYYWN4eG9TVzVPc3FMcTF1NDRsZ2xNNjJybDZHZXVwVWRlUXFEdXVOSi0wV1lpTHUwblNnckswVU1tVF9OVDB3ZFpkaGJZTDd2cFBxVWhkLWpUdHFLcV9zU0ZXMVhFT3NBQXl0TTloa013OENVenJrZUUzam9XZzFfUDhwVUtuTllaTFNiOWdiTFo2S1JXdVE2ag?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
+      "id": "demo-apoyo-04",
+      "title": "Switch-Adapted Leisure and Cause-and-Effect Learning in Severe Motor Impairment: Impact on Engagement and Positive Affect",
+      "summary": "Análisis de programas de ocio adaptado y juego accesible mediante tecnología sencilla (relés, pulsadores de baja presión y tableros interactivos), demostrando aumentos sostenidos en atención, iniciativa motora y disfrute en niños y adultos con grandes necesidades de apoyo.",
+      "source": "Assistive Technology Journal",
+      "authors": "International Society for Augmentative and Alternative Communication",
+      "date": "2026-11-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=switch+adapted+leisure+severe+motor+impairment",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "Ocio adaptado",
+        "Aprendizaje",
+        "Causa-efecto"
+      ]
+    },
+    {
+      "id": "be3ec7025eb8",
+      "title": "Music Education, Emotional Well-Being, and Social Participation Among Adolescents in Special Education Settings: A Scoping Review",
+      "summary": "Background/Objectives: Music education can provide a meaningful educational context for promoting the well-being, participation, and development of students enrolled in special education schools. This study analyzes the available evidence on the contributions of music education to the emotional well-being, social participation, autonomy, communication, and…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Hernández-Dionis P, Díaz-Rodríguez P, González-Afonso MC, Pérez-Jorge D.",
+      "date": "2026-11-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43089723/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Revisión",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "faef1231c939",
+      "title": "Gala de humor solidaria por José, un niño valenciano con parálisis cerebral y autismo: \"Su terapia es muy costosa\"",
+      "summary": "Artículo publicado en Telecinco. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Telecinco",
+      "authors": "",
+      "date": "2026-11-14",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQWtldlhZMzY3UEVzQ3JvSGdKalluUndKZHg2NzN1SFJjWElSb3dxVWZ0VlFRcmVZU0Z6MjlZQzl1UFZicEVfcklZdTE3bGpqb3RmaXZFM0haLWRDajQzQW44NEQxYVFVb21OeFJRSS1ScUh6SE5IZkdJNXB2dXhyX0ljWVpfclNjLWY4U2o5UnlsSUl1U1dEWUJuZVVJTGhrbndLVDA3d2pmM0xRTGI2WkJYbmFfNlRhVTBadEpWYVVWQXFRSkxidC1DSkloNjRtYlUwUFlUcw?oc=5",
+      "category": "Evidencia en Fisioterapia",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Divulgación",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "7ad9d87d3202",
+      "title": "‘Any little help will do’: U of A students develop 3D-printed assistive devices",
+      "summary": "Artículo publicado en CTV News. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "CTV News",
+      "authors": "",
+      "date": "2026-11-12",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1VCMjBjRnoyXzkxelpXR3owMHJORGFsNnVzQjFiYTlwVlo5ejM4ejIyc2w1TnlSSDlDdE9NQUZQbFNMbE5kSC1FRmlnaGtLTGVkdXRXU2s1RExrS0dSSTBkWG01OFZQT3Q4U2RXUGtEaVQ5ek5QOEc0QjZma1lBTnoydmRQYkdjYnFBb084aTRrRUhLR292ZEtkc0VKclVCX096MmRCMzNleXFOalNpZF9YcUh1bHg2?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
     },
     {
       "id": "demo-3d-04",
@@ -161,7 +665,738 @@
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "es",
       "type": "recurso_3d",
-      "tags": ["Posicionamiento", "Juguetes adaptados", "Bajo coste"]
+      "tags": [
+        "Posicionamiento",
+        "Juguetes adaptados",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "9cbaed803e76",
+      "title": "Infraslow Activity in Hybrid Brain-Computer Interfaces: Signals, Derived Measures, and Validity Conditions for Wearable State Characterization",
+      "summary": "Hybrid brain-computer interfaces (hBCIs) combine EEG with optical and peripheral channels and are increasingly worn outside the laboratory for passive state characterization. Activity below 0.5 Hz is largely excluded from such systems, though brain-body coupling is reported to occur there. This review asks what can be rigorously measured in that range. Some…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Lehmann B, Medvedev AV.",
+      "date": "2026-11-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43088063/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Revisión",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "49b6c995e349",
+      "title": "PROTOCOL: Interventions for Rehabilitation to Improve Self-Management in Disabling Conditions: An Overview of Systematic Reviews",
+      "summary": "Background Rehabilitation should enable people with health conditions to look after their own health beyond supervised care; however, self-management evidence is fragmented across conditions, interventions and outcomes. Objectives To synthesise and map evidence on the effectiveness of interventions for rehabilitation versus inactive controls on…",
+      "source": "PubMed / Europe PMC",
+      "authors": "De Marco M, Piazzini M, Del Vicario ML, AlHeresh R, Wieland LS, Cramer H, Alhanbali S, Roy R, Virgili G, Negrini S…",
+      "date": "2026-11-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43075027/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Revisión",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "a0be04987132",
+      "title": "Implementation of home-based Digital Rehabilitation in sub-Saharan Africa: a scoping review",
+      "summary": "Background The need for rehabilitation in sub-Saharan Africa is largely unmet due to challenges such as limited access to rehabilitation, lack of healthcare professionals, high costs, challenging geographical distance and poor health infrastructure. Home-based Digital Rehabilitation may offer an opportunity to overcome some challenges. However, little is…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Arntz A, Vuori M, Oltman R, Handgraaf M, Weber F, Ngwakongnwi E, Ames M, Tawa N, Mumbi C, Jokinen K, Tumusiime D…",
+      "date": "2026-11-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42995597/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada",
+        "Revisión",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "c4896f99217c",
+      "title": "Adherence System Usability Patient Experience and Psychosocial Impact in Robot Assisted Gait Neurorehabilitation A Cross Sectional Study",
+      "summary": "BackgroundAttendance, usability and rehabilitation experience may relate to perceived psychosocial impact in robotic neurorehabilitation.ObjectiveTo examine these associations in adults receiving robot-assisted gait neurorehabilitation, including diagnosis-adjusted and exploratory indirect associations.MethodsThis single-center observational study included…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Ketenci PG, Kaya BB.",
+      "date": "2026-11-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42974753/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo"
+      ]
+    },
+    {
+      "id": "f519d6b19fe9",
+      "title": "Lifetime Assistance launches 3D-printed assistive device business",
+      "summary": "Artículo publicado en Rochester Business Journal. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Rochester Business Journal",
+      "authors": "",
+      "date": "2026-11-02",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS2QwUXRkQng2RmZtc0xBM3NXWmxWYnR0RzJ4NS1ZOENRam1nSDBFSjRTbGpqbzhFN2lWbENReEtXRDNmQW01SWFEUFV5QzdIUFBoZWJmQmhzOHRCYnl0UWVfdVZXSThxMUVLWm9OWFlIdkVaSXZtOHFpX0FQTmtHeWwwYnhEbURpNy1NX1NQLTF4ajI1TjA1ZXRtOA?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
+    },
+    {
+      "id": "8405f35e96b2",
+      "title": "Lower Urinary Tract Symptoms in Adult Males With Intellectual and Developmental Disabilities: A Primary Care Approach to Diagnostic Precision and Accessible Care",
+      "summary": "Adult males with intellectual and developmental disabilities (IDD) are living longer and increasingly develop age-related urologic conditions. Lower urinary tract symptoms (LUTS) may be under-recognized in this population because of communication differences, diagnostic overshadowing, caregiver-dependent toileting, constipation, polypharmacy, and barriers…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Amontree A, Olberding C, Jacob R.",
+      "date": "2026-11-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122147/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "cd090b4cd893",
+      "title": "Letter of Thanks for UEG Week 2026 Reviewers",
+      "summary": "Publicación científica indexada en Europe PMC / PubMed. Tipo: Abstract.",
+      "source": "PubMed / Europe PMC",
+      "authors": "",
+      "date": "2026-11-01",
+      "url": "https://europepmc.org/article/PMC/PMC13817277",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "913645f2553b",
+      "title": "From Functional Nanomaterials to Trustworthy Wearable Sensing Systems: A Cross-Layer Review of Bioelectronic Interfaces, Wireless and Power Integration, Artificial Intelligence Inference/Interpretation, and Human-Centred Validation",
+      "summary": "Material-level sensitivity or conductivity alone does not determine whether a wearable sensor produces trustworthy data. The signal must survive body coupling, packaging, wireless transfer, power constraints, and algorithmic interpretation. This cross-layer critical review examines six connected evidence streams: functional nanomaterial platforms, epidermal…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Choi H, Suvindran N, Lotfi Neyestanak M, Wang YC, Hu M, Yang G, Servati P.",
+      "date": "2026-10-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43029677/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada",
+        "Revisión",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "0efe3cd0ffbf",
+      "title": "Digitally Assisted Training System for Home-Based Scoliosis Therapy: Proof-of-Concept and Technical Verification Study",
+      "summary": "Background Schroth therapy is one of the conservative methods used to treat scoliosis. It includes not only therapeutic exercises in physiotherapy facilities but also concepts for independent training at home. Consistent and correct performance of this training has a major impact on the success of the therapy. However, without guidance and supervision by a…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Günther F, Hunger S, Werner M, Landerer N, Heyde CE, Drossel WG.",
+      "date": "2026-10-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42955054/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "999db7f501ae",
+      "title": "Un total de 40 jóvenes con discapacidad se formarán en impresión 3D, IA y reparación de equipos con INSERTA Innovación",
+      "summary": "Artículo publicado en Europa Press. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Europa Press",
+      "authors": "",
+      "date": "2026-10-26",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYklqRDBNN1l2RWdHcFFWd0lUa1pacWlKZTR0a1FEVWRpRVZXdEw5U19KdzNfMXRBRDNNbGE5em1xaDdNQ3FBSkdjNEJOcXYtYTJlTG56S01tZEY3ZW93MnU1NWwzMVp3emhxcUpDS19pQVpOSXlwdHFXRmtFWVJzaDJsaG5VcWMyOHRnckV6QlVReXpSeTZqVzZWVWNaYnQwQlUyc0NhRE1HQzlfbFhiZHV1eHNia3o0aGd5aUE3dUEtaXJEam52TjF5OFdnQVFWeVN3cDZKMVRaQlFFaDZBbHp0bU9ZZkRKWllvQ25jbHRNWFN6bF9vLQ?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "96a5c55cb737",
+      "title": "Exploring Canadian rehabilitation professionals' perceptions about 3D printing: a qualitative study",
+      "summary": "Purpose Three-dimensional (3D) printing technology has been promoted as a means to offer customised aids and improved access to medical devices; however, there is limited understanding of rehabilitation professionals' thoughts regarding its adoption into practice in Canada. Therefore, we conducted a study to investigate the perceptions of rehabilitation…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Alkhudair M, Borisoff J, Miller WC, Mortenson WB.",
+      "date": "2026-10-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42905605/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada"
+      ]
+    },
+    {
+      "id": "633e910800f6",
+      "title": "From Trauma to Innovation: A Comparative History of Limb Amputation and Prosthetics in Humans and Ungulates from Historical and Zooarchaeological Perspectives",
+      "summary": "Amputation and prosthetics represent vital themes in the history of medicine and zooarchaeology, reflecting the boundaries of therapeutic capabilities and evolving human-animal relationships. This study provides a comprehensive, comparative historical analysis of limb amputation procedures, surgical tools, haemostasis, and prosthetic rehabilitation in both…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Siuta J, Plichta E, Pasicka E.",
+      "date": "2026-10-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42939209/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada",
+        "Revisión",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "0010fe048a6c",
+      "title": "Health Care Transitions from Pediatric to Adult Rehabilitation Among Individuals with Cerebral Palsy: Addressing Physical and Mental Health Needs",
+      "summary": "Cerebral palsy is increasingly recognized as a lifelong condition. Young adulthood, a key transitional period, often accompanies elevated risk for mental health problems. These risks are often compounded by complex health needs and fragmented adult-serving health care services, further complicated by ableism in the clinical setting and psychosocial…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Sarmiento CA, Petranovich CL, Stutzbach J, Appel A, Konkoly M, Clark J, Prokup J, Gannotti M, Hurvitz EA.",
+      "date": "2026-10-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025920/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Revisión"
+      ]
+    },
+    {
+      "id": "a0b21aceb700",
+      "title": "ESICM LIVES 2026",
+      "summary": "Publicación científica indexada en Europe PMC / PubMed. Tipo: Conference Proceedings, abstract.",
+      "source": "PubMed / Europe PMC",
+      "authors": "",
+      "date": "2026-10-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855639/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "3e4f45656c82",
+      "title": "La Fisioterapia frente a la parálisis cerebral",
+      "summary": "Artículo publicado en Diario Sanitario. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Diario Sanitario",
+      "authors": "",
+      "date": "2026-10-06",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeHUzUzFpSWxsRmtSNE1RVUZFdnQwMGxkbTdmZTJpZmFvVjJReFVjWDdqRURrTTAxbGVjdWNudVljTk5JdU1TSUZ6RWNkZ1A0Um9kdXpJb3ZBNHFQdTM0dDcwTlBhdjlHblJOZklrVWNsX3JsZkZNc0xndWliX3VXWg?oc=5",
+      "category": "Evidencia en Fisioterapia",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Divulgación",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "9ffe8df087d2",
+      "title": "Día Mundial de la Parálisis Cerebral: la fisioterapia que se convierte en juego para impulsar el desarrollo infantil",
+      "summary": "Artículo publicado en Cadena SER. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Cadena SER",
+      "authors": "",
+      "date": "2026-10-06",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWVN0VEh1aEp0NUpqeTBUV1dqWU1rV1ZxNnZURjV1bDNEZlc2QWRndjZTN2tGR1BSRVZJeFQ1SlBNRGFaanBPb2JRVkRRejZJR0Z5VW1kMGZjRmNmeHpDY0ROcDdGN19zSFA2bnE1Zk13TnVXaVhoZmU5SHA4eGdCYlRtYU4taEFEZ2Z0NENSTk1LZy1OZE53ZHhrYlN4MnhXTlRHdVdFcnhrdDRURUw2M3pRbkcxNHNFd3FncWFpb0pyTU1nNUt4aGFpdG5FS3JKNmNWbkt4ZWhHTFNFLW9sSWVuV3h1amVhMWJKV3A1b0VydmxBU2ZFRUFHMTZ4RUIwVTlsQVI0dDhWeVhtUGJDT3FUY9IBpwJBVV95cUxOdjd2NDV0S2c3VlY2QXhjV0k3dHFOWU1MbmxXRmxEaXNWXzRyUzgyU3FPbmRmUlRmS1czZGNwSmF0akszR2dRTnJSdW1qTVExVG1wcWdMRzh5emdmQkpIZ0d5aVRyWE9sQkhST0dRZlY3MW43VktQcEJjZmFOUzlGMm1BWmluY2hUbm5lUnVRYWY5VEIyclMwa1JqNWdDdkxhcXZLanpIcGt1ZU5yaEhWQ0JESmR1eEQzbWxidGRPbnZvY3NkdEx1eGNBTWlwSUtfamRwLWdPeXNVMGstT0FJSDB6RkpQdHN2SXI5dnYwMy1NMjduNE1YV2stcHRaYi1KVzFzVl82ZHNYelFHU0c4aWM4dUhvcnhpMDQ0Mk50NjBraEhyZWkw?oc=5",
+      "category": "Evidencia en Fisioterapia",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Divulgación",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "1a9fc227cafd",
+      "title": "Prótesis a medida y más accesibles: la iniciativa basada en la impresión 3D para mejorar la autonomía de las personas con discapacidad",
+      "summary": "Artículo publicado en Vozpopuli. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Vozpopuli",
+      "authors": "",
+      "date": "2026-10-04",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVHppSS1rbnZFemdXT3JYaWxuRkRiT2hMLUEzX2hjenJjcjU4T05BVUNWdFdodXZ6c0w1M1JWcnBZN1JwWl9jYUZrenBHbkZ5RHIybzRLbDVqbURvT2hWd0hqRXVPeGlZa2lLOG5hd1RXQXowbXdDNzlDRURVM1ZTT2YzZzQ3Sng0Xy0wcUt5eGVNaFR4ZklGcnplYjFqMTVWYVFjemJmTURaZXlGSWJ1bG9YZi1OU1ZDbFBEY2hEYVF1bG1pSlZUVVE3bGc2Z1lNTjRRSGY3NTdxWG1MUjdvSEVSdHZpRjdveXZaMlVCOTNlb0MyNEtiTjc3czAxWWtJSFhybdIBigJBVV95cUxNa3hrYk9oa3FLWDdNLTNJYUxocm1LYWd2T1lSUHNFUnRwa3JXM0FCUEtQV2pXUnlTVE9mWTM2bENydnVINWZ6YVF1SllseVMxNjRpNl9zcUJoeTFUVndxY2E3dF9Xbk9DcVkwMTh6UkdwNXpsbHFpWjdGS0o3M3ExS1N1Zm4tcVZuVmhLRTk4ZWR4UHdsOFllOWFfdjJEOHhXTWdDMmhmckNwNkZyMGxnNkJHRmRVT2dlNjZwZmctMDlOdkxjSUdqS0pNT0FPNGs1MU5SUGZtSzFKUGlGQ1FSbHczUm5ZanVsWUl1SWJWODNHWmFseXVPNXNnakRPMm5MNmRIX1pYb0FHdw?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "0858dc094f14",
+      "title": "Bambu Lab & 7 Accessibility Organizations Launch Design Challenge for 3D Printed Assistive Devices",
+      "summary": "Artículo publicado en 3DPrint.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "3DPrint.com",
+      "authors": "",
+      "date": "2026-10-04",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcUtDa2hRSmVDWnEzMWlLWUZ1ZDFCdXdidzNGWFVaMWRjdWZVMnBJRXFXWC1OQzhOc0RPMktNTGxnbnBnby1OVW5teWtna2k1aVVGcXBKSTJVM1ozTEtGZE01V0pSR21CWFc2ekhSaFd2bjgzZjhacC1Pc19NdGFkRW9LRklJNFc3YzNqcnB0RVotLTI4eGtieThOeWVORkM5Z2V5X0dtZ1N4STlmWmp6S2VIblFPZmo0Q1VIMzBZaXdvZ9IBxwFBVV95cUxOejd5bjhIcXRUVFBaWmpKUzlWRnh3MGMweFBFWC1nTkdIR1NIM1NValYwRFRZZy1mRHB0WVoybVBZdVlxOTJKSms4aUpqVkxtV3RHeVlUc2RJRVVLRjl5SUVIS0w3cTh1MEtVVGFCejNRZk9tOFZITnBrQVJGTWR6VURzc1M5aWpEZ3VTb3NSRlRIVW1NbzZIb3RWNmFwRkhybTFrVWpWYWNWbWVsdGtqUkNwcVMwajlpNF9heVpOUWl5eHA2LTJn?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
+    },
+    {
+      "id": "5c0779b6b02f",
+      "title": "How resistive ankle exoskeleton training affects walking outcomes in cerebral palsy",
+      "summary": "Background Improving walking ability is a central goal in the clinical management of cerebral palsy (CP). The objective of this study was to assess how gait training with a resistive ankle exoskeleton affects walking performance in individuals with CP. Methods Sixteen ambulatory individuals (GMFCS levels I-III) with CP between the ages of 8 and 21 completed…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Lerner ZF, Traines JA, Sutoris GR, Browning RC, Jayaraman A.",
+      "date": "2026-10-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42833157/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "8d6ca5ba0807",
+      "title": "A De Novo ATP1A3 p.Arg995His Variant in a Patient With an Adult-Onset Primary Lateral Sclerosis-Like Syndrome",
+      "summary": "Pathogenic variants in ATP1A3 are classically associated with alternating hemiplegia of childhood, CAPOS syndrome, and rapid-onset dystonia-parkinsonism. However, the phenotypic spectrum of ATP1A3-related disease has expanded considerably in recent years, including atypical presentations with spasticity and hereditary spastic paraplegia-like phenotypes. We…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Hernandez-Vitorique P, García de Burgos M, Campos Villegas A, Gómez Heredia MJ, Carbonell Corvillo P.",
+      "date": "2026-10-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42823832/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "536be8b8a9ae",
+      "title": "Confederación Aspace lanza su campaña '#CuidarSinRenunciar' de la mano de ILUNION Comunicación Social",
+      "summary": "Artículo publicado en Servimedia. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Servimedia",
+      "authors": "",
+      "date": "2026-09-30",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSnJiZU1HcVQtZVNSSDhmVzlENVJnWHdzN2U0Y3J1SVp4aFVvLUhnWWRIdHNKbkNJbDhIbWx4U0FMdHItdkh2N2dxWG03a2Y2NTF2RmxPLV9XLWJhclcwTmJ3WDlYOTd2RE55cXI3V2VkYThLNFJ4VnlMZGxuVVZVOW5xWFY3TGNRMzg3RUxmaHVSN1Q4dUFPUVBFM3psUlVUdHZuVEhza3NFV19wWGVDSWpiOFBfMjJ5cVlINzd1eUFNLUFEWTlmaHMwZm8?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
+      "id": "a351ab2c1040",
+      "title": "Makers Making Change and Bambu Lab launch global assistive technology 3D printing challenge",
+      "summary": "Artículo publicado en 3D Printing Industry. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "3D Printing Industry",
+      "authors": "",
+      "date": "2026-09-28",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOWFUN1AxSVZaRS1pT0JuSkJuQmNFR0xPdUVmOGpNbGJnSHhBYldETk1tLWxFOXAwU1lFVHpEc1YxeGFfUS1VNVVCbGNXSzRqa2gzMm9oQU5JZF9PMGUweHZfSG9SM20xZWRQeGhOX2JyTURaZ0V6TkFsWWtab2I5MnozZ1RiUDBha0F5ODFXSElzeFVCY3hJSGQ0M3RkTS1qeGFIaW1LMU5DV1ZEN2lfZDkwTkFMY1F5QnRldXFFTnhHYVNXaTY1NjkxVklIaUFS?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
+    },
+    {
+      "id": "1f1238b15506",
+      "title": "Early neurobehavior and general movements in high-risk preterm infants: Interrelationships and associations with medical and social factors",
+      "summary": "Objective To investigate 1) relationships between medical and sociodemographic factors and neurobehavior and general movement scores during the writhing period, and 2) relationships between the General Movement Assessment (GMA), Hammersmith Neonatal Neurological Evaluation (HNNE), and NICU Network Neurobehavioral Scale (NNNS) at term-equivalent age. Study…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Liszka L, Nguyen T, Ibraham C, Pineda R.",
+      "date": "2026-09-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42815055/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "e8e8cd39e532",
+      "title": "Dissecting the dissection laboratory: Elements for designing a human anatomy laboratory: The Human Anatomy and Physiology Society (HAPS)-Anatomical Donor Stewardship (ADS) Committee, Lab Resources Subcommittee",
+      "summary": "The human anatomy dissection laboratory is a critical component of anatomical and medical education. Development, maintenance, and stocking of these laboratory spaces have unique demands, with all of the challenges in running a laboratory with Biosafety Laboratory Level 2 (BSL-2) classification, housing a large volume of tissues saturated with volatile…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Robinson RE, Breckling A, Edwards DN, Geske N, Gharaibeh B, Leeper BJ, Ostwald M, Schilling M, Severt B, Stevens K…",
+      "date": "2026-09-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42748009/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada",
+        "Revisión",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "615031b4bf03",
+      "title": "Early motor behavior reflects neurologic involvement in infants with congenital heart disease",
+      "summary": "Background Infants with congenital heart disease (CHD) demonstrate early differences in brain development and are at increased likelihood for neurodevelopmental delays. Spontaneous motor behavior reflects early neurologic function but remains poorly characterized in CHD. Objective To compare spontaneous motor behavior between infants with CHD and typically…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Peyton C, Boswell L, Crean AM, Hahn E, Hill J, Mann I, O'Connor A, Stein K, Vogel C, deRegnier RA.",
+      "date": "2026-09-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42743620/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "f835e1aa8d2e",
+      "title": "Adaptaciones de bajo coste facilitan a las personas con discapacidad jugar, escribir y utilizar la tecnología",
+      "summary": "Artículo publicado en Titularísimos. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Titularísimos",
+      "authors": "",
+      "date": "2026-09-11",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHN5VjBfTjVPWUpGX19sR2hxMF9EYUZYV1dMTElpc2t3S0VGcVZONlpHaFJuQ1N6bURVc1JQRVRXd0hIbVlQOGY0SHdxd1Y2dnhLbjBQRGlEMUE1U25jNU1zZk12YXJBRlJKR2JEeWx3UHZPaUZqY0EwTVVvSGFGS3VtejdKSmxZNTFNTTJoUVgwQ0RRUlN4WFNoUG92WnMyQks0S3V4TElBUTVI?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "242b76976fca",
+      "title": "Aspace convierte la fotografía en una herramienta de autonomía en la exposición “Junto a ti”",
+      "summary": "Artículo publicado en Aragón Digital. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Aragón Digital",
+      "authors": "",
+      "date": "2026-09-09",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdm9mT1hOOXZOUTQ5NG1iSjIxYzk4RS1YODZ3SWIyaEZSV29wTXJMOWc2NWYtMVU3MlVRNXVDOFVfS29pSnhJbGRscUdaLUdnZmRpcmZuaVFBVmhnYnNoaDZfV1p1T0wtV0RXVDRNZUtWZnlrWHBHZlE0QWxHTW1aMW93V3dBQ2k5QkZXZEFYbDc1ZGZjLWxCbFB1TjZWcHdLWm9CeWZxRW84a0ZNbm9lSDZ0Vkl6amVHRHloTVdxSU1nMjVsNGxtOEdJX1ZBVm9HRDdwMU1QYXQ3RGPSAeABQVVfeXFMTjFUWVpBQS1pcGlReHdJM0N3WVJqaHlfLTNodDFNX3U0TlViN19GcmRWS3pCaWZVNXk0UjFNc2hfMjF6MjhFdFFQVzR3NWU1NW1rSXZyUjU1enlSTWluM0x2MWdVdU1reGU3cTh3OFlXYW5kcm0yMEwzaHNtRV9nVEQ4SFU5SGMtY0NQaGpBdTlYNmRSWUNOWEFlUTkxUE1pZVpkLVJjWjFHWlZ3ZndyMWo4RlhCbnl6cksyRUVRYWZ0WGNmd2FfbXFxSlYxcW1sTUExaGIySjh3UVQwandTUmw?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
+      "id": "e4b823d1c0c2",
+      "title": "Aspace Huesca inicia el curso con 34 escolares en su centro de educación especial",
+      "summary": "Artículo publicado en El Diario de Huesca. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Diario de Huesca",
+      "authors": "",
+      "date": "2026-09-08",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVU9RNHozdWxXd3ItMG1Ea3h3eU5jaE82VmJ2RjE1ZUIxN0stdERrY0VzejNZV1dIN3RlQWZveUlIOVBJWkRLYk9rOGw5SWhpcWRGdWZoRFN2OHpFRGxPclZ1TEpwOG15cW5QRThUU3dmeTUxQ3pJM24zNk43VTd5YTJRa294OXNrdkdaUERiRW5tenpzXzFOWHg5ZjdLS3RxaFZDQkNfNzF1TFFSVVZpbTY2VU5QVFFSWjVmYmJRa0VPQWdSYjlYT2xIUWhSSEE?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
+      "id": "489d2e781a18",
+      "title": "Revisiting the Original Narakas Classification of Brachial Plexus Birth Injuries",
+      "summary": "Purpose Accurate classification of brachial plexus birth injury (BPBI) is critical for predicting outcomes and guiding early intervention. In 1987, Narakas introduced the first widely adopted system. Over time, misquotations and reinterpretations have obscured the work, conflating group definitions, exaggerating recovery rates, and misrepresenting…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Robbins V, Zhu S, Zlotolow DA, Meisel E, Koehler SM.",
+      "date": "2026-09-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42741263/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "3204e6c25976",
+      "title": "Aspace celebra que el nuevo reglamento de accesibilidad cognitiva reconozca la comunicación aumentativa y alternativa",
+      "summary": "Artículo publicado en 20 Minutos. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "20 Minutos",
+      "authors": "",
+      "date": "2026-09-03",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcU5KQ3NuZkZRdkFUODZXQTNHbk8zaU51S3dkZjk1dWFHeUs5WUZsbHhhTndJNVlMUmx0V2tQeEdSVkdpbnZOR29UclJVM0VNVWtudTR0NUtBOHJHQ2ttcTBkaGZ2MjQtcEpvOHRLT0tRMGlZVTlMR2ZaTjMyOFV4bzNteFpTbEh1cGxwcmtCVUQ2WmV0b1Zjdmg1N0hUZVNBWHhrT182S0ZGNkFDVGFRNTd4ZFd6QmNOTWlNRGduTDJzd1lLT0JXbk9FRUp4RllFRVJ6bm16alhmZHh2dmF6a0hiM2JLUEsyOVE?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
+      "id": "adf15c034baf",
+      "title": "Effects of Lokomat-based robotic-assisted gait training and physical therapy on gait quality in children with cerebral palsy: A severity-stratified analysis",
+      "summary": "Background Robotic-assisted gait training (RAGT) is increasingly used in paediatric rehabilitation to promote intensive walking practice in children with cerebral palsy (CP). However, evidence regarding its effectiveness on gait quality remains limited. Research question This retrospective observational study aims to: i) assess the effects of Lokomat-based…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Donno L, Cimolin V, Francia C, Molteni L, Andreoni G, Galli M, Piccinini L.",
+      "date": "2026-08-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42679504/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "503130dbb1e8",
+      "title": "Engineering Independence: Assistive Devices for an Assist Device-Enabling Single-Handed Left Ventricular Assist Device Self-Management",
+      "summary": "Publicación científica indexada en Europe PMC / PubMed. Tipo: Journal Article.",
+      "source": "PubMed / Europe PMC",
+      "authors": "Volis I, Yoffe S, Artzy-Schnirman A, Alagem N, Moshe I, Sabra O, Abbo AR, Elad B, Caspi O.",
+      "date": "2026-08-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42641084/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada"
+      ]
+    },
+    {
+      "id": "b8b825f263b4",
+      "title": "EEG-FM-Compass: progress, benchmarking and future directions for EEG foundation models",
+      "summary": "Electroencephalography (EEG) foundation models (FMs) have recently emerged as a promising paradigm for brain-computer interfaces, aiming to learn transferable neural representations from large-scale heterogeneous recordings. Despite rapid progress, a fair and comprehensive comparison of existing EEG FMs is still lacking, owing to inconsistent pre-training…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Liu D, Chen Y, Chen Z, Cui Z, Wen Y, An J, Luo J, Wu D.",
+      "date": "2026-08-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116121/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Revisión",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "b7ee95ac6166",
+      "title": "USM crea ayudas técnicas con impresión 3D para personas con discapacidad",
+      "summary": "Artículo publicado en Portal Metropolitano. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Portal Metropolitano",
+      "authors": "",
+      "date": "2026-07-29",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMU5yc1A5dnR3ZkMxWlJwNW4yX1BSQkpWZ3VLZWdUdG01ZkpmRHZ5ZWNhZjNGV1RjOHFldXNMYmVzZkRIX01mQkhoX0xDdDk0Q3dPY2s2Y1JBY1JQelNIU0hfUHU4bnY1RURfNEJGekE0TERVRnFzTUhrSlRybFdEcGVVejF3cThHT0hWRlJrN0YzTkJMTUxLWk0yZnJsMHV0eko1ZHpnZw?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "a11403a75c59",
+      "title": "El Living Lab Living R3D inicia la formación del Colegio Cambrils para impulsar el diseño de productos de apoyo con impresión 3D en las aulas",
+      "summary": "Artículo publicado en Universidad Pontificia Comillas. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Universidad Pontificia Comillas",
+      "authors": "",
+      "date": "2026-07-03",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVDFjdmoxd25Yc0VvcHlWN0pfdmgwUEZKbnZ0MDMyRnFJRDZja2YtZWZpaFBoVm1nc3pUUUZld3FGSUFhV0laYnNOc2ZPNEVLcVRheXFMTEw2S0RDOHoxOHVhU1ljVkc2eDVDZFpDdHhodlI3dmRQUXJndGV5T2lINnJZM0UzcF82d0FpMW9rMFpLVGd3TUF3WGtPLWNTUUgtYXV2QTg5QXJqSUVraGt1bGRGcHY4MW01MktHUWthZ0ZsYWlzWHFQVHktNXoxQXZTc0JLdXpiUWM3TFpYUmNuMHhmM0ZzM29wMTY1eUQ4RHRkUWtrYjRwZloyd2l3X1FBT1UwWUxTQQ?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "79910ba6cdcc",
+      "title": "The biomechanical effects of 3D-printed ankle-foot orthosis in individuals with unilateral foot drop",
+      "summary": "Thermoplastic ankle-foot orthotics (AFOs) effectively manage foot drop but are time-intensive to fabricate, while 3D printing offers a faster, customizable alternative with promising early results. However, broader adoption requires further clinical evidence on biomechanical efficacy and user satisfaction, particularly for novel 3D-printed AFOs. This study…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Rayothee P, Niamsang W, Manupibul U, Apidech H, Setthasiriwuti N, Prajakrattanakit T, Anantawate T, Moongkoonkumsao P…",
+      "date": "2026-06-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42335199/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada"
+      ]
+    },
+    {
+      "id": "ee7ec238a829",
+      "title": "Transition to adulthood: Perspectives from young people with cerebral palsy, parents, and health professionals",
+      "summary": "Aim This descriptive qualitative study explored the transition to adulthood for young people with cerebral palsy (CP), gathering perspectives from young people, parents, and health professionals. Method Twenty-one semi-structured interviews were conducted with young people with CP aged 16 to 22 years, and their parents, and 27 interviews were conducted with…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Fortune J, Ryan JM, Walsh A, Walsh M, Kerr C, Kroll T, Lavelle G, Owens M, Hensey O, Norris M.",
+      "date": "2026-06-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42277597/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "dd1844fe3dc9",
+      "title": "From jar openers to key grippers, devices designed by UF students help people with disabilities",
+      "summary": "Artículo publicado en University of Florida. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "University of Florida",
+      "authors": "",
+      "date": "2026-04-20",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzSDd2Wm15eElNeEZSNm1ESWpGc3dkMldKeG9uT1hXbE1iTW12ZDUxN29QbDRaU1pqRDltX3ByNUJra0R3LWFtV0lHUjNNQm42MFpvYU1aTnBfejQ?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
+    },
+    {
+      "id": "3e6974014af8",
+      "title": "Personas con parálisis cerebral de Aspace realizan un estudio de la accesibilidad de Sada",
+      "summary": "Artículo publicado en La Voz de Galicia. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "La Voz de Galicia",
+      "authors": "",
+      "date": "2026-03-09",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOC1wR2FlMEszUVh1OU1wX0k4bjdSNTdXX3hUNmdlTE9ET0lCX3piMUQyR3oyOXA1a3ZleDQwS1FHeUJoMFNuZ0xoNUNoWnhYMnpVNFZmbV9fSGFaZTZwQjhZMFNNdUFpd2g1bGpqTFpZRGhsUzhzZnVwYnBCcnlZV01nTkozWHNhblUwZXctTU5TNnZQXzZyOVQzNlFvSnlON1UzLVRDcTdyVHVmSllHY05oR00zYUlZcjdNclNsaVpIMUpIZldkRGJLRTJiWl9tOWI2T1VSN1YwaEgtekZDMmxaVnLSAYACQVVfeXFMUEVuTW1jSXVQN2VpQ3dsQm85d1dYY25TQ3FiM3gzQnVqNEdNWnoweW9yMTg0SnJmR25Oak9YMWU5eVNfQVo3cm5CNGZCbWY1MC1EemgtN09MeW9WekhMeElKbDNLMzQ3XzRPZGt5NUowNUh1eXl4RVdwa1dXWjZiTlBVMmJEQi1PM2g2aHZFcm9hVHNUM05MU2lnUmFiZElfNElCbDZKOGl3MC11YkJvbnY4XzdpZVo0Smowc0ZzZjVkQzVLWXotVTJvNlFEeUxJLVNUdFlDRkRvc0VWR00zUTRLMWM0aEUzb010bm5nYnhOeVNMcG5zTWhzYzNKSksxbg?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
+      "id": "f748e0054082",
+      "title": "How adults with cerebral palsy successfully confront and cope with ableism: a peer-led research project",
+      "summary": "Purpose This study focused on how adults with cerebral palsy successfully confronted ableism during encounters with others and successfully coped with ableism in general. Methods Adults with cerebral palsy led this critical participatory action research project, in which ten adults with cerebral palsy shared their experiences (via an online survey or…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Gaskin CJ, Brown AD, Harris S, Birnie A, Vargas C, O'Keefe F, Dew A, Dorfan D, Munzel F, Strugnell C, Fogarty M…",
+      "date": "2026-01-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41543245/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Acceso abierto"
+      ]
+    },
+    {
+      "id": "85275b5ecab2",
+      "title": "'I don’t like to be limited': Sask. man using 3D printing to help disabled people navigate everyday tasks",
+      "summary": "Artículo publicado en CBC. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "CBC",
+      "authors": "",
+      "date": "2025-10-20",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSVl6bEdPVTk5R3I4QzNWbmtYVWxySGVBdkswSGRMUTdfWFZLTDRaV3lPUzNoWkwwd3FCeENwTmdzRHdiZGYzRENlbGdFcWVKVmNlM1pleHduYXhRRWdPdmlEQU9ZSExoT1FyYnZXWTBXNzBDZUhKaXFsaFNaNk1FSTRzRENMMXUxcllZYl82T2JFUXZadkpkZmpB?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
+    },
+    {
+      "id": "f5b62aac761d",
+      "title": "3D-Printed Guide for Thumb Carpometacarpal Prosthesis in Low Bone Stock",
+      "summary": "Background Thumb carpometacarpal (CMC) joint arthritis is a common and limiting condition of the hand in the elderly population. This can often lead to Z-deformity and compromised grip strength. While prosthetic arthroplasty has improved treatment outcomes, patients with low bone stock still present technical challenges. Standard techniques may risk poor…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Matiotti-Neto M, Ruggiero GM.",
+      "date": "2025-10-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42788169/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada"
+      ]
+    },
+    {
+      "id": "9c0eba745b6d",
+      "title": "Development and Preliminary Efficacy Trial of DIVERSE: A Curriculum for Job Coaches, Employers, and Family Members Supporting Autistic Individuals and People with Intellectual and Developmental Disabilities in the Workplace",
+      "summary": "Background Individuals with intellectual and developmental disabilities (I/DD), including autistic individuals, face challenges in securing and maintaining competitive employment. To fill this gap, the research team developed and conducted a pilot prospective cohort trial of a training curriculum for job coaches, employers, and family members to increase…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Zhao JL, Woo SM, VanDaalen RA, Hsiao YJE, Karsting H, Zhen C, Ashworth J, Barnwell V, Brooks J, Candreva IA, Dixon S…",
+      "date": "2025-05-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067879/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo"
+      ]
+    },
+    {
+      "id": "71e5b3a238f4",
+      "title": "Makers Making Change helps people with disabilities using 3D printing technology",
+      "summary": "Artículo publicado en Edmonton Journal. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Edmonton Journal",
+      "authors": "",
+      "date": "2023-02-26",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSl9JNEVKWEJ4TmF5NGg4WDFSdXljZEVTcXRVRnlZWTlxTUthRWoxel9tZGVVXzA2TVNJUldRRGpFZXhqc0o5Wkg0UDFlNU1Ga2ltMjN6T25oSm10Z1lXMmxKSEJFYkJZNzlsUVU3ZHFCYU4zWk5RV1d1T2dzRWxmOFY4WDJOWU5fZmVGSlpjd0F4SVJwVl8tWm9CYnk0cEpxTVVNZ2Y0YnRHTGhaWHhoYzNFYVRjWXFBbldXUjdvOXRUUQ?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
     }
   ]
 }
