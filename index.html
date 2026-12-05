@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulso Clínico · Fisioterapia en Parálisis Cerebral, Grandes Apoyos e Impresión 3D</title>
+  <meta
+    name="description"
+    content="Portal personal autoactualizable de evidencias científicas en fisioterapia en parálisis cerebral, atención a grandes necesidades de apoyo e impresión 3D aplicada a ayudas técnicas."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="brand-eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Actualización diaria automática</span>
+        </div>
+        <h1 class="site-title">Pulso Clínico &amp; Apoyos</h1>
+        <p class="site-subtitle">
+          Evidencia en fisioterapia en parálisis cerebral, atención a personas con grandes necesidades de apoyo e impresión 3D / tecnología de bajo coste.
+        </p>
+      </div>
+
+      <div class="header-actions">
+        <div class="status-pills" aria-label="Estado del portal">
+          <div class="status-pill" id="last-updated-pill" title="Última actualización automática de datos">
+            <span class="status-icon" aria-hidden="true">🕒</span>
+            <span id="last-updated-text">Cargando fecha…</span>
+          </div>
+          <div class="status-pill status-pill--ai" id="ai-status-pill" aria-live="polite">
+            <span class="status-icon" aria-hidden="true">✨</span>
+            <span id="ai-status-text">Comprobando IA local…</span>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-pressed="false"
+          aria-label="Cambiar entre modo claro y modo oscuro"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label" id="theme-label">Modo oscuro</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container main-content">
+    <!-- Barra de controles: categorías, búsqueda, filtros y favoritos -->
+    <section class="controls-panel" aria-label="Filtros y búsqueda">
+      <nav class="category-tabs" role="tablist" aria-label="Categorías principales">
+        <button
+          type="button"
+          class="tab-btn is-active"
+          role="tab"
+          aria-selected="true"
+          data-category="Todas"
+        >
+          <span>Todas</span>
+          <span class="tab-count" data-count-for="Todas">0</span>
+        </button>
+        <button
+          type="button"
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-category="Evidencia en Fisioterapia"
+        >
+          <span>Evidencia en Fisioterapia</span>
+          <span class="tab-count" data-count-for="Evidencia en Fisioterapia">0</span>
+        </button>
+        <button
+          type="button"
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-category="Grandes Necesidades de Apoyo"
+        >
+          <span>Grandes Necesidades de Apoyo</span>
+          <span class="tab-count" data-count-for="Grandes Necesidades de Apoyo">0</span>
+        </button>
+        <button
+          type="button"
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-category="Impresión 3D y Ayudas Técnicas"
+        >
+          <span>Impresión 3D y Ayudas Técnicas</span>
+          <span class="tab-count" data-count-for="Impresión 3D y Ayudas Técnicas">0</span>
+        </button>
+      </nav>
+
+      <div class="search-and-filters">
+        <div class="search-box">
+          <label for="search-input" class="sr-only">Buscar artículos, estudios o recursos</label>
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Buscar por palabra clave (ej. espasticidad, pulsador, STL, CAA, postura…)"
+            autocomplete="off"
+          />
+          <button
+            type="button"
+            id="clear-search-btn"
+            class="clear-search-btn"
+            aria-label="Limpiar búsqueda"
+            hidden
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="secondary-filters">
+          <label class="select-wrap">
+            <span class="sr-only">Filtrar por tipo de recurso</span>
+            <select id="type-filter" aria-label="Tipo de recurso">
+              <option value="todos">Todos los tipos</option>
+              <option value="cientifico">Artículo científico</option>
+              <option value="noticia">Noticia / Divulgación</option>
+              <option value="recurso_3d">Recurso 3D / Diseño abierto</option>
+            </select>
+          </label>
+
+          <label class="select-wrap">
+            <span class="sr-only">Filtrar por idioma</span>
+            <select id="lang-filter" aria-label="Idioma">
+              <option value="todos">ES + EN</option>
+              <option value="es">Solo Español</option>
+              <option value="en">Solo Inglés</option>
+            </select>
+          </label>
+
+          <button
+            type="button"
+            id="favorites-toggle"
+            class="favorites-filter-btn"
+            aria-pressed="false"
+          >
+            <span aria-hidden="true">★</span>
+            <span>Favoritos</span>
+            <span class="fav-count" id="fav-count">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Aviso amable opcional si el navegador no soporta Gemini Nano -->
+      <div class="ai-banner" id="ai-fallback-banner" hidden>
+        <p>
+          <strong>Nota sobre IA local (Gemini Nano):</strong>
+          Tu navegador actual no tiene activada la IA local integrada de Chrome. La web funciona al 100 % y puedes usar el enlace <em>«Traducir fuente»</em> en los artículos en inglés, o activar Gemini Nano en Google Chrome de escritorio para generar resúmenes clínicos en español directamente en tu dispositivo.
+        </p>
+        <button type="button" class="ai-banner-close" id="ai-banner-close" aria-label="Cerrar aviso">
+          Entendido
+        </button>
+      </div>
+    </section>
+
+    <!-- Resumen de resultados -->
+    <div class="results-meta" aria-live="polite">
+      <p id="results-summary">Cargando contenidos…</p>
+      <button type="button" id="reset-filters-btn" class="link-btn" hidden>
+        Restablecer filtros
+      </button>
+    </div>
+
+    <!-- Rejilla de tarjetas -->
+    <section id="cards-grid" class="cards-grid" aria-label="Listado de artículos y recursos">
+      <!-- Renderizado dinámico desde app.js -->
+    </section>
+
+    <!-- Estado vacío -->
+    <section id="empty-state" class="empty-state" hidden aria-live="polite">
+      <div class="empty-icon" aria-hidden="true">📚</div>
+      <h2 id="empty-title">No hay resultados con estos filtros</h2>
+      <p id="empty-description">
+        Prueba con otra palabra clave, cambia la categoría o desactiva el filtro de favoritos.
+      </p>
+      <button type="button" class="btn-primary" id="empty-reset-btn">
+        Ver todos los contenidos
+      </button>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>
+        <strong>Pulso Clínico &amp; Apoyos</strong> · Recopilación automática desde fuentes públicas abiertas (PubMed / Europe PMC, divulgación clínica y comunidad de impresión 3D / ayudas técnicas).
+      </p>
+      <p class="footer-note">
+        Los favoritos y la preferencia de tema se guardan solo en tu navegador. Los resúmenes con Gemini Nano se procesan localmente sin enviar datos a terceros.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
