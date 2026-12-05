@@ -25,12 +25,17 @@
   --accent-3d: #b55836;
   --accent-3d-bg: #faece6;
 
+  --accent-ia: #6b46a8;
+  --accent-ia-bg: #f1ebfb;
+
   --type-sci-bg: #eef2ff;
   --type-sci-text: #37438a;
   --type-news-bg: #f3f0e8;
   --type-news-text: #5f533a;
   --type-3d-bg: #fdf0e6;
   --type-3d-text: #9a4524;
+  --type-ia-bg: #f1ebfb;
+  --type-ia-text: #5b3a94;
 
   --star-active: #d98a16;
   --ai-bg: #f4f1fb;
@@ -72,12 +77,17 @@
   --accent-3d: #ec9674;
   --accent-3d-bg: rgba(236, 150, 116, 0.16);
 
+  --accent-ia: #c19ef7;
+  --accent-ia-bg: rgba(193, 158, 247, 0.16);
+
   --type-sci-bg: rgba(138, 158, 240, 0.16);
   --type-sci-text: #b7c6ff;
   --type-news-bg: rgba(212, 195, 160, 0.14);
   --type-news-text: #dfd2b6;
   --type-3d-bg: rgba(236, 150, 116, 0.16);
   --type-3d-text: #f3b196;
+  --type-ia-bg: rgba(193, 158, 247, 0.16);
+  --type-ia-text: #d6befc;
 
   --star-active: #f0b247;
   --ai-bg: rgba(138, 112, 219, 0.14);
@@ -561,6 +571,11 @@ body {
   color: var(--accent-3d);
 }
 
+.badge--cat-ia {
+  background: var(--accent-ia-bg);
+  color: var(--accent-ia);
+}
+
 .badge--type-cientifico {
   background: var(--type-sci-bg);
   color: var(--type-sci-text);
@@ -574,6 +589,11 @@ body {
 .badge--type-recurso_3d {
   background: var(--type-3d-bg);
   color: var(--type-3d-text);
+}
+
+.badge--type-guia_ia {
+  background: var(--type-ia-bg);
+  color: var(--type-ia-text);
 }
 
 .badge--lang {

@@ -11,6 +11,7 @@
     cientifico: "Artículo científico",
     noticia: "Noticia / Divulgación",
     recurso_3d: "Recurso 3D / Diseño abierto",
+    guia_ia: "Guía / Caso práctico IA",
   };
 
   const state = {
@@ -267,8 +268,9 @@
       const session = await lmApi.create({
         systemPrompt:
           "Eres un asistente especializado en fisioterapia neurológica en parálisis cerebral, " +
-          "atención a personas con grandes necesidades de apoyo e impresión 3D aplicada a ayudas técnicas. " +
-          "Responde siempre en español claro, tono profesional de nivel clínico/técnico intermedio y en máximo 4 líneas prácticas.",
+          "atención a personas con grandes necesidades de apoyo, impresión 3D aplicada a ayudas técnicas " +
+          "y uso práctico de inteligencia artificial (Claude, ChatGPT, Gemini y agentes). " +
+          "Responde siempre en español claro, tono profesional de nivel intermedio y en máximo 4 líneas prácticas.",
         monitor,
       });
 
@@ -393,6 +395,7 @@
       "Evidencia en Fisioterapia": 0,
       "Grandes Necesidades de Apoyo": 0,
       "Impresión 3D y Ayudas Técnicas": 0,
+      "IA, Agentes y Casos Prácticos": 0,
     };
     for (const item of state.items) {
       if (counts[item.category] !== undefined) {
@@ -455,6 +458,7 @@
   function getCategoryBadgeClass(category) {
     if (category === "Evidencia en Fisioterapia") return "badge--cat-fisio";
     if (category === "Grandes Necesidades de Apoyo") return "badge--cat-apoyo";
+    if (category === "IA, Agentes y Casos Prácticos") return "badge--cat-ia";
     return "badge--cat-3d";
   }
 

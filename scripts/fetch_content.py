@@ -32,12 +32,13 @@ USER_AGENT = (
     "+https://github.com/features/actions)"
 )
 TIMEOUT_SECONDS = 20
-MAX_ITEMS_TOTAL = 90
-MAX_ITEMS_PER_CATEGORY = 35
+MAX_ITEMS_TOTAL = 120
+MAX_ITEMS_PER_CATEGORY = 32
 
 CAT_FISIO = "Evidencia en Fisioterapia"
 CAT_APOYO = "Grandes Necesidades de Apoyo"
 CAT_3D = "Impresión 3D y Ayudas Técnicas"
+CAT_IA = "IA, Agentes y Casos Prácticos"
 
 
 def http_get(url: str) -> bytes | None:
@@ -150,6 +151,32 @@ def classify_item(title: str, summary: str, default_category: str) -> str:
     score_3d = 0
     score_apoyo = 0
     score_fisio = 0
+    score_ia = 0
+
+    kw_ia = [
+        "claude",
+        "anthropic",
+        "chatgpt",
+        "openai",
+        "gemini",
+        "google deepmind",
+        "ai agent",
+        "agentes de ia",
+        "agente de ia",
+        "agentic",
+        "mcp",
+        "model context protocol",
+        "prompt engineering",
+        "notebooklm",
+        "workflow",
+        "flujo de trabajo",
+        "llm",
+        "inteligencia artificial",
+        "casos prácticos",
+        "casos practicos",
+        "automatización con ia",
+        "automatizacion con ia",
+    ]
 
     kw_3d = [
         "3d print",
@@ -242,10 +269,15 @@ def classify_item(title: str, summary: str, default_category: str) -> str:
     for kw in kw_fisio:
         if kw in blob:
             score_fisio += 2
+    for kw in kw_ia:
+        if kw in blob:
+            score_ia += 2
 
-    best = max(score_3d, score_apoyo, score_fisio)
+    best = max(score_3d, score_apoyo, score_fisio, score_ia)
     if best == 0:
         return default_category
+    if score_ia == best:
+        return CAT_IA
     if score_3d == best:
         return CAT_3D
     if score_apoyo == best:
@@ -476,7 +508,7 @@ def deduplicate_and_sort(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     # Ordenar primero por fecha descendente para conservar la entrada más reciente
     ordered = sorted(items, key=lambda x: (x.get("date", ""), x.get("title", "")), reverse=True)
 
-    cat_counts: dict[str, int] = {CAT_FISIO: 0, CAT_APOYO: 0, CAT_3D: 0}
+    cat_counts: dict[str, int] = {CAT_FISIO: 0, CAT_APOYO: 0, CAT_3D: 0, CAT_IA: 0}
 
     for item in ordered:
         url_key = normalize_url(item.get("url", ""))
@@ -611,6 +643,58 @@ def collect_all() -> list[dict[str, Any]]:
             6,
             ["Makers Making Change", "Diseño abierto"],
         ),
+        # 5. IA práctica: Claude, ChatGPT, Gemini, Agentes y Casos Prácticos
+        (
+            google_news_rss(
+                '(Claude OR ChatGPT OR Gemini) (agentes OR "casos prácticos" OR guía OR productividad OR actualización)',
+                "es",
+            ),
+            "Actualidad IA y Agentes",
+            CAT_IA,
+            "guia_ia",
+            "es",
+            10,
+            ["IA práctica", "Agentes"],
+        ),
+        (
+            google_news_rss(
+                '(Claude OR ChatGPT OR Gemini) ("AI agents" OR "MCP" OR "workflow" OR "practical guide" OR "update")',
+                "en",
+            ),
+            "AI Agents & Workflows",
+            CAT_IA,
+            "guia_ia",
+            "en",
+            8,
+            ["Claude / GPT / Gemini", "Agentes"],
+        ),
+        (
+            "https://openai.com/news/rss.xml",
+            "OpenAI News",
+            CAT_IA,
+            "noticia",
+            "en",
+            6,
+            ["ChatGPT", "OpenAI"],
+        ),
+        (
+            "https://blog.google/technology/ai/rss/",
+            "Google AI Blog",
+            CAT_IA,
+            "noticia",
+            "en",
+            6,
+            ["Gemini", "Google AI"],
+        ),
+        (
+            "https://simonwillison.net/atom/everything/",
+            "Simon Willison · IA Práctica",
+            CAT_IA,
+            "guia_ia",
+            "en",
+            6,
+            ["Claude", "Agentes", "Casos prácticos"],
+        ),
     ]
 
     for url, source_name, cat, item_type, lang, limit, tags in rss_sources:
@@ -650,6 +734,7 @@ def main() -> int:
         CAT_FISIO: sum(1 for i in merged if i.get("category") == CAT_FISIO),
         CAT_APOYO: sum(1 for i in merged if i.get("category") == CAT_APOYO),
         CAT_3D: sum(1 for i in merged if i.get("category") == CAT_3D),
+        CAT_IA: sum(1 for i in merged if i.get("category") == CAT_IA),
     }
 
     output = {
