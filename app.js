@@ -147,14 +147,33 @@
     return null;
   }
 
+  function withTimeout(promise, ms, fallbackValue) {
+    let timer;
+    return Promise.race([
+      promise,
+      new Promise((resolve) => {
+        timer = setTimeout(() => resolve(fallbackValue), ms);
+      }),
+    ]).finally(() => clearTimeout(timer));
+  }
+
   async function checkAvailability(api, options) {
     if (!api) return "unavailable";
     try {
       if (typeof api.availability === "function") {
-        return await api.availability(options);
+        const res = await withTimeout(
+          Promise.resolve(api.availability(options)),
+          3000,
+          "unavailable"
+        );
+        return res || "unavailable";
       }
       if (typeof api.capabilities === "function") {
-        const cap = await api.capabilities();
+        const cap = await withTimeout(
+          Promise.resolve(api.capabilities()),
+          3000,
+          null
+        );
         return cap?.available || "unavailable";
       }
     } catch {
@@ -178,12 +197,14 @@
     const sumApi = getSummarizerApi();
     const trApi = getTranslatorApi();
 
-    const lmStatus = await checkAvailability(lmApi);
-    const sumStatus = await checkAvailability(sumApi);
-    const trStatus = await checkAvailability(trApi, {
-      sourceLanguage: "en",
-      targetLanguage: "es",
-    });
+    const [lmStatus, sumStatus, trStatus] = await Promise.all([
+      checkAvailability(lmApi),
+      checkAvailability(sumApi),
+      checkAvailability(trApi, {
+        sourceLanguage: "en",
+        targetLanguage: "es",
+      }),
+    ]);
 
     const hasTranslator = isUsableAvailability(trStatus);
 
@@ -220,14 +241,12 @@
     els.aiStatusPill.classList.toggle("is-ready", state.aiCapabilities.supported);
 
     const dismissed = localStorage.getItem(STORAGE_KEYS.AI_BANNER_DISMISSED) === "1";
-    if (!state.aiCapabilities.supported && !dismissed) {
-      els.aiFallbackBanner.hidden = false;
-    }
+    els.aiFallbackBanner.hidden = state.aiCapabilities.supported || dismissed;
 
-    els.aiBannerClose.addEventListener("click", () => {
-      els.aiFallbackBanner.hidden = true;
-      localStorage.setItem(STORAGE_KEYS.AI_BANNER_DISMISSED, "1");
-    });
+    // Re-renderizar tarjetas por si los contenidos cargaron antes que la detección de IA
+    if (state.items.length > 0) {
+      renderCards();
+    }
   }
 
   async function summarizeWithGeminiNano(item, onProgress) {
@@ -745,17 +764,23 @@
 
     els.resetFiltersBtn.addEventListener("click", resetAll);
     els.emptyResetBtn.addEventListener("click", resetAll);
+
+    els.aiBannerClose.addEventListener("click", () => {
+      els.aiFallbackBanner.hidden = true;
+      localStorage.setItem(STORAGE_KEYS.AI_BANNER_DISMISSED, "1");
+    });
   }
 
   /* ------------------------------------------------------------------
    * Inicialización
    * ------------------------------------------------------------------ */
-  async function init() {
+  function init() {
     initTheme();
     loadFavorites();
     bindControls();
-    await detectGeminiNano();
-    await loadContent();
+    // Cargar contenidos de inmediato sin esperar a la detección de IA local
+    loadContent();
+    detectGeminiNano();
   }
 
   document.addEventListener("DOMContentLoaded", init);
