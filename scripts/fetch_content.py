@@ -17,6 +17,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -65,6 +66,74 @@ def truncate(text: str, max_len: int = 340) -> str:
         return text
     cut = text[:max_len].rsplit(" ", 1)[0]
     return cut.rstrip(".,;:") + "…"
+
+
+def translate_to_spanish(text: str) -> str:
+    """Traduce un texto breve de inglés a español usando el endpoint público gratuito.
+    Si falla por red o límite, devuelve cadena vacía sin interrumpir el script.
+    """
+    clean = (text or "").strip()
+    if not clean:
+        return ""
+    params = urllib.parse.urlencode(
+        {
+            "client": "gtx",
+            "sl": "auto",
+            "tl": "es",
+            "dt": "t",
+            "q": clean[:900],
+        }
+    )
+    url = f"https://translate.googleapis.com/translate_a/single?{params}"
+    raw = http_get(url)
+    if not raw:
+        return ""
+    try:
+        data = json.loads(raw.decode("utf-8"))
+        if isinstance(data, list) and data and isinstance(data[0], list):
+            parts = [seg[0] for seg in data[0] if isinstance(seg, list) and seg and seg[0]]
+            translated = "".join(parts).strip()
+            return translated
+    except (json.JSONDecodeError, TypeError, IndexError):
+        return ""
+    return ""
+
+
+def enrich_spanish_translations(
+    items: list[dict[str, Any]], existing_items: list[dict[str, Any]]
+) -> None:
+    """Añade title_es y summary_es a los artículos en inglés reutilizando traducciones previas."""
+    existing_by_id = {it.get("id"): it for it in existing_items if it.get("id")}
+    translated_count = 0
+
+    for item in items:
+        if item.get("language") == "es":
+            continue
+
+        prev = existing_by_id.get(item.get("id"))
+        if prev:
+            if not item.get("title_es") and prev.get("title_es"):
+                item["title_es"] = prev["title_es"]
+            if not item.get("summary_es") and prev.get("summary_es"):
+                item["summary_es"] = prev["summary_es"]
+
+        if not item.get("title_es") and item.get("title"):
+            t_es = translate_to_spanish(item["title"])
+            if t_es and normalize_title(t_es) != normalize_title(item["title"]):
+                item["title_es"] = t_es
+                translated_count += 1
+            time.sleep(0.15)
+
+        if not item.get("summary_es") and item.get("summary"):
+            # Solo traducir si el extracto no está ya en español
+            if detect_language(item["summary"], default="en") != "es":
+                s_es = translate_to_spanish(item["summary"])
+                if s_es:
+                    item["summary_es"] = truncate(s_es, 380)
+                time.sleep(0.15)
+
+    if translated_count:
+        print(f"[INFO] Traducidos al español {translated_count} títulos nuevos.")
 
 
 def normalize_url(url: str) -> str:
@@ -726,8 +795,12 @@ def main() -> int:
         )
         return 0
 
-    # Combinar con el histórico para no perder recursos clave si un feed falla puntualmente
-    merged = deduplicate_and_sort(new_items + existing_items)
+    # Combinar con el histórico real (descartando los ejemplos iniciales demo-*)
+    real_existing = [
+        it for it in existing_items if not str(it.get("id", "")).startswith("demo-")
+    ]
+    merged = deduplicate_and_sort(new_items + real_existing)
+    enrich_spanish_translations(merged, real_existing)
 
     stats = {
         "total": len(merged),

@@ -276,10 +276,12 @@
 
       try {
         const prompt =
-          `Resume y traduce al español de forma práctica este recurso.\n` +
-          `Indica en 2-3 frases: (1) qué aporta o qué hallazgo presenta, y (2) cómo puede aplicarse en consulta, centro o entorno cotidiano.\n\n` +
+          `Traduce al español el título y resume de forma práctica este recurso.\n` +
+          `Formato:\n` +
+          `- Título en español: ...\n` +
+          `- Qué aporta y cómo aplicarlo en consulta, centro o trabajo diario (2-3 frases).\n\n` +
           `Categoría: ${item.category}\n` +
-          `Título: ${item.title}\n` +
+          `Título original: ${item.title}\n` +
           `Fuente: ${item.source}\n` +
           `Extracto: ${item.summary}`;
 
@@ -430,7 +432,9 @@
       if (q) {
         const haystack = [
           item.title,
+          item.title_es,
           item.summary,
+          item.summary_es,
           item.source,
           item.authors,
           item.category,
@@ -547,16 +551,24 @@
     top.appendChild(favBtn);
     article.appendChild(top);
 
-    // Título
+    // Título (prioriza la traducción al español si existe, conservando el original debajo)
+    const displayTitle = item.title_es || item.title;
     const h2 = document.createElement("h2");
     h2.className = "card-title";
     const titleLink = document.createElement("a");
     titleLink.href = item.url;
     titleLink.target = "_blank";
     titleLink.rel = "noopener noreferrer";
-    titleLink.textContent = item.title;
+    titleLink.textContent = displayTitle;
     h2.appendChild(titleLink);
     article.appendChild(h2);
+
+    if (item.title_es && item.title_es !== item.title) {
+      const origTitle = document.createElement("p");
+      origTitle.className = "card-original-title";
+      origTitle.textContent = `Original: ${item.title}`;
+      article.appendChild(origTitle);
+    }
 
     // Metadatos (fuente, fecha, autores)
     const meta = document.createElement("div");
@@ -580,10 +592,10 @@
     }
     article.appendChild(meta);
 
-    // Extracto
+    // Extracto (en español si está traducido)
     const summary = document.createElement("p");
     summary.className = "card-summary";
-    summary.textContent = item.summary;
+    summary.textContent = item.summary_es || item.summary;
     article.appendChild(summary);
 
     // Etiquetas temáticas

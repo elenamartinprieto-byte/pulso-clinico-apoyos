@@ -648,6 +648,14 @@ body {
   text-decoration: underline;
 }
 
+.card-original-title {
+  margin: -6px 0 0;
+  font-size: 0.79rem;
+  font-style: italic;
+  color: var(--text-soft);
+  line-height: 1.35;
+}
+
 .card-meta {
   display: flex;
   flex-wrap: wrap;
