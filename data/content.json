@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T00:13:09Z",
+  "updated_at": "2026-12-06T08:06:50Z",
   "stats": {
-    "total": 105,
+    "total": 107,
     "Evidencia en Fisioterapia": 32,
-    "Grandes Necesidades de Apoyo": 15,
-    "Impresión 3D y Ayudas Técnicas": 26,
+    "Grandes Necesidades de Apoyo": 16,
+    "Impresión 3D y Ayudas Técnicas": 27,
     "IA, Agentes y Casos Prácticos": 32
   },
   "items": [
@@ -65,6 +65,25 @@
       ],
       "title_es": "Asociaciones entre el desarrollo motor y la interacción cuidador-niño en la primera infancia: una revisión sistemática",
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
+    },
+    {
+      "id": "f81be56028fe",
+      "title": "datasette-llm 0.2a0",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-05",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "conjunto de datos-llm 0.2a0",
+      "summary_es": "Versión: datasette-llm 0.2a0 La instalación de Datasette Agent siempre incorpora la dependencia datasette-llm, que a su vez incorpora LLM. datasette-llm ahora agrega un subcomando datasette llm a Datasette que hace que todos los comandos LLM estándar estén disponibles. Esto significa que puede configurar una clave API como esta: datasette llm…"
     },
     {
       "id": "412c4ad181a1",
@@ -330,6 +349,38 @@
       ],
       "title_es": "Boletín informativo exclusivo para patrocinadores de noviembre",
       "summary_es": "Acabo de enviar la edición de noviembre de mi boletín mensual exclusivo para patrocinadores. Si eres patrocinador (o inicias un patrocinio ahora) puedes acceder aquí. Este mes: puntos de inflexión de LLM en AIE Code Summit Impacto de ingeniería de los LLM en el podcast de Lenny Mi mes de Claude Fable 5.2 Sandboxing externo para agentes de codificación..."
+    },
+    {
+      "id": "f9b5b00808a6",
+      "title": "Impresión 3D: una madre fabrica ayudas de movilidad personalizadas para niños con discapacidad",
+      "summary": "Artículo publicado en 3Druck.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "3Druck.com",
+      "authors": "",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNGd5LWFtbDVObUpSZUVHbm9ySi1CdWdiVENZb2FlY2pORVVWcW9QOEptazB2RHBxYlJKNFpVTlFOOUhDdjUtYWJlT2RnN2pQTnlkSkZwTHliekk1UTFiYUxpT1F6dEx5OG9PbWVUMzE5MFhTaVRKckpWeUJteGd2QkJDUlZTQk9HVXZsOHVoTTh3aTB6UWg1MXJ2RE5lR2loY3lDVjZ4OHVQbjctTHM0RE9vZ3VGdUZ2aS1Wd05NdnZvWHl1OEVFWkpSbkJoVVNnX1NqeUs2WGlteVQ5TnU4?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "3e890a40928f",
+      "title": "Gemini ya prepara agentes que trabajarán por ti en Drive y Gmail",
+      "summary": "Artículo publicado en MovilZona. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "MovilZona",
+      "authors": "",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1VMSkZGUDRjMG9DNW5TeDQtVnlIcFl4TE0wRjUzd1JKS1VuaXRWODlGZlpGZ1Y0N3RwZkZvWW0tVndQdUFKLW9GYmV5OGRFYmFLbnZxcmxqWVJzNjZTdUg1QmVLRDhSSTVfOWQtc1JCZElVWHU3bGw4Q054Q2JNNXR0TFhiNDNrQWl5c1lVdUFzUms?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
     },
     {
       "id": "cefa0ef5ca9a",
@@ -697,22 +748,6 @@
       ]
     },
     {
-      "id": "4f83598abf52",
-      "title": "Dots, los agentes de IA de ChatGPT, ahora están disponibles en el plan de pago más barato de OpenAI",
-      "summary": "Artículo publicado en WIRED. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "WIRED",
-      "authors": "",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTHJwUjJrWEZSNUZWeVVNMnVNV2tzSGlxMjdMS2doc3Iyd2otQ0lDdEw5S3ZPOU5qdml5NWh0ZlRhcGVieTVtSmNFbmtmVFVZMk1sakZHdUxZWUROQnE4YXJPeHVVVVNzb01lcGRVTU52VXdqS0gwUm5va01qRUJNOENLaVFLaFFZS0tsZUtuQ3VQUXdZMTAzQjZQbktaRFFzSnc1MVA4RHdqTzI4SFpJ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
       "id": "1e77c6af3cb4",
       "title": "Demographic differences in the documentation of home rescue medication availability among children hospitalized for refractory convulsive status epilepticus",
       "summary": "Background Prompt treatment of status epilepticus improves outcomes, yet most episodes begin outside the hospital where timely administration depends on the availability of a prescribed rescue medication. We evaluated demographic and clinical factors associated with the absence of a home rescue medication among children at high risk for status epilepticus…",
@@ -729,24 +764,6 @@
       ],
       "title_es": "Diferencias demográficas en la documentación de la disponibilidad de medicamentos de rescate en el hogar entre niños hospitalizados por estado epiléptico convulsivo refractario",
       "summary_es": "Antecedentes El tratamiento oportuno del estado epiléptico mejora los resultados; sin embargo, la mayoría de los episodios comienzan fuera del hospital, donde la administración oportuna depende de la disponibilidad de un medicamento de rescate prescrito. Evaluamos factores demográficos y clínicos asociados con la ausencia de un medicamento de rescate en el hogar entre niños…"
-    },
-    {
-      "id": "35043bc89015",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Artículo publicado en OpenAI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "OpenAI",
-      "authors": "",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Llevando puntos a más personas en ChatGPT",
-      "summary_es": "Artículo publicado en OpenAI. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "781e8738e3c5",
@@ -1107,6 +1124,24 @@
       ],
       "title_es": "PROTOCOLO: Intervenciones de rehabilitación para mejorar el autocuidado en condiciones de discapacidad: una descripción general de las revisiones sistemáticas",
       "summary_es": "Antecedentes La rehabilitación debería permitir a las personas con problemas de salud cuidar de su propia salud más allá de la atención supervisada; sin embargo, la evidencia sobre el autocuidado está fragmentada entre condiciones, intervenciones y resultados. Objetivos Sintetizar y mapear evidencia sobre la efectividad de las intervenciones de rehabilitación versus controles…"
+    },
+    {
+      "id": "b8902d98ff4d",
+      "title": "Online information about selective dorsal rhizotomy: An evaluation of pediatric hospital websites as patient education resources",
+      "summary": "Objectives This study evaluated the content and readability of online health information about selective dorsal rhizotomy (SDR) for children with cerebral palsy (CP) from internationally ranked pediatric hospital websites, and assessed alignment with shared decision-making principles. Methods We analyzed English-language (or translated) webpages from…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Lewis JA, Stewart K, Bonner C, R Zadro J, Fajardo MA, J McKay M.",
+      "date": "2026-11-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43019648/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ],
+      "title_es": "Información en línea sobre rizotomía dorsal selectiva: una evaluación de los sitios web de hospitales pediátricos como recursos educativos para el paciente",
+      "summary_es": "Objetivos Este estudio evaluó el contenido y la legibilidad de la información de salud en línea sobre la rizotomía dorsal selectiva (SDR) para niños con parálisis cerebral (PC) de sitios web de hospitales pediátricos clasificados internacionalmente y evaluó la alineación con los principios compartidos de toma de decisiones. Métodos Analizamos páginas web en inglés (o…"
     },
     {
       "id": "a0be04987132",
@@ -1509,6 +1544,22 @@
       "summary_es": "El laboratorio de disección de anatomía humana es un componente fundamental de la educación anatómica y médica. El desarrollo, el mantenimiento y el almacenamiento de estos espacios de laboratorio tienen demandas únicas, con todos los desafíos que conlleva el funcionamiento de un laboratorio con clasificación de Laboratorio de Bioseguridad Nivel 2 (BSL-2), que alberga un gran…"
     },
     {
+      "id": "cc185bf3c526",
+      "title": "Sanagua Aspace Zamora: más de 30 años conquistando autonomía",
+      "summary": "Artículo publicado en ZA49. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "ZA49",
+      "authors": "",
+      "date": "2026-09-14",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYl8wT0RyYmdKLTZyUUFWcjVKTFJ2WjlreXdIa1FfQmU4aDcxVTJpOTlOeFBxVzBhaDB4c210LVJBQXE3YVFYMGxkSkNobW9YWGRPT2txRWtBQWxtY3J5V2ZpY29CQURVLXN0cVlpbHZvOE5QODlmZXdaUndjRVYxVGxJZFVUeXdLZlNaOWV4SGtxcllERmlCUzJVZDhSSWxJTDcwaUUyTXJDQQ?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
       "id": "615031b4bf03",
       "title": "Early motor behavior reflects neurologic involvement in infants with congenital heart disease",
       "summary": "Background Infants with congenital heart disease (CHD) demonstrate early differences in brain development and are at increased likelihood for neurodevelopmental delays. Spontaneous motor behavior reflects early neurologic function but remains poorly characterized in CHD. Objective To compare spontaneous motor behavior between infants with CHD and typically…",
@@ -1680,26 +1731,6 @@
         "Impresión 3D",
         "Bajo coste"
       ]
-    },
-    {
-      "id": "15bafab3fdfc",
-      "title": "Effectiveness and usability of artificial intelligence-powered assistive technologies in Supporting daily activities of children with cerebral palsy: a systematic review",
-      "summary": "Background Cerebral Palsy (CP) is the main cause of motor disabilities in childhood, necessitating innovative approaches to rehabilitation and assistive technology (AT). Simultaneously, artificial intelligence (AI) is increasingly being integrated into devices to create more adaptive, personalized, and effective AT. This systematic review aimed to evaluate…",
-      "source": "PubMed / Europe PMC",
-      "authors": "Li J, Zhu Q, Mohd Noor MN, Foong CC.",
-      "date": "2026-07-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42458819/",
-      "category": "Evidencia en Fisioterapia",
-      "language": "en",
-      "type": "cientifico",
-      "tags": [
-        "PubMed / Europe PMC",
-        "Tecnología de apoyo",
-        "Revisión",
-        "Acceso abierto"
-      ],
-      "title_es": "Efectividad y usabilidad de las tecnologías de asistencia impulsadas por inteligencia artificial en el apoyo a las actividades diarias de niños con parálisis cerebral: una revisión sistemática",
-      "summary_es": "Antecedentes La parálisis cerebral (PC) es la principal causa de discapacidades motoras en la infancia, lo que requiere enfoques innovadores para la rehabilitación y la tecnología de asistencia (AT). Al mismo tiempo, la inteligencia artificial (IA) se integra cada vez más en los dispositivos para crear una TA más adaptable, personalizada y eficaz. Esta revisión sistemática…"
     },
     {
       "id": "a11403a75c59",
