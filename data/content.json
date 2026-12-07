@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T08:06:50Z",
+  "updated_at": "2026-12-07T08:31:00Z",
   "stats": {
-    "total": 107,
+    "total": 108,
     "Evidencia en Fisioterapia": 32,
     "Grandes Necesidades de Apoyo": 16,
-    "Impresión 3D y Ayudas Técnicas": 27,
+    "Impresión 3D y Ayudas Técnicas": 28,
     "IA, Agentes y Casos Prácticos": 32
   },
   "items": [
@@ -67,6 +67,154 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "4748de11d0d9",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-07",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "412c4ad181a1",
+      "title": "athletedata Passes 100,000 Athletes and Launches Its MCP Server, Connecting More Than 40 Fitness Apps to Claude and ChatGPT",
+      "summary": "Artículo publicado en Fitt Insider. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Fitt Insider",
+      "authors": "",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORjIzWWJ5ODItOVVNWXc3ejVBdHBaaElOZnpnTWxkTmVUMWhNUHAtZjFZV1lYY3M0WDRoUDRSckppSU9JWFpSaEVVb256U1lvbFVYamhBX1dWM2Z2eUcteTgxSlZSS19qTHhJLUp2d01CUTR3WVl2T3RNc01odnd1MnllMm13ZTVEdkpnRHNaamU4eFd0bFdsRlVsVjFGbGQ0dVpOMnZvME9rMXYxcWs3Y2t1N3BrNk5wbjJwZmFEazRhR3FRTEJ5Q2l6ZkYweVlSRUhIN0ZoYTZjVEU2ckk4dXp5ZDI4cU92SzJ2ZXA0TDJ2QQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "attackdata supera los 100.000 atletas y lanza su servidor MCP, que conecta más de 40 aplicaciones de fitness a Claude y ChatGPT",
+      "summary_es": "Artículo publicado en Fitt Insider. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "dcaae4275ddc",
+      "title": "Speedy Sticks Brings Mobile Phlebotomy Booking into AI Assistants with New MCP Server",
+      "summary": "Artículo publicado en The Fast Mode. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "The Fast Mode",
+      "authors": "",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZmljRThRMFdKSHdnU0J3eHFVTzBDWWgtSmprN3dodlQ5MDU2REtyX0dncFE3MWV6VHNtczlfaEJGalRyXzd2eU01UVhOaDdCUTNzUEFzb2VSR092dElRRnlxdjF3bGJJVkM0bVdGdzBVMmJTcVM5Q285bzN5LUU1eUl3Yk5BUUY1RDlkaEU1Y0NiUGIyNXZqWnU4dlNpMkJMdEt1ZmJ4OHYtbzR4ZldBNndqd2FHVVNpZDloVlhiMHdDaXhGdFdVa3pyUHZZc1BoZTJfVGtrSQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "08ffa928501b",
+      "title": "How to Set Up Notion MCP with Claude and ChatGPT",
+      "summary": "Artículo publicado en NeoTeo. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "NeoTeo",
+      "authors": "",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JSnJONXFSdDh3V0ZlNTRlcmNJaGVKdzd6Wkd1SnotZmtxSnd3NG1hQURVZHMwbklpMWl4QmRrbzRMMmduOXUwd3F6TUpNN1E2enpSSjZtSHlpbWs0RTFBcWhEakdHdm5TNGFYNUlKcFBYQUJYX1Q2d3hTTU1jQQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "f7d7f1994210",
+      "title": "Google Antigravity: usuarios, agentes de IA y cuotas Gemini",
+      "summary": "Artículo publicado en KarloBag.eu. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "KarloBag.eu",
+      "authors": "",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWRrSmthbmdRVnkzM2JZejExXzA3SXJ0bW5vMzE3ci1oUkRpZjBxLTF4dkdHckpMdmFFOGsta2NrVWJDVTRFNXpGMnRubllXMXFsa0dPNDR4NTFOWFFkOXhGbFZfMmJiRmRUM3ZiZ205dURSeVdMT2N4Z2ZNbENSdWZ1OVRNd0NocDdHRkhFaE1wd09Ea3V3TTc4TXpOTDFMVTlPOGU2ckFxTDU0NjJDQzloY0V4LU5nUmExbkd3?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "054ccb3058d6",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-06",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "23905bf418e2",
+      "title": "Anthropic lanza Claude Ship: agentes que aprueban código",
+      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Ecosistema Startup",
+      "authors": "",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjVnUWVEZnJnZ2V0b0R5WnlHVXBCY0U5QkZ6a1dTbVlnaG4tUUF2RXNSWU96YXhOSzhjM0dIcmFfaVJwLTZtXzZseldzQzdQTlM3VUlSTC1DNnZIN0JXZDBKTVNWaHBXRjVGUUJrZThYZXNqaTZNbVlSQmhaMEJwZ1duY1FNVVlIOWM5d2pOSXVMQQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "60702a7563a8",
+      "title": "Anthropic lanza Claude Ship para revisar, corregir y aprobar código con agentes de IA",
+      "summary": "Artículo publicado en Infobae. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Infobae",
+      "authors": "",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXRWX0xiUVNZclZvMzcxNmJGYUJ1VTBYS09icHVwbHdRMGV2RjBQdHg1RUZOTlJ6LVJ5UzNXTWhDMDhlMTdXci1aeVJ2dFBWbjM2bllCcHFNRWFfM2hmSFRWc1ZCVTktWmF1TVZmZ3QtZ1Q3ejJXZkk3bEJ6eEtkRGdWSzMwT0lkdW5pUW9jWWhZbDFBYzZ6dDBEV2gxVHNvVlY0d3pGU2t3c0pOUm1tM25lcDhVa201OTNBa20zTnJmX2VB0gHfAUFVX3lxTE1Ycjd3NVZfUzZwOWpXSHpld3ZXWTZWREFURllGTVUwYXM4WEFEVUlZVjBmalNYblZaNm8xZmFibW92anplVFNmb082MTk5Y0FvYU1NX2hBajJPV1BMNVFWMnJLaDlYS3pKV3ZpTTFfRlZLT3c4TmFGX0pBUDJvUy1VcmpXdjNxWjlBd0ktd3pWUDBFRDRiS0hMa0JjTU43QU1May1iTERIWm54YnNyX2lZRDRvbE42ZFNSZ0ZwbDlxQXRhZGdwNjh0UWFLdENVLVk3OE5zbUFGYzVVLTlEQzg?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "d52bafe68bea",
+      "title": "Animaciones con ChatGPT y Remotion paso a paso",
+      "summary": "Artículo publicado en iSenaCode. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "iSenaCode",
+      "authors": "",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xNGtPdldULU9WVXpXNlJ1MW9OTU45WWtRdE02djZvQ1A1RGhXOXgxTGdGV29OUHRvdXMyalRjYnVabThiVWZlc1lVLWJadzNuY0R6VWwzSjl1OEI0QzNlcQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
       "id": "f81be56028fe",
       "title": "datasette-llm 0.2a0",
       "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm…",
@@ -84,24 +232,6 @@
       ],
       "title_es": "conjunto de datos-llm 0.2a0",
       "summary_es": "Versión: datasette-llm 0.2a0 La instalación de Datasette Agent siempre incorpora la dependencia datasette-llm, que a su vez incorpora LLM. datasette-llm ahora agrega un subcomando datasette llm a Datasette que hace que todos los comandos LLM estándar estén disponibles. Esto significa que puede configurar una clave API como esta: datasette llm…"
-    },
-    {
-      "id": "412c4ad181a1",
-      "title": "athletedata Passes 100,000 Athletes and Launches Its MCP Server, Connecting More Than 40 Fitness Apps to Claude and ChatGPT",
-      "summary": "Artículo publicado en Fitt Insider. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Fitt Insider",
-      "authors": "",
-      "date": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORjIzWWJ5ODItOVVNWXc3ejVBdHBaaElOZnpnTWxkTmVUMWhNUHAtZjFZV1lYY3M0WDRoUDRSckppSU9JWFpSaEVVb256U1lvbFVYamhBX1dWM2Z2eUcteTgxSlZSS19qTHhJLUp2d01CUTR3WVl2T3RNc01odnd1MnllMm13ZTVEdkpnRHNaamU4eFd0bFdsRlVsVjFGbGQ0dVpOMnZvME9rMXYxcWs3Y2t1N3BrNk5wbjJwZmFEazRhR3FRTEJ5Q2l6ZkYweVlSRUhIN0ZoYTZjVEU2ckk4dXp5ZDI4cU92SzJ2ZXA0TDJ2QQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "attackdata supera los 100.000 atletas y lanza su servidor MCP, que conecta más de 40 aplicaciones de fitness a Claude y ChatGPT",
-      "summary_es": "Artículo publicado en Fitt Insider. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "80289722e01c",
@@ -226,9 +356,9 @@
       ]
     },
     {
-      "id": "99553678b431",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
+      "id": "28ee26304c63",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
       "source": "Simon Willison · IA Práctica",
       "authors": "",
       "date": "2026-12-05",
@@ -240,9 +370,7 @@
         "Claude",
         "Agentes",
         "Casos prácticos"
-      ],
-      "title_es": "Agente Datasette: un asistente de inteligencia artificial para analizar datos en SQLite (Día de Adviento de Datasette 4)",
-      "summary_es": "Datasette Agent: un asistente de IA para analizar datos en SQLite (Día de Adviento de Datasette 4) Un video de introducción a Datasette Agent, el asistente de IA para Datasette que puede ayudar a analizar y explorar los datos almacenados en una base de datos SQLite. Esta demostración también muestra la integración de Datasette Agent con Datasette Charts, incluida la pregunta..."
+      ]
     },
     {
       "id": "1b39a3637439",
@@ -562,42 +690,6 @@
       "summary_es": "Medimos la alineación a través de evaluaciones estáticas, monitoreo durante el entrenamiento y el despliegue, y auditorías adversas. Explicamos qué puede revelar cada enfoque y en qué se queda corto."
     },
     {
-      "id": "c5bc8959aa50",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "summary": "Artículo publicado en The Hacker News. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "The Hacker News",
-      "authors": "",
-      "date": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JanVHVUZHTENWMUFfQVd1WjNiTXRveDRqN3VzbHA0elVPVU1SMXFJWGk2MjBod0l5Ui1rNkViaE1zTE92Mlc3ZG5SM1JJaEVsQ1BlZFo3SHZROHR3S1ZJS1E0THI4TlYxYy02YUlick9yU3NIVXpEWGtxenA?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Servidores MCP falsos en GitHub apuntan a usuarios de Claude y Cursor con malware de robo de criptomonedas",
-      "summary_es": "Artículo publicado en The Hacker News. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "c45591f17927",
-      "title": "ChatGPT's AI Agents Are Now Ready to Help Plus Subscribers",
-      "summary": "Artículo publicado en PCMag UK. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "PCMag UK",
-      "authors": "",
-      "date": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlFxOThTSE91cFdSektqTjgycENwbnBMZHo1S3JnSG44M0Q0MHFSN2hpRUU5cFlQRlE1UHYyOFBObmEzMGs4QjVPdF9qVkFEeHp5dGZsb0g0enBDWTVoMUp4Q2Q4UTMySzB4WVpGeG5UX1daVEszZHlNMktQNEZpajRZdWNXQlFlZHliVGhxVkI2dw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Los agentes de inteligencia artificial de ChatGPT ahora están listos para ayudar a los suscriptores Plus",
-      "summary_es": "Artículo publicado en PCMag UK. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
       "id": "369182b4229e",
       "title": "ASPACE Jaén presenta su Calendario Solidario 2027",
       "summary": "Artículo publicado en Hora Jaén. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -612,24 +704,6 @@
         "Grandes apoyos",
         "Participación"
       ]
-    },
-    {
-      "id": "3e01ee83bd3e",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-03",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "3 tendencias navideñas de Géminis y sugerencias para probar",
-      "summary_es": "Vea lo que revelan las tendencias de Géminis sobre las compras de regalos navideños, los planes de viaje y los cambios de cocina de 2026, además de sugerencias para probar."
     },
     {
       "id": "492475d96b25",
@@ -648,72 +722,6 @@
       ]
     },
     {
-      "id": "a20cfedc53ff",
-      "title": "Salesforce lleva acciones de CRM y agentes proactivos a ChatGPT",
-      "summary": "Artículo publicado en DiarioBitcoin. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "DiarioBitcoin",
-      "authors": "",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd3Z4RThvVmJNYXZwVWxWS2F3ZG4yZTgxYnFzQWZtSkpkQnJFV2ZRblh0UkQtQ3FkeGhkd2dDejlDOVlHc0VsX0lzcGRUZURBNnJHTGROb0JFVEdyc2lFSExxT2xuYjFRS0R0Q1RaQUZwOTZ5ZzQyRk5fMFpJVDVZMjBISlp2S0JERExrN3VndTZhLU0ySFNQcG5VOTVrTUotSG9kaDdyODI?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "1445dc15dbc2",
-      "title": "Los Dots, los agentes autónomos de ChatGPT, llegan por fin a Europa",
-      "summary": "Artículo publicado en El Mundo. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "El Mundo",
-      "authors": "",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVjNjc0FTUml5XzNuUHhKazBfcnM2UUpkOXp3Z0dhRVVOVWh4VlRmbHhzY3EyNDhhbF85M2ZTeUc1WmxoQmRFQmU2Q1VZNmJEbUZ6VlJMWmxTa0JSQnQ5ZmQtM2tNLVJoemY0bFVwSmltME5SOGo5bDhRdWhkZnlCSWZIWVFrbThjbzhUdFdR0gGOAUFVX3lxTE5zam94eWs4RHBXdVdseUhhQTZkTE1YTWR6UkpQUG8xUHBmZTF4UEVMbUxrNkhIT2laTVN3MDlvTXVnVVpMMzRRRW1ackJqa013MHR3eU9xQmpqNUZhV1g2YXpZMVBtTHNwLUJKMncyZzF0bVBKLWFSekpaZVlxRzU0MUlUWEdvQy04Sk8tZmc?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "a96f0f9f218a",
-      "title": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
-      "summary": "Artículo publicado en Xataka. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Xataka",
-      "authors": "",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRnlncnhMWUo2QjM1WGdobnZmcTdmZy1pZHlzUnJRTm9Lc3N6aWFwQzVkN2k0VTZmQTI0MXNkRndIZ3VsLTZDR2xFYm50Q0pJaDFVQU1PbWRLbURaWUdLazBOT2RBZlh0UGc1ODdnZHNIY0M0YjZEd1BkRUktVFBPTlN6N1JvbTBqU3hBZXBEV3hjM0EwMzh0WTVNVUdkeXY2dWd2V1Y2Q3BSRHMyeS1zcjhWQdIBuAFBVV95cUxQRTYya01oSWFvRS13Y0xSbFVQZmJldG4yZUl6WnlLV3VwQjdtWmZUQWotOWp0MEZoYnYtZFc0QnA1bDJHNXBrLWJIcFRxZWVTQzBvWWhva3dTT1kxNGJJV1AzOGdjNWJ3eFFaLTdNVmpRU0lSMm1KemxoN202eUFyaHJYb25XT2F5cnUySmstSGwyLWFUWjN2V2tzQnFYMUVmTVV4NVBiSTF6S2pkNWt1OG0wZ09wR2Vm?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "8e78c789fe93",
-      "title": "Logistaas Connects Freight Forwarders to ChatGPT and Claude via MCP as ISO 27001 Audit Passes",
-      "summary": "Artículo publicado en Metropolitan Airport News. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Metropolitan Airport News",
-      "authors": "",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTNtVmoycjBnZEUtcWxYTE1jME1OYWd1akZmVWFtdTdPdm9YemFNTUFMLVc1RTZNRk0xQlJQc0NHTmw1SDJ6a2xwWEpKLTJOU01jZl9vS013aTFZZXJZTFhzX0ZuSEhwSFBITFVHSmt5SF9qbUFxLS1OTExCY2RPeDdWTFdqeC1pTDVJYVV1R1FQNWJwc3IxVmEyQ1c5SF9sdDg2X25tMFk0WnI0V2RXeDdVbXBpZVFwQXhWNmFoeEg?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Logistaas conecta a los transitarios con ChatGPT y Claude a través de MCP mientras se aprueba la auditoría ISO 27001",
-      "summary_es": "Artículo publicado en Metropolitan Airport News. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
       "id": "861525c80b1b",
       "title": "Hyperselective Neurectomy in Isolated Elbow Flexor Spasticity",
       "summary": "Purpose Hyperselective neurectomy (HSN) is an established surgical treatment for focal upper limb spasticity. However, assessment of its independent effect is often confounded by diffuse upper limb involvement and concomitant multilevel procedures. This study evaluated the clinical and functional outcomes of HSN in patients with isolated elbow flexor…",
@@ -730,22 +738,6 @@
       ],
       "title_es": "Neurectomía hiperselectiva en la espasticidad aislada de los flexores del codo",
       "summary_es": "Propósito La neurectomía hiperselectiva (NHS) es un tratamiento quirúrgico establecido para la espasticidad focal de las extremidades superiores. Sin embargo, la evaluación de su efecto independiente a menudo se ve confundida por la afectación difusa de las extremidades superiores y los procedimientos multinivel concomitantes. Este estudio evaluó los resultados clínicos y…"
-    },
-    {
-      "id": "a7c0d580be36",
-      "title": "Google vuelve más rápidos y precisos a los agentes de voz con Gemini 4 Live y Gemini 4 Live Translate",
-      "summary": "Artículo publicado en Europa Press. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Europa Press",
-      "authors": "",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNeUdVZ1NyTk1Xa2VhVlIwcEk2aG1BdVBuc1lIUFpiQUloeEZJVFhlNFRDU0V2c3o2bFFuM09YaEM4ay1iSEl5b0x3bGtKR0ZxUEdfSF90ZWh1RmQ0eEpvcW0tNXplZkk3ekotcklXWm54c3dqOG9oR1hHNkVxZHdTbWVlNnBBdEVIdWFEdnM5cUpHZTNPUngxcmRLVDJCdm8zdlB5UUlnaU9jeXd5aXdSQ2QyLWU3ai14ZXF2eGoxLUJDcTBWSUxzcWF4UTR5dWlRWmc3c0c0Rm14ZDBqWmFKNDRSR2lQVmlMVjVWb2xjNVB6bW94QllhUUtWTQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
     },
     {
       "id": "1e77c6af3cb4",
@@ -963,22 +955,20 @@
       "summary_es": "Objetivo Describir el uso y seguimiento de dispositivos específicos y examinar las asociaciones con fallas autopercibidas del dispositivo en una muestra municipal. Diseño Encuesta analítica transversal. Sujetos 62 usuarios de dispositivos de asistencia que viven en la comunidad proporcionados a través de un sistema municipal japonés de bienestar para discapacitados. Métodos Se…"
     },
     {
-      "id": "5a84c0ed4b4a",
+      "id": "8de68eb8aeb6",
       "title": "Fellowship Bible Church to Give Away More Than 150 Switch-Adapted Toys",
-      "summary": "Artículo publicado en The Manila Times. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "The Manila Times",
+      "summary": "Artículo publicado en Carroll County Mirror-Democrat. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Carroll County Mirror-Democrat",
       "authors": "",
       "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdTVJRWd3RG1oVUUxTjFRbzVLa1VSQnhBWEYyZzhuT2xyY1RyNWc2VjN3ZTV6UTJ0UnN6UFJ3Yjg1WUk2UjNubThfM1c2YUxoMldUSmJaNWhGVEtVMXRPWHlRbzVpT19rLUI1TFhzZ2ZtUUlTem9JOHpqU0tOMTRhQkczbW5idW05LVRCQ1ZPanl3aFAyaDIzaWE0VTFZU1EzTFhqMDVCTmZYNll0ckhEaHFTVi1tcDQtUnFRbWpVY1VhdjVCelpmdFZUS0JmTDF3ZzBuREd3dG1oZGFM0gHiAUFVX3lxTE14dWg3U2tEaWlMZlJtNzhncGFyTVFrQnllbUYwVHBibkJ3bWp4QkdDcGk2U0tHLTA4VEQxWTRWMlUzVkp2Q0lzUjdJRWRmUVVodHVTWnVzdi1keW9VS0JCV2EwM04ydUE2d21Oa2hXMk03cl85WWcyczJFbXdaVGU1S1l5X3ppalBkQzFpc3FYWmNwU2RvZ1RRV3FTOWpBU3g0WGZaWnVWSW81YU45ZTF1Z2VOMnBheEpIVkl2dzN0X0ZpcWhPMkxDZm9EQ1VWN3lnUUdQMGdCQTViLVE4MFJNMkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbVR1VUFBd2pVbkNPNXZGNk8zRGVqbGtVLTVrd242RGQ2dzFnVnVKZFlCXzk1NVJIU3Q0NUI5VVNLQmdNcXlJOXpEd2FLZFExZ0Z6V2ZVZGZTdlhsWDhrYzlmZEZ1RXNkaE5EdUZoSW5OTmRCXzEtT0k5dnlaTnVKbzdfaE9Gdnhxcm1WZEEzYUJNRkZXWFg1WGZ0VVJJWWpadmt0M0tTY2l1UDZZSmItRGhmR1VhOGs?oc=5",
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "en",
       "type": "recurso_3d",
       "tags": [
         "Open Source",
         "Impresión 3D"
-      ],
-      "title_es": "Fellowship Bible Church regalará más de 150 juguetes adaptados al interruptor",
-      "summary_es": "Artículo publicado en The Manila Times. Pulsa en «Abrir fuente original» para leer el contenido completo."
+      ]
     },
     {
       "id": "ab71ab4ce8fa",
@@ -1765,6 +1755,22 @@
       ],
       "title_es": "Los efectos biomecánicos de la ortesis de tobillo-pie impresa en 3D en personas con pie caído unilateral",
       "summary_es": "Las ortesis termoplásticas para tobillo y pie (AFO) controlan eficazmente la caída del pie, pero su fabricación requiere mucho tiempo, mientras que la impresión 3D ofrece una alternativa más rápida y personalizable con resultados iniciales prometedores. Sin embargo, una adopción más amplia requiere más evidencia clínica sobre la eficacia biomecánica y la satisfacción del…"
+    },
+    {
+      "id": "7c6088851ad2",
+      "title": "Building Accessibility Through Collaboration",
+      "summary": "Artículo publicado en University of New Hampshire. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "University of New Hampshire",
+      "authors": "",
+      "date": "2026-06-23",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkS2ljV0MwbXAzWDFteFdKZWFIZDQxSlp3QzY4Ukc2akdHX2FOY2ZXVGdDaWtVWG5zZjg2ODJ1MXp4azhmaUZnTWNCLVA4cHAyUFdKb1dHbUl0RjBJQnBvT2xlTnpPS1ctV0ltWU03WW1uV1Zqa1h1dA?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
     },
     {
       "id": "ee7ec238a829",
