@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:31:00Z",
+  "updated_at": "2026-12-08T08:21:42Z",
   "stats": {
     "total": 108,
     "Evidencia en Fisioterapia": 32,
@@ -67,6 +67,72 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "f37be36e6f5b",
+      "title": "Sprinto Launches MCP to Run GRC Workflows Inside Claude, ChatGPT and Other AI Assistants",
+      "summary": "Artículo publicado en AiThority. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "AiThority",
+      "authors": "",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObXFwUFB6NTdIRDUzZkg4cmFzdDdLbUcxcEZpeFRPMXZ2Z3lHbURBZW5mQktVdmJBRXhTeVEwc2dhZHhPZXhHUi1KOGdxeS0yd1hidzFNVk9qcXRTOFlXLU5FR2JyVEt4SmhYS001Vmh4MUVjXzhUdHNRM3VnZHdEaWs2UGxEZUxTZ0txU2wwSTI5b1lwSVFXOHdlLTJwdzl5c3RrQkVhWUdxWE9EME5ZWlQ4SXF5NHY4Z0lmeTdWVzVubFZ1M3c?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "27a4cbf8fc18",
+      "title": "datasette-llm 0.3a0",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-07",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "167af3b709ae",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-07",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "81d72cf0e8ea",
+      "title": "Officials provide community with Gemini access, update AI guidelines to permit use in approved courses",
+      "summary": "Artículo publicado en The GW Hatchet. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "The GW Hatchet",
+      "authors": "",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUEZqa05HcWJwdVE5dXkxVlFST3B0aENjdFRlWnJkMGJHem5aYjRNTDRzSXNGd2RyeElQR2hzU0dkT1N4azh0T0lvUkFIVVZKT3N6SDBKU0tsRDljMFhSZXVzY240WE52eFR6TXgxSVNRWHJGcTVTM3VOTXR3ZEVZOU16VEQ2Y0tiQVJReF9oZmtydkQ1QlZEQlpKSDQxSkVCalZncm1ScHU5VmxMYnBmbm9EblVxZXp5OERTaWtvV3d4MEhybGplTHE3Uy1TLVdi?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
       "id": "4748de11d0d9",
       "title": "LLM UI Smells & How to Avoid Them",
       "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected…",
@@ -74,6 +140,55 @@
       "authors": "",
       "date": "2026-12-07",
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "b2cf0c19ee8e",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "source": "Google AI Blog",
+      "authors": "",
+      "date": "2026-12-07",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "Gemini",
+        "Google AI"
+      ]
+    },
+    {
+      "id": "9fbff3a50f25",
+      "title": "G-P's MCP Server Brings Global Compliance Intelligence into Claude, ChatGPT and Workday",
+      "summary": "Artículo publicado en VMblog. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "VMblog",
+      "authors": "",
+      "date": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkx0c1NtQWR5NnpqcXFfVlBlRUpwS3Jnd0N3UlVScjdlMUoxM3pyNEctb1c2S1hUQTdaWm9Dc3hjSUg3cklicllJZEQyWG1obHVfWl8ySmN5NXVoVy1memZRWlFuYlVHTVRob1BaUldIRGMxTERuc0pKcmh2eElTdFhZbnFTckFJY3Z0NVlsOXBWQlMzbW1tczRBa0RBVGZpNEt3b0xYOGpjYmk0?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "5fe776cf6037",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-07",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "en",
       "type": "guia_ia",
@@ -529,61 +644,6 @@
       "summary_es": "Las agencias locales y estatales de California elegibles pueden obtener ChatGPT Enterprise sin tarifa mensual de plataforma por usuario y con un 50% de descuento en el uso. Aprenda cómo solicitar una cotización."
     },
     {
-      "id": "17136e3e50e7",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-04",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Datasette en WebAssembly usando Datasette Lite (Día de Adviento 4 de Datasette)",
-      "summary_es": "Datasette en WebAssembly usando Datasette Lite (Día de Adviento de Datasette 4) Datasette Lite en lite.datasette.io ejecuta la aplicación web Datasette Python del lado del servidor completamente en el navegador, gracias a WebAssembly y Pyodide. Aquí hay una introducción en video sobre lo que puede hacer y por qué es útil. También incluye datos del 2019…"
-    },
-    {
-      "id": "99423cccfd8b",
-      "title": "Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client",
-      "summary": "Artículo publicado en SitePoint. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "SitePoint",
-      "authors": "",
-      "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUxBbWw0bXNNM3JkVUltRW9BbGVYRUUxMWlkdHg3aC1rN2I2ckhGTHFOTEdFY0lPSHZRQ28zeFRvbno2OUhYZVRJREdLT3cyRTB4bXFBN3Y4UUV2eWJiVnV3M0lVQnNDb3FWRE5aYm5sZUFZS3FvZUhjTk5qVlU2cVFNVHBwc2tDTDRCMFpmT1QzOE1oMVdjLUE1S041QTM2b09sSktITlZGVGkySGVkck1vMzJaUkU?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Creación de un servidor MCP para datos de SEO: consulte los registros del robot de Google desde Claude u otro cliente de IA",
-      "summary_es": "Artículo publicado en SitePoint. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "06a0f20649b8",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-03",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "Las últimas novedades sobre IA que anunciamos en noviembre de 2026",
-      "summary_es": "Aquí están las últimas actualizaciones de IA de Google de noviembre de 2026"
-    },
-    {
       "id": "1375da42f364",
       "title": "Presumed perinatal asphyxia among children with cerebral palsy in rural Malawi: A mixed-methods study",
       "summary": "Aim To identify and understand factors associated with presumed perinatal asphyxia among children with cerebral palsy (CP) in rural Malawi. Method We used an explanatory sequential mixed-methods study to analyse Malawi CP Register data from Mulanje District to identify patterns of presumed perinatal asphyxia. Given the highest proportion in Traditional…",
@@ -602,67 +662,13 @@
       "summary_es": "Objetivo Identificar y comprender los factores asociados con la presunta asfixia perinatal entre niños con parálisis cerebral (PC) en zonas rurales de Malawi. Método Utilizamos un estudio explicativo secuencial de métodos mixtos para analizar los datos del Registro CP de Malawi del distrito de Mulanje para identificar patrones de presunta asfixia perinatal. Dada la proporción…"
     },
     {
-      "id": "3314351284c0",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-03",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Pillsbury está reconsiderando el acceso a su conocimiento jurídico colectivo",
-      "summary_es": "El director de IA, Oz Benamram, explica cómo la IA podría ayudar a los abogados a aprovechar el trabajo anterior de la firma y al mismo tiempo mantener el juicio legal en sus manos."
-    },
-    {
-      "id": "4ce05c24f79e",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-03",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Intuit y OpenAI crean NightFalcon para proteger flujos de trabajo complejos",
-      "summary_es": "NightFalcon combina el contexto empresarial de Intuit con las capacidades cibernéticas de OpenAI para automatizar investigaciones y guiar la remediación."
-    },
-    {
-      "id": "03467cec2004",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-03",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "Presentación de instrucciones a mitad de conversación en la API de Gemini",
-      "summary_es": "Actualice las instrucciones y herramientas del sistema en medio de la conversación mientras conserva su caché de avisos."
-    },
-    {
-      "id": "0844f2471aab",
+      "id": "e602c7bef70b",
       "title": "Impresión 3D ayuda a artesanos con discapacidad a completar productos",
-      "summary": "Artículo publicado en 新华网. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "新华网",
+      "summary": "Artículo publicado en Xinhua Español. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Xinhua Español",
       "authors": "",
       "date": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1od2JrWTZkWWRYUms5ZXNhMDFFamFiRjFPUlZuQnZ2T0tqN0hBLW12NXRsSWJLQy1yODFtcFpsc0N2N0h3c255ejNObGdiVk5yY1Z6S0VEeTJfQ3JCaW1Jb2lNb1NETzB5dG9rblVmQ2pjeXBFMGRBSUVyeHU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUtvZV8xYW5rOV9CZHZrOWMwODJvVXk2OFVsSGI2N1p4TGI4X3JSa0Q3Sk1iaW5vb0VWWHNuSVNxWVVuaDJkNGRTVVBlZno5Z3JSSlNtN2NEZlJlSjhVbUF6dG1NZGQ1czJUQlJjZlBGTEROVHpuQ0d2SEZlTW4xU3kzeDY?oc=5",
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "es",
       "type": "recurso_3d",
@@ -670,24 +676,6 @@
         "Impresión 3D",
         "Bajo coste"
       ]
-    },
-    {
-      "id": "fa19595d5225",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-03",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Cómo medimos la alineación",
-      "summary_es": "Medimos la alineación a través de evaluaciones estáticas, monitoreo durante el entrenamiento y el despliegue, y auditorías adversas. Explicamos qué puede revelar cada enfoque y en qué se queda corto."
     },
     {
       "id": "369182b4229e",
