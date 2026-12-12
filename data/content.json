@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T08:48:17Z",
+  "updated_at": "2026-12-12T08:38:14Z",
   "stats": {
-    "total": 115,
+    "total": 117,
     "Evidencia en Fisioterapia": 32,
-    "Grandes Necesidades de Apoyo": 19,
+    "Grandes Necesidades de Apoyo": 21,
     "Impresión 3D y Ayudas Técnicas": 32,
     "IA, Agentes y Casos Prácticos": 32
   },
@@ -67,6 +67,111 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "ad5da29929a2",
+      "title": "asemb.ly Brings Designer-Made Printed Photo Books to Claude and ChatGPT Through MCP",
+      "summary": "Artículo publicado en Detroit Free Press. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Detroit Free Press",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbmxERDVWS0Z0OGdZQlBFY0VONjZrVVVBRFF6REp3bkNaeTZERmVaRGY2VXM1azRvSDlaS0dBcjRrT1JsVG1rX0FLQk9KSHo5WllJckxqbUxrN0Z2MGNJa1JMbHpDLU1aTVpDLXVKU3NyZU50ZURCeEdGZTIxSkV4dGk4cHhlVkpTaGNUZnJ5aFhiUUNUQXZLU2JhcDBYX1BDVG5WQUZpRGZ4aFhpdU0zRi15Z0doQkQxSDI2eGNwblBoVXFiaDZRTVhpbkZRQQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "asemb.ly ofrece libros de fotografías impresos diseñados por diseñadores a Claude y ChatGPT a través de MCP",
+      "summary_es": "Artículo publicado en Detroit Free Press. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "6df73fde222b",
+      "title": "Google 'Minis' Are Gemini AI Agents Built for Small, Repeatable Work Tasks",
+      "summary": "Artículo publicado en PCMag Middle East. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "PCMag Middle East",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkUyb0c3THdaeWtJUXIwYXZaODV0MmNLcTVRT3VhSm9mclNlY1d1a3JOTEt6c2hhTC13WEh2eDR5ZUtlZnFsQ0FKUlVocWVqa1RoTmd2Vmx2TlVldVJvMGRoY2c4eWFBMkpaaHMtZjd3a1dBVGtUOXp0ZlU2R3dlS0tQcHhpWWJXNnFjWkxfQW5TQXdrc3d5UHFRbnJRR1k2ME8wa3hn?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Los 'Minis' de Google son agentes de IA Gemini diseñados para tareas de trabajo pequeñas y repetibles",
+      "summary_es": "Artículo publicado en PCMag Middle East. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "b7dfb163e18e",
+      "title": "Claude diseña las instalaciones de un edificio de 8 plantas, qué hay de cierto",
+      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Pasquale Pillitteri",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTlIRXk0VWNkNExqVGxQN0dPRWZKNzM5alR4WE12RWp6TUdiYk5xTWt6X0h6bVBIY3ItQzdCRFJYNzlWeXQwaFRSUWV2SHU4OThBVVNxSFQyTXZ0UldRWWdwVVdydU1JWFhobjkzSEhiX2ZrRThaSXVDd2Z0YWpOcF9EVXg5bVVXa190LXpJVWppeEdFQXppMi1LUzdJc1FZSC1kTjFlT295bjEy?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "8206b6aef57f",
+      "title": "ChatGPT Enterprise Makes Access to Dots the Default",
+      "summary": "Artículo publicado en The Defiant. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "The Defiant",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMk95Zm5zaDRHR01LQTRYNzVBV3hlLU9Oc3hzbFk5aF9RdGIzRGRvNkVVZzhRTFFibGhzd0d0ekdNTE1kU0NwLUNGdnVBczV2Q2NKaG0yVS1rclNVRjNZMVJTWVdQbUYtd09aMlM1b1RJSlhudFNOc2l5Sl9pSHNUZWdsSTdXc1dpR1pXQ3B3?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "ChatGPT Enterprise hace que el acceso a Dots sea el predeterminado",
+      "summary_es": "Artículo publicado en The Defiant. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "36a0f16301ed",
+      "title": "ChatGPT Dot y Meta Muse: agentes de IA proactivos",
+      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Ecosistema Startup",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2JKWlhHMG1ScVhlcnN2VnVXSTZDNDE2LXozWGlQUjUwOU9WZlhKeUFSc3M5RThTbk94Q056VjVCRW51SzFqZk9OQ184NzFJLWkwdUxjSWFpaUNOTlJSMnR0T0lqcXBCdWl2dVc4ZE9GTFRBdGFaNTd3VnRNVGdNVDEySi1VUQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "ccb6bfc5aae4",
+      "title": "datasette-graphql 3.2a0",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "conjunto de datos-graphql 3.2a0",
+      "summary_es": "Versión: datasette-graphql 3.2a0 Integración opcional con Datasette Agent. Si instala datasette-graphql junto con Datasette Agent, el agente obtiene herramientas para ayudar a redactar y probar consultas GraphQL. # 110 Demostrado en mi último video de adviento. Etiquetas: conjunto de datos, graphql"
+    },
+    {
       "id": "20351e073115",
       "title": "Unpatched critical vulnerabilities in orjson",
       "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now…",
@@ -84,6 +189,110 @@
       ],
       "title_es": "Vulnerabilidades críticas sin parches en orjson",
       "summary_es": "Vulnerabilidades críticas sin parches en orjson Trail of Bits encontraron vulnerabilidades críticas en la biblioteca de análisis orjson Python/C JSON y no pudieron lograr que el mantenedor publicara una versión parcheada. Si lo usa para manejar JSON de fuentes que no son de confianza (un caso de uso muy común para esa biblioteca), debe actuar ahora..."
+    },
+    {
+      "id": "a15446a04907",
+      "title": "TrackingTime Launches Free AI Agents for Timesheets, Payroll and Billing in Claude and ChatGPT",
+      "summary": "Artículo publicado en Milwaukee Journal Sentinel. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Milwaukee Journal Sentinel",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN1VWTFotZHl1MVZPRkFkMUtCLXdfRmlnUnpMeXF6Uy1GRmpjVnhTTFlUajFvaGRJQjh5RzF6SWRYY2FubEowZF9zTFNpUXYtekI0bFRCTlg5bXJCaFN6bXMyMHJVNWt4VGQ5ekpiMHdfNUFzQ3N4MTdNSG5aMEMwMTdsOXhiamdmd3ZNOTNScTRzWTMxUDhaSFNScm5YR3V6U2otdWJqVlBReU5HaVJDOUIteE9kSWVST19BdlNtazV6blg4N043QmZYUkx3NzJtRHAzOW5NNlluM2VGRXdF?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "TrackingTime lanza agentes de IA gratuitos para hojas de horas, nómina y facturación en Claude y ChatGPT",
+      "summary_es": "Artículo publicado en Milwaukee Journal Sentinel. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "08a65255f886",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source": "OpenAI News",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "title_es": "Presentamos GPT‑6.3 Astra",
+      "summary_es": "Presentamos GPT‑6.3 Astra, nuestro nuevo modelo insignia para su trabajo más duro."
+    },
+    {
+      "id": "1224ea2b1caa",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "source": "OpenAI News",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "title_es": "Cómo Mozilla utilizó GPT-6 Cyber ​​para encontrar 146 errores de Firefox",
+      "summary_es": "Mozilla informó haber encontrado 146 errores de Firefox en aproximadamente tres semanas de pruebas con GPT-6 Cyber. Los ingenieros de su navegador evalúan los hallazgos y revisan las correcciones antes de que lleguen a los usuarios."
+    },
+    {
+      "id": "ecfe17fd4be4",
+      "title": "GPT-6.3 Astra",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "summary_es": "GPT-6.3 Astra ¿Presumiblemente el último modelo insignia de OpenAI de 2026? Parece que es realmente bueno. Los puntos de referencia autoinformados por OpenAI son sólidos: en Terminal-Bench 4.1, GPT‑6.3 Astra obtiene puntuaciones más altas que Gemini 4 Neon y Claude Fable 5.2, a una décima parte del costo por tarea de Fable. El análisis artificial todavía califica a Fable…"
+    },
+    {
+      "id": "af8eb22d95cc",
+      "title": "Chrome adopta el formato abierto SKILL.md: las skills de otros agentes ya funcionan en Gemini",
+      "summary": "Artículo publicado en Diario TI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Diario TI",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KN0Q1cllCUWRqeHZfNkMwbXU0MmE0UnZ4MEhIbURueUs0cktBakxNeTNDM3FtU014U2Y4QXduNFNMTV95a2JLSVg2M2VsYjNoLXlBR05jaTMxcWFxaUtBclRUcGZFbGIyQWZJaG93LUhVSm1sMENubFpuNDliQQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "ce788a49f063",
+      "title": "ChatGPT: guía para transcribir voz con las herramientas de OpenAI",
+      "summary": "Artículo publicado en En Benalmadena. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "En Benalmadena",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CTG9RSzNwTktCT3A2ZlNVUThQWUNqMlVseEIwWFBwc0oxN3h0d2VrSnA5Ry1sLXJJYjVKWHNMUXR0dEJPYzRTbUpKN1dCZVVwb09wdlE1UnlSQm1FUUY0NjFDTjlwcmtsSV9OdE13V2Znem9JOF80cnpiRHo?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
     },
     {
       "id": "66cbba2ade81",
@@ -118,6 +327,59 @@
       ],
       "title_es": "Apple HomeView obtiene soporte para ChatGPT, Claude y Gemini con una nueva actualización",
       "summary_es": "Artículo publicado en The Apple Post. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "dd6ab14878e0",
+      "title": "An experiment with Claude reveals why giving AI agents more freedom may backfire",
+      "summary": "Artículo publicado en CryptoSlate. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "CryptoSlate",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSlFwM0l0bUpkbWttbzRSSGlnSEpMeF9wM3o3RnpqVVFhU3BJVy0yZkFMZDdlZUpXTjFvRnRsUkxGWEVUN0NibzRuSGRGM1pfRXoxSmZEVXlLYlFjbl9oaU9CMm8zaHRzODlHNWZkOGM5U1ZSU1pjX0QyenlMS0lrcW03WENrUGVBcHJHR2NUYnJpOHZITUFTbm8xZFNlLTlocjl1ZHRpOU8?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Un experimento con Claude revela por qué dar más libertad a los agentes de IA puede resultar contraproducente",
+      "summary_es": "Artículo publicado en CryptoSlate. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "24691a367114",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "Agregar compatibilidad con GraphQL a Datasette y ensamblar consultas con Datasette Agent (día de Adviento 11)",
+      "summary_es": "Agregar compatibilidad con GraphQL a Datasette y ensamblar consultas con el Agente de Datasette (Día de Adviento 11) El complemento datasette-graphql agrega un punto final GraphQL a Datasette, para que pueda ejecutar consultas GraphQL con sus datos en SQLite. La última versión de ese complemento agrega soporte para Datasette Agent, para que pueda obtener IA..."
+    },
+    {
+      "id": "24bf51649d73",
+      "title": "ASPACE reclama una estrategia estatal para garantizar derechos al 80% de las personas con parálisis cerebral",
+      "summary": "Artículo publicado en Radio Intereconomía. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Radio Intereconomía",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcTI1cnQ0YXNUTXFsVTZTYml3dFVmVmhGX0pKU0RsTkRFa2JNdU1VZDJQckZ3VHdlc3Vjandpd3ZXTzRjeXNRVGpwN3BhdWhpcFBmMmJCdmI1OHM0aElmNTRobFFSb3FOczNVeEk1WlhmOXBhSVlXZDFEUkxSR01ETFlwTzl2alJyVWNWOWdqOERibmYzMUR4QWw3QTE2Q2JIM1dZd1ZjT3FPREVPaUljSnB2bm0tM0t5TFE1SmhKb0dxbmttLU9hbHJhdTZiSU5fMFU1bm0zSUdrVm9HQ0lkeTRLb3RKOWRYUE04X9IB8gFBVV95cUxQTUxfSXc0SmMwV0I3dUJCc19qcU90aFh4aGMxUHREX2NqblVDZGRvMGl5eTV0VmZnMWhmX1UtMnhyZTBUMDlVcFZPR01kX055VENiZVZxUGdBX1oxem5PMzFwM0VfdDFSdUJCUFRJbm9Qc2h5SGpVZTFyTG9JdEUyUGZpckNQMEcyLXdFdlBsYUs1OWpUUU1MTHdMekJLSlhrSVpGOHR4cDVDVG4wNzVLZXU1cktNYnpoTUxTc19qTEJWU2Fya05FSnZhXzJyWVo2YlBYazUxSVQxLS0zZTI4SzZ3bG11QnRUSkY3U2J6THNsdw?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
     },
     {
       "id": "27b0974f2b95",
@@ -390,194 +652,6 @@
       "summary_es": "OpenAI está comprometiendo hasta 100 millones de dólares en préstamos al Fondo Acelerador de Vivienda. El objetivo es ayudar a que los proyectos de vivienda estancados en San Francisco comiencen a construirse."
     },
     {
-      "id": "35cab7677a15",
-      "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
-      "summary": "Artículo publicado en LawSites. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "LawSites",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRDNWRlNmQkt0Yjd1cHdOU0pvOU5CTENnYVV0VlZtZ0JiVDVEVVNRNDJNV0dJdExMSExLUEpObVpGV05Jd0h4Tkk1dlJMZXpndWVPSEtsYU84b0ZFd2QxOXhCbU16d3FyWVlDcGdTaXlsWW9NYkgxUl8zR2pJcmhtMTM4aVcyck5ORDBjRTZRempGUDVsbnpNMExKeTJ6VE1ubDRQWW5yWkdRVVloOEdmQ0lZazVBZUVMbEw0dGtxTzJROW53N2pjRldfblNfRGtKX1BFZGRvbzNqRnlaU0tkdA?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Introhive agrega nuevas herramientas de relación para tareas específicas a su servidor MCP, para obtener respuestas más rápidas en Claude y Copilot",
-      "summary_es": "Artículo publicado en LawSites. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "7786d2bdaf90",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Honrando a los defensores de los derechos humanos",
-      "summary_es": "En el Día de los Derechos Humanos, OpenAI comparte recursos para los defensores de los derechos humanos que utilizan la IA. Aprenda cómo proteger su cuenta, administrar datos y reportar inquietudes."
-    },
-    {
-      "id": "dec7e89a67cd",
-      "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
-      "summary": "Artículo publicado en 9to5Mac. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "9to5Mac",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcC04akVUdnZrWmd6UDZYMXJ2ck1lVVVnWko3WjRMOHktUGM0NnlVeEUyZnFIT0NlZ1Jrdi1BOFpYUUNEaldhd05qeTVBVEEzOGx6Q0cxVHpfLVBNWmJBR3RrNzhjRnBPQWZobUFFTHhNNk9CdmhXV3NPY0N3eEVHUkVLeXBVakJiNjdHWTdaM3dGdw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "HomeView agrega las aplicaciones ChatGPT, Claude y Gemini con una nueva actualización",
-      "summary_es": "Artículo publicado en 9to5Mac. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "6ccb40330105",
-      "title": "Google expande sus agentes Gemini a todas las empresas",
-      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "El Ecosistema Startup",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3lmNndZM3hrb3dBWE8xRXVGc0J0aHRlWGc4aG43OEpnZW5uODZSR3Z4UnFxTzdmTUMwMnpvOEdNaFJFNFhzR29MUDczNHA3UEpmeFlEN0lVUy1YWVU0cnlfR1o5VUQ1ZFZnY0xIM1dmSnY2cEZ4VDF3a2xiZktrRjNxanY5YWVOOG1QeHNR?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "f016aec91c20",
-      "title": "Google Cloud expande Gemini empresarial con agentes Minis y modelos de Anthropic y OpenAI",
-      "summary": "Artículo publicado en madboxpc. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "madboxpc",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CaklveGZxLThjQzZudll0TFd3bzlsdWZDNExmUG1ETUZiWnVkVVJ0dVB5TTJJenJabnl0aTNaYzc0OUsyWS1fV2dfM2NMaHNCUzhjY1BGTkVfZHZPZmlmWjFzU3I2bkhVWkpIcGxaamlWU1VXeUlZU3VMUnhsUGM?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "d154a5b76519",
-      "title": "Google 'Minis' Are Gemini AI Agents Built for Small, Repeatable Work Tasks",
-      "summary": "Artículo publicado en PCMag. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "PCMag",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNUVlNUxKMEtKM1o4SEFiRWpGYjNPWGRpSDMtbklxSHpmYTJJWFdGYnpLMFd1d2tDbjVHeWZXVTAzT29oRC1ZbDI1VGt4TnJYNkphM25PeXZmbEZBeDBKeTdLQ2Npdi15N1BwWThBTXlxbm5ERTA2bkhTc0FnbE1VUllJbEZKOUhPNDNvdUNoYUlBV01qLUQ2di1RSm5ZQkE?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Los 'Minis' de Google son agentes de IA Gemini diseñados para tareas de trabajo pequeñas y repetibles",
-      "summary_es": "Artículo publicado en PCMag. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "b61b52c421c2",
-      "title": "Gemini en Chrome ya aplica tus skills de IA solo",
-      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "El Ecosistema Startup",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0tmRjFGenlTcEYwWlMzY05DMnhpUkJuZElUaXhDYXU4Q3Y5V2tUWjlFTlhJZFdoaUFMdG5HTHg1V0Q3c25tUlNnUXJTMGdubnJPUC1pQzZjd0ZJNkNvR204aHg0eDRRM2dQNnVoT1dObGxiaEZCb0tKWm1sSnlHVHRxREZtUQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "ed67e753f044",
-      "title": "Empresas en ChatGPT: guía para concesionarios y compraventas",
-      "summary": "Artículo publicado en Coches.net. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Coches.net",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYi1wck5zMndHTUc3dGpUeG9TWkVIQjJxSndTc0ZaY2VmWGlPeHZwak5yQ3VScS1jeWNzVENxUkE3TV9ySzV3WllkaEYxZlhyYzNENUh3V0o2dkljRkk1Y1BGOEZwX1RIRUVqejZlZTV6VGhzN0RibU1wZDBJZmpnTTNSSFJWZVJ3anBubg?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "b660281f1736",
-      "title": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates",
-      "summary": "Artículo publicado en Search Engine Roundtable. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Search Engine Roundtable",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CT1I4ZTU0MFZGRnNiVDhzRE8wYV9hUkswb3BIZGtBcmNjMU9DblhlekRBcm9rUHRjMF83aVZNRkl6WUVWYW54UUhTQjhYZmF5c0NKUDFjOHJpbmxteC1wZ19HU0RRRy15VHgw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Anuncios ChatGPT: comparta enlaces de agentes comerciales, nuevos diseños de anuncios para agentes comerciales y actualizaciones de feeds de productos",
-      "summary_es": "Artículo publicado en Search Engine Roundtable. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "0228e73b7f36",
-      "title": "Anthropic libera Claude Duet en 153 países para competir los agentes rivales Dots, Muse e Instinct",
-      "summary": "Artículo publicado en Business Insider España. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Business Insider España",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRTFtLXNNOGlLSUJSZ1F5elJSeFllM3dVWkpJNjJ3MDJFakZvdUV1Z2FaN083MjdtY281NmRtVjZlcDdoSy1uZkFJdUQya2F6OU9KQ2xIRi1wN1RlYnY1cGpzZVlTV3p4ZFYyaGZvbi1oU0hlSW83VVVKQ3p2R3VoWC1oUlhMMHdDc2tsTTRsUktLWUgycm1xaEtHRFZYRFFTOUc4SFAtdUVIbEZkc2NwMHFNUmdmVkNNcnhSVDBjZmpndUEwTi03RGdkM1pXQjZIVTZObWNwdERTblpKUWUwXw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "dafe55177980",
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Información de privacidad adicional para usuarios australianos",
-      "summary_es": "Conozca qué información personal pueden utilizar los programas informáticos de OpenAI para administrar cuentas y personalizar servicios para usuarios australianos."
-    },
-    {
       "id": "9b680d43c7a7",
       "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
       "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the…",
@@ -595,63 +669,6 @@
       ],
       "title_es": "dbshare.town publica bases de datos SQLite a través del protocolo AT y Bluesky",
       "summary_es": "dbshare.town de Alex García es una nueva plataforma para compartir bases de datos SQLite sobre la red social distribuida AT Protocol de Bluesky. El protocolo AT se utiliza principalmente para publicaciones, imágenes y vídeos de redes sociales, pero el mecanismo subyacente PDS (servidor de datos personales) también puede alojar archivos de otros tipos, y..."
-    },
-    {
-      "id": "74acf762d6c9",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-09",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "datasette-llama-servidor-mac 1.1.1a0",
-      "summary_es": "Lanzamiento: datasette-llama-server-mac 1.1.1a0 Un pequeño y atrevido complemento que incluye el último binario de macOS compilado de llama-server de llama.cpp. Creé esto para poder incluir este resumen uvx en mi video de demostración y hacer que inicie una combinación funcional de Datasette + Datasette Agent + llama-server con un solo comando..."
-    },
-    {
-      "id": "821a1ce509ba",
-      "title": "datasette-llama-server 0.1a0",
-      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-09",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "conjunto de datos-llama-servidor 0.1a0",
-      "summary_es": "Lanzamiento: datasette-llama-server 0.1a0 El binario llama-server del proyecto llama.cpp es una joya: puede servir cualquier modelo GGUF de Hugging Face con una API compatible con OpenAI (tanto para completar el chat como para variar las respuestas) y también una ordenada interfaz de usuario de JavaScript. El servidor también proporciona puntos finales API HTTP para cargar…"
-    },
-    {
-      "id": "9a544c8f03f1",
-      "title": "datasette 1.0a48",
-      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-09",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "conjunto de datos 1.0a48",
-      "summary_es": "Versión: datasette 1.0a48 Otra versión importante de la serie Datasette alfa: un nuevo formulario de filtro de tabla, que ahora incluye búsqueda de autocompletar con claves externas y valores comunes. Hay una demostración en vídeo en las relaciones públicas. Una interfaz de usuario muy mejorada para crear tokens API restringidos. Lo demostré en..."
     },
     {
       "id": "5549048c87f0",
@@ -702,6 +719,44 @@
         "Impresión 3D",
         "Bajo coste"
       ]
+    },
+    {
+      "id": "d3638f960455",
+      "title": "Feasibility and Usability of a Home-Based Digital Neurorehabilitation Ecosystem for Sustained Therapy Poststroke: NEST Multicenter Feasibility Study",
+      "summary": "Background Stroke remains a leading cause of long-term disability, with upper limb impairments affecting the survivors' daily lives. Home-based rehabilitation offers a promising approach, but traditional methods are limited by poor engagement, adherence, and personalization. Digital solutions integrating serious games, wearable monitoring, and intelligent…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Rodriguez Gonzalez S, Matijsen M, Stara V, Leonzi S, Antognoli L, Zaher S, Keijsers N, Riccardi GR, Rubio Ballester B…",
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138434/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Acceso abierto"
+      ],
+      "title_es": "Viabilidad y usabilidad de un ecosistema de neurorrehabilitación digital domiciliario para la terapia sostenida después de un accidente cerebrovascular: estudio de viabilidad multicéntrico NEST",
+      "summary_es": "Antecedentes El accidente cerebrovascular sigue siendo una de las principales causas de discapacidad a largo plazo y las deficiencias de las extremidades superiores afectan la vida diaria de los supervivientes. La rehabilitación domiciliaria ofrece un enfoque prometedor, pero los métodos tradicionales están limitados por la escasa participación, adherencia y personalización…"
+    },
+    {
+      "id": "8ba0bf4d9d3c",
+      "title": "A Human-Centered Mixed-Reality Application for Augmentative and Alternative Communication and Environmental Control via Eye Gaze: Usability Study",
+      "summary": "Background People with motor impairment often rely on augmentative and alternative communication (AAC) and/or environmental control systems controlled by screen-based eye-tracking devices. These systems experience many limitations, such as bulkiness, poor portability, and susceptibility to movement-related calibration errors. Mixed reality (MR) technologies…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Psoroulas G, Randazzo M, Salatino C, Cagliani L, Spinelli F, Consentino C, Ramella M, Converti RM, Gower V.",
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138544/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Acceso abierto"
+      ],
+      "title_es": "Una aplicación de realidad mixta centrada en el ser humano para la comunicación aumentativa y alternativa y el control ambiental a través de la mirada: estudio de usabilidad",
+      "summary_es": "Antecedentes Las personas con discapacidad motora a menudo dependen de sistemas de comunicación aumentativa y alternativa (CAA) y/o de control ambiental controlados por dispositivos de seguimiento ocular basados ​​en pantallas. Estos sistemas experimentan muchas limitaciones, como volumen, mala portabilidad y susceptibilidad a errores de calibración relacionados con el…"
     },
     {
       "id": "1375da42f364",
@@ -880,6 +935,25 @@
       "summary_es": "Objetivos Determinar la confiabilidad y validez de constructo del análisis mecanográfico de la marcha (Leonardo Mechanograph®-Gangway) en pacientes pediátricos con parálisis cerebral (PC) en comparación con pruebas clínicas estandarizadas para la evaluación de las habilidades motoras gruesas (GMFM-66, 1MWT, 6MWT). Métodos Estudio retrospectivo de 846 pacientes con PC (GMFCS…"
     },
     {
+      "id": "6ecb8ba4677b",
+      "title": "Occupational therapy practices in preventing and managing pressure injuries for National Disability Insurance Scheme participants: A cross-sectional survey",
+      "summary": "Introduction Pressure injuries are largely preventable but debilitating and costly to both individuals who acquire them and health-care systems. The National Disability Insurance Scheme (NDIS) supports Australians with a permanent and significant disability to manage pressure injuries. This study aimed to explore occupational therapy practice in pressure…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Merlin M, Coxon K, Kersten M, Brabrook C, Rose A.",
+      "date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139429/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Acceso abierto"
+      ],
+      "title_es": "Prácticas de terapia ocupacional en la prevención y el tratamiento de las lesiones por presión para los participantes del Plan Nacional de Seguro de Incapacidad: una encuesta transversal",
+      "summary_es": "Introducción Las lesiones por presión se pueden prevenir en gran medida, pero son debilitantes y costosas tanto para las personas que las adquieren como para los sistemas de atención sanitaria. El Plan Nacional de Seguro de Incapacidad (NDIS) ayuda a los australianos con una discapacidad permanente y significativa a gestionar las lesiones por presión. Este estudio tuvo como…"
+    },
+    {
       "id": "d779c265cd20",
       "title": "Instrumented lower limb phantom with 3D printed soft sensor to measure forces applied by a soft exosuit",
       "summary": "Background Development of physical rehabilitation devices, such as exoskeletons and exosuits, can be a tedious process involving multiple iterations of testing prototype designs on humans. The impact of the device on the human body, for example in terms of increased joint forces, is hard to measure and quantify at the design stage. This study develops an…",
@@ -1003,13 +1077,13 @@
       "summary_es": "Objetivo Describir el uso y seguimiento de dispositivos específicos y examinar las asociaciones con fallas autopercibidas del dispositivo en una muestra municipal. Diseño Encuesta analítica transversal. Sujetos 62 usuarios de dispositivos de asistencia que viven en la comunidad proporcionados a través de un sistema municipal japonés de bienestar para discapacitados. Métodos Se…"
     },
     {
-      "id": "8de68eb8aeb6",
+      "id": "447e7635a6ef",
       "title": "Fellowship Bible Church to Give Away More Than 150 Switch-Adapted Toys",
-      "summary": "Artículo publicado en Carroll County Mirror-Democrat. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Carroll County Mirror-Democrat",
+      "summary": "Artículo publicado en markets.businessinsider.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "markets.businessinsider.com",
       "authors": "",
       "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbVR1VUFBd2pVbkNPNXZGNk8zRGVqbGtVLTVrd242RGQ2dzFnVnVKZFlCXzk1NVJIU3Q0NUI5VVNLQmdNcXlJOXpEd2FLZFExZ0Z6V2ZVZGZTdlhsWDhrYzlmZEZ1RXNkaE5EdUZoSW5OTmRCXzEtT0k5dnlaTnVKbzdfaE9Gdnhxcm1WZEEzYUJNRkZXWFg1WGZ0VVJJWWpadmt0M0tTY2l1UDZZSmItRGhmR1VhOGs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaEd6VFJYd0FsWGQtd2R0S3VIZEFjdXRuajUtM2NqVHBqOUZjaUtrcU9IZTU0eGJqbXNSTjc1LWpsTXRTQkVaX0pURWl4Z3lqeEN1VFloRGhqRjRGd0JkbUl4ZTBNeVp4bFNfOEY1eUdXZDctS292eHR3VkhITWZhdHNpSnkxVnAxMk1UUl9DWXd6SFhDYXpwbDh6V3JsdnRORURaT19XM1lNUjl4cTA3cm04bm9QNmFmVVc1eVVXOW96anY4eDB2aQ?oc=5",
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "en",
       "type": "recurso_3d",
@@ -1018,7 +1092,7 @@
         "Impresión 3D"
       ],
       "title_es": "Fellowship Bible Church regalará más de 150 juguetes adaptados al interruptor",
-      "summary_es": "Artículo publicado en Carroll County Mirror-Democrat. Pulsa en «Abrir fuente original» para leer el contenido completo."
+      "summary_es": "Artículo publicado en markets.businessinsider.com. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "ab71ab4ce8fa",
@@ -1054,6 +1128,24 @@
       ],
       "title_es": "Explorando los determinantes sociales de la salud y la calidad de vida entre personas con limitaciones funcionales en comunidades de bajos ingresos en los Estados Unidos.",
       "summary_es": "Propósito Los adultos con limitaciones en las actividades de la vida diaria (AVD) en comunidades de bajos ingresos enfrentan un riesgo elevado de mala calidad de vida (QOL), sin embargo, la mayoría de las investigaciones sobre calidad de vida que utilizan el WHOQOL-BREF se han realizado en poblaciones generales o fuera de los EE. UU. Este estudio examinó las asociaciones entre…"
+    },
+    {
+      "id": "fd00df2caff2",
+      "title": "Reliability of Theia3D for tracking lower extremity joint kinematics during barefoot overground walking in children with cerebral palsy",
+      "summary": "The purpose of this study was to determine the reliability of Theia3D for tracking lower-extremity joint kinematics during barefoot overground walking in children with cerebral palsy (CP). Ten children with spastic CP, GMFCS I-II, performed three sessions of overground barefoot walking while eight FLIR cameras recorded video. On average, sessions were…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Barbuto AE, Mitchell K, Bickley C, Fiss A, Dugan EL.",
+      "date": "2026-11-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084891/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral"
+      ],
+      "title_es": "Fiabilidad de Theia3D para el seguimiento de la cinemática de las articulaciones de las extremidades inferiores durante la marcha descalza sobre el suelo en niños con parálisis cerebral",
+      "summary_es": "El propósito de este estudio fue determinar la confiabilidad de Theia3D para rastrear la cinemática de las articulaciones de las extremidades inferiores durante la caminata descalza sobre el suelo en niños con parálisis cerebral (PC). Diez niños con parálisis cerebral espástica, GMFCS I-II, realizaron tres sesiones de caminata descalza sobre el suelo mientras ocho cámaras FLIR…"
     },
     {
       "id": "ecb6f45043e8",
@@ -1443,6 +1535,25 @@
       "summary_es": "Publicación científica indexada en Europe PMC / PubMed. Tipo: Conference Proceedings, abstract."
     },
     {
+      "id": "e27563ac8cfa",
+      "title": "Are S1 Pedicle Screws Necessary in Pelvic Fixation for Neuromuscular Scoliosis? A Multicenter Analysis",
+      "summary": "Background Children with neuromuscular scoliosis (NMS) frequently require posterior spinal fusions (PSFs) with pelvic fixation using iliac screws (ISs) or sacral-alar-iliac (SAI) screws. The role of supplemental S1 screws in construct stability and outcomes remains debated. This study evaluates whether adding S1 screws to IS or SAI constructs improves…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Hoopes H, Diejomaoh T, Lima JM, Bedell C, Johnson M, Jain A, Samdani A, Harms Study Group, Brooks JT.",
+      "date": "2026-10-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140512/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Acceso abierto"
+      ],
+      "title_es": "¿Son necesarios los tornillos pediculares S1 en la fijación pélvica de la escoliosis neuromuscular? Un análisis multicéntrico",
+      "summary_es": "Antecedentes Los niños con escoliosis neuromuscular (ENM) con frecuencia requieren fusiones espinales posteriores (PSF) con fijación pélvica mediante tornillos ilíacos (IS) o tornillos sacro-alar-ilíacos (SAI). El papel de los tornillos S1 suplementarios en la estabilidad del constructo y los resultados sigue siendo objeto de debate. Este estudio evalúa si agregar tornillos S1…"
+    },
+    {
       "id": "3e4f45656c82",
       "title": "La Fisioterapia frente a la parálisis cerebral",
       "summary": "Artículo publicado en Diario Sanitario. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -1650,24 +1761,6 @@
       ]
     },
     {
-      "id": "615031b4bf03",
-      "title": "Early motor behavior reflects neurologic involvement in infants with congenital heart disease",
-      "summary": "Background Infants with congenital heart disease (CHD) demonstrate early differences in brain development and are at increased likelihood for neurodevelopmental delays. Spontaneous motor behavior reflects early neurologic function but remains poorly characterized in CHD. Objective To compare spontaneous motor behavior between infants with CHD and typically…",
-      "source": "PubMed / Europe PMC",
-      "authors": "Peyton C, Boswell L, Crean AM, Hahn E, Hill J, Mann I, O'Connor A, Stein K, Vogel C, deRegnier RA.",
-      "date": "2026-09-14",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42743620/",
-      "category": "Evidencia en Fisioterapia",
-      "language": "en",
-      "type": "cientifico",
-      "tags": [
-        "PubMed / Europe PMC",
-        "Parálisis cerebral"
-      ],
-      "title_es": "El comportamiento motor temprano refleja la afectación neurológica en bebés con cardiopatía congénita",
-      "summary_es": "Antecedentes Los bebés con cardiopatía congénita (CHD) demuestran diferencias tempranas en el desarrollo del cerebro y tienen una mayor probabilidad de sufrir retrasos en el desarrollo neurológico. El comportamiento motor espontáneo refleja la función neurológica temprana, pero sigue estando mal caracterizado en la enfermedad coronaria. Objetivo Comparar el comportamiento…"
-    },
-    {
       "id": "f835e1aa8d2e",
       "title": "Adaptaciones de bajo coste facilitan a las personas con discapacidad jugar, escribir y utilizar la tecnología",
       "summary": "Artículo publicado en Titularísimos. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -1714,25 +1807,6 @@
         "Grandes apoyos",
         "Participación"
       ]
-    },
-    {
-      "id": "489d2e781a18",
-      "title": "Revisiting the Original Narakas Classification of Brachial Plexus Birth Injuries",
-      "summary": "Purpose Accurate classification of brachial plexus birth injury (BPBI) is critical for predicting outcomes and guiding early intervention. In 1987, Narakas introduced the first widely adopted system. Over time, misquotations and reinterpretations have obscured the work, conflating group definitions, exaggerating recovery rates, and misrepresenting…",
-      "source": "PubMed / Europe PMC",
-      "authors": "Robbins V, Zhu S, Zlotolow DA, Meisel E, Koehler SM.",
-      "date": "2026-09-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42741263/",
-      "category": "Evidencia en Fisioterapia",
-      "language": "en",
-      "type": "cientifico",
-      "tags": [
-        "PubMed / Europe PMC",
-        "Parálisis cerebral",
-        "Acceso abierto"
-      ],
-      "title_es": "Revisando la clasificación original de Narakas de las lesiones de nacimiento del plexo braquial",
-      "summary_es": "Propósito La clasificación precisa de la lesión del nacimiento del plexo braquial (BPBI) es fundamental para predecir los resultados y guiar la intervención temprana. En 1987, Narakas introdujo el primer sistema ampliamente adoptado. Con el tiempo, las citas erróneas y las reinterpretaciones han oscurecido el trabajo, mezclando definiciones de grupo, exagerando las tasas de…"
     },
     {
       "id": "3204e6c25976",
@@ -1819,6 +1893,42 @@
         "Impresión 3D",
         "Bajo coste"
       ]
+    },
+    {
+      "id": "721a2bfb6fd7",
+      "title": "Design for replicability in open-source distributed assistive technology for low-resource settings: a case study of two-piece 3D-printed forearm crutches",
+      "summary": "Purpose Distributed manufacturing of open-source assistive technology shows potential to offer accessible, affordable, and customisable solutions for users in low-resource contexts. Their real-world adoption, however, depends not only on the availability of openly shared designs but also on their replicability when fabricated in different local contexts…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Romani A, Nansubuga RK, Mottaghi M, Munang D, Bow Pearce E, Viswanathan P, Jenkyn T, Loubani T, Reeves JM, Pearce JM.",
+      "date": "2026-07-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42475284/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada"
+      ],
+      "title_es": "Diseño para la replicabilidad en tecnología de asistencia distribuida de código abierto para entornos de bajos recursos: un estudio de caso de muletas de antebrazo de dos piezas impresas en 3D",
+      "summary_es": "Propósito La fabricación distribuida de tecnología de asistencia de código abierto muestra potencial para ofrecer soluciones accesibles, asequibles y personalizables para usuarios en contextos de bajos recursos. Sin embargo, su adopción en el mundo real depende no sólo de la disponibilidad de diseños abiertamente compartidos sino también de su replicabilidad cuando se fabrican…"
+    },
+    {
+      "id": "094d2036a80d",
+      "title": "Assistive technology prototype for autonomous feeding: preliminary tests in the home environment of people with disabilities",
+      "summary": "Purpose This paper presents the proposed concept, prototype manufacturing, and user evaluation of an innovative adaptive dishware to assist people with upper limb impairments during feeding. Materials and methods From an initial conceptual solution previously published by our research group, the design team identified functionality aspects to be improved…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Agnelli Martinez LB, Ferreira KC, Barbosa Santos G, Rodrigues ASL, Andrade Martinez R, de Castro Silveira Z.",
+      "date": "2026-07-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42435058/",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Evidencia aplicada"
+      ],
+      "title_es": "Prototipo de tecnología asistiva para alimentación autónoma: pruebas preliminares en el entorno doméstico de personas con discapacidad",
+      "summary_es": "Propósito Este artículo presenta el concepto propuesto, la fabricación del prototipo y la evaluación del usuario de una vajilla adaptativa innovadora para ayudar a las personas con discapacidades en las extremidades superiores durante la alimentación. Materiales y métodos A partir de una solución conceptual inicial previamente publicada por nuestro grupo de investigación, el…"
     },
     {
       "id": "a11403a75c59",
@@ -1908,24 +2018,6 @@
       "summary_es": "Objetivo Este estudio cualitativo descriptivo exploró la transición a la edad adulta de jóvenes con parálisis cerebral (PC), recopilando perspectivas de jóvenes, padres y profesionales de la salud. Método Se realizaron 21 entrevistas semiestructuradas a jóvenes con PC de 16 a 22 años y a sus padres, y se realizaron 27 entrevistas a…"
     },
     {
-      "id": "dd1844fe3dc9",
-      "title": "From jar openers to key grippers, devices designed by UF students help people with disabilities",
-      "summary": "Artículo publicado en University of Florida. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "University of Florida",
-      "authors": "",
-      "date": "2026-04-20",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzSDd2Wm15eElNeEZSNm1ESWpGc3dkMldKeG9uT1hXbE1iTW12ZDUxN29QbDRaU1pqRDltX3ByNUJra0R3LWFtV0lHUjNNQm42MFpvYU1aTnBfejQ?oc=5",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Open Source",
-        "Impresión 3D"
-      ],
-      "title_es": "Desde abridores de frascos hasta agarradores de llaves, los dispositivos diseñados por estudiantes de la UF ayudan a las personas con discapacidades",
-      "summary_es": "Artículo publicado en University of Florida. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
       "id": "054c659e0a78",
       "title": "Tecnología para recuperar movimiento: Aspace incorpora un robot para la rehabilitación de personas con discapacidad",
       "summary": "Artículo publicado en Tribuna de Salamanca.. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -1977,42 +2069,6 @@
       "summary_es": "Propósito Este estudio se centró en cómo los adultos con parálisis cerebral enfrentaron con éxito el capacitismo durante los encuentros con otros y afrontaron con éxito el capacitismo en general. Métodos Adultos con parálisis cerebral dirigieron este proyecto crítico de investigación de acción participativa, en el que diez adultos con parálisis cerebral compartieron sus…"
     },
     {
-      "id": "85275b5ecab2",
-      "title": "'I don’t like to be limited': Sask. man using 3D printing to help disabled people navigate everyday tasks",
-      "summary": "Artículo publicado en CBC. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "CBC",
-      "authors": "",
-      "date": "2025-10-20",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSVl6bEdPVTk5R3I4QzNWbmtYVWxySGVBdkswSGRMUTdfWFZLTDRaV3lPUzNoWkwwd3FCeENwTmdzRHdiZGYzRENlbGdFcWVKVmNlM1pleHduYXhRRWdPdmlEQU9ZSExoT1FyYnZXWTBXNzBDZUhKaXFsaFNaNk1FSTRzRENMMXUxcllZYl82T2JFUXZadkpkZmpB?oc=5",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Open Source",
-        "Impresión 3D"
-      ],
-      "title_es": "'No me gusta que me limiten': Sask. Hombre que utiliza la impresión 3D para ayudar a las personas discapacitadas a realizar tareas cotidianas",
-      "summary_es": "Artículo publicado en CBC. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "f5b62aac761d",
-      "title": "3D-Printed Guide for Thumb Carpometacarpal Prosthesis in Low Bone Stock",
-      "summary": "Background Thumb carpometacarpal (CMC) joint arthritis is a common and limiting condition of the hand in the elderly population. This can often lead to Z-deformity and compromised grip strength. While prosthetic arthroplasty has improved treatment outcomes, patients with low bone stock still present technical challenges. Standard techniques may risk poor…",
-      "source": "PubMed / Europe PMC",
-      "authors": "Matiotti-Neto M, Ruggiero GM.",
-      "date": "2025-10-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42788169/",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Impresión 3D",
-        "Evidencia aplicada"
-      ],
-      "title_es": "Guía impresa en 3D para prótesis carpometacarpiana del pulgar en tejido óseo bajo",
-      "summary_es": "Antecedentes La artritis de la articulación carpometacarpiana (CMC) del pulgar es una afección común y limitante de la mano en la población de edad avanzada. Esto a menudo puede provocar una deformidad en Z y una fuerza de agarre comprometida. Si bien la artroplastia protésica ha mejorado los resultados del tratamiento, los pacientes con baja reserva ósea todavía presentan…"
-    },
-    {
       "id": "9c0eba745b6d",
       "title": "Development and Preliminary Efficacy Trial of DIVERSE: A Curriculum for Job Coaches, Employers, and Family Members Supporting Autistic Individuals and People with Intellectual and Developmental Disabilities in the Workplace",
       "summary": "Background Individuals with intellectual and developmental disabilities (I/DD), including autistic individuals, face challenges in securing and maintaining competitive employment. To fill this gap, the research team developed and conducted a pilot prospective cohort trial of a training curriculum for job coaches, employers, and family members to increase…",
@@ -2029,24 +2085,6 @@
       ],
       "title_es": "Prueba de desarrollo y eficacia preliminar de DIVERSE: un plan de estudios para asesores laborales, empleadores y familiares que apoyan a personas autistas y personas con discapacidades intelectuales y del desarrollo en el lugar de trabajo",
       "summary_es": "Antecedentes Las personas con discapacidades intelectuales y del desarrollo (I/DD), incluidas las personas autistas, enfrentan desafíos para conseguir y mantener un empleo competitivo. Para llenar este vacío, el equipo de investigación desarrolló y llevó a cabo una prueba piloto de cohorte prospectiva de un plan de estudios de capacitación para capacitadores laborales…"
-    },
-    {
-      "id": "8ca4578486e6",
-      "title": "Makers Making Change helps people with disabilities using 3D printing technology",
-      "summary": "Artículo publicado en Edmonton Journal. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Edmonton Journal",
-      "authors": "",
-      "date": "2023-02-27",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa0pZZVRRWFd3U1ZCMWp5aElBcHJRcTFubzZubzNzSUNUaDZoc29qOHZoaG00M1prYXprRGVTb0ZFVnVlUHh2YzBmdVN2Tmk5XzN1ZEtzTW00a2x6VUVvWHZvRUxOQ3JqdkpaT1A0bXJ3bXFoQUJDZFA4OVZVWWVURThmUFBYd3JoT0YwanR3Y09WQjlhZTZSU2xQaEJ4Q3NuLWdoZVJnM0NmV09FVUlrSFAyQlg?oc=5",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Open Source",
-        "Impresión 3D"
-      ],
-      "title_es": "Makers Making Change ayuda a personas con discapacidad mediante tecnología de impresión 3D",
-      "summary_es": "Artículo publicado en Edmonton Journal. Pulsa en «Abrir fuente original» para leer el contenido completo."
     }
   ]
 }
