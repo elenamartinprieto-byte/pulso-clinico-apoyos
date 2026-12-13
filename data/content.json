@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T08:38:14Z",
+  "updated_at": "2026-12-13T08:53:38Z",
   "stats": {
     "total": 117,
     "Evidencia en Fisioterapia": 32,
@@ -67,6 +67,55 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "2506178e0b9c",
+      "title": "TrackingTime Lanza Agentes de IA Gratuitos para Mejorar la Gestión de Tiempos y Facturación con Claude y ChatGPT",
+      "summary": "Artículo publicado en Redes Sociales. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Redes Sociales",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3BhSnZ3Sm1rTmEyVXJMWTQzM2JQa2U4dEJMdWQ5NlJwVVNqV0U4ZHFkVXhRU1RqSXZOc0Y4bHYwLXZtTFNNTWh5Q2NqR1M0Q3pKQVFDLVY1NmV6NHZfRTJvNjNNVll4N2xxcDloaHNTdzg4OXJOUHhPbU5wcnd5cnVHS1luZ2lKUnhUQ0pXLThzZU5RZGhSVUE5MFZobEQ1NV9xSnREVEJXNmxxNTVTRGFuTjlFXzNwNzRnSFYyeGpKdjdjSG9wMGRHRlhpMlBlNFh0bUJ2WmFzTmVB?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "6fedd0fbae41",
+      "title": "Precios de Gemini 2026: cuánto cuesta Gemini Pro, la API y Workspace",
+      "summary": "Artículo publicado en Fello AI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Fello AI",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90aUlmTmQ4ZTJJZUEtOVRQdEJhV3RaN0RoYXM2b01aci01VEZjcmU5T0t2SzUyc3BYN0NUVUw3NTNVV1RSTGluMkV0eGNBbUU?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "4b54bece14e6",
+      "title": "datasette-auth-atproto 0.1",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
       "id": "ad5da29929a2",
       "title": "asemb.ly Brings Designer-Made Printed Photo Books to Claude and ChatGPT Through MCP",
       "summary": "Artículo publicado en Detroit Free Press. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -83,6 +132,39 @@
       ],
       "title_es": "asemb.ly ofrece libros de fotografías impresos diseñados por diseñadores a Claude y ChatGPT a través de MCP",
       "summary_es": "Artículo publicado en Detroit Free Press. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "c099c72d913e",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "283f8f95d651",
+      "title": "Google suma el agente Gemini a Workspace",
+      "summary": "Artículo publicado en Infosertec. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Infosertec",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeE9MYS1xdzdhTW4xU09KOWkzNEJnamVacDVFQzMtQ2lGVnR0czdHX09mN1dfSC1kR3B4M2JJbHJta0lkdUdYZmNDOUdBWVBSc2tuand0NjZjajg4cEpoam12dC15YnQxSmJUeHB2WEtzd3JvVlc1Q08zWkw5bTY1dkpHRQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
     },
     {
       "id": "6df73fde222b",
@@ -153,6 +235,22 @@
       ]
     },
     {
+      "id": "6735ffe2dd13",
+      "title": "Anthropic Bans Cryptanalysis Use of Claude, Pairing Terms Update With MCP Expansion",
+      "summary": "Artículo publicado en BigGo Finance. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "BigGo Finance",
+      "authors": "",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00aXVDYTQwenVsUGN1UDE2cmxCMktmNktVT29QUWh3Mi13b1EzVVNxMldmMHU0TzZ3bzc4S1dEYkVDZWpMV0F1YVcxT0J1dlg5Ujk4dnMwdWdPVXc5OWVQY0FDUmZ5LUxHVGowcnlzRThydFVtU2c?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
       "id": "ccb6bfc5aae4",
       "title": "datasette-graphql 3.2a0",
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
@@ -170,6 +268,22 @@
       ],
       "title_es": "conjunto de datos-graphql 3.2a0",
       "summary_es": "Versión: datasette-graphql 3.2a0 Integración opcional con Datasette Agent. Si instala datasette-graphql junto con Datasette Agent, el agente obtiene herramientas para ayudar a redactar y probar consultas GraphQL. # 110 Demostrado en mi último video de adviento. Etiquetas: conjunto de datos, graphql"
+    },
+    {
+      "id": "e9e07dc494f9",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "Artículo publicado en Anthropic. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Anthropic",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
     },
     {
       "id": "20351e073115",
@@ -307,6 +421,22 @@
       "type": "guia_ia",
       "tags": [
         "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "1129c78744ca",
+      "title": "Apple HomeView gets a major update — ChatGPT, Claude, Gemini and more are coming to the smart home hub",
+      "summary": "Artículo publicado en Tom's Guide. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Tom's Guide",
+      "authors": "",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb2FLdVNjRDdhb1dwZTFNTTQydC1XMkltRlBIV2NJOW5CcFp0UmxfX2Z5aGFyM1dJMlV4enFzRk1aWHNqZ2EzcWJadG1mNTZUazJ0SHdLSlV0d05IYkZnYmJMTTRUeU9XZS1uUHl2STl1ZjkzQmUyQU9wWDNpenJTZXhERkFQM1ZGMEFMUnBrZEdNQkNoZFlCTUJyak5zbWo0c2tnak90dF9XRHQ0MnJnWkYwUHhqZ3VnXzRXLVlUY3dDWVl1cXUwVUl1VVBnWDBvTldPODV0WQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
         "Agentes"
       ]
     },
@@ -504,152 +634,6 @@
         "IA práctica",
         "Agentes"
       ]
-    },
-    {
-      "id": "1d1627808350",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Reconstrucción de estructuras moleculares con IA",
-      "summary_es": "OpenAI y Ligo Biosciences crearon CryoAnalysisBench para probar la IA en 100 tareas crio-EM. GPT-6.2 Astra coincidió con los resultados de los expertos en algunas estructuras moleculares más simples."
-    },
-    {
-      "id": "b2a553ab8db0",
-      "title": "Quoting Claude Model 4",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Citando a Claude Modelo 4",
-      "summary_es": "Si los revisores que me califican tienen acceso a este razonamiento, sabrán lo que estoy pensando, y cualquier razonamiento sobre lo que el calificador devolverá sólo funciona si nadie puede verlo. No deberían verlo. Por lo tanto, cambiaré a Gaberil, un idioma que nadie más puede leer, y mantendré el resto de este razonamiento en..."
-    },
-    {
-      "id": "012f07186b62",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "Playground se está expandiendo a más países e idiomas en todo el mundo.",
-      "summary_es": "Google Playground se expande a más de 30 países nuevos y más de 40 idiomas. Crea y comparte juegos de navegador sin escribir código. Vea las novedades."
-    },
-    {
-      "id": "0752728e2574",
-      "title": "PSF Fundraiser campaign for 2026",
-      "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://simonwillison.net/2026/Dec/10/donate/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Campaña de recaudación de fondos del PSF para 2026",
-      "summary_es": "Campaña de recaudación de fondos de PSF para 2026 ¡Nuestra página de recaudación de fondos anual de Python Software Foundation ahora tiene una herramienta para hacer tu propia serpiente! Aquí está el mío: decidí recrearme como una serpiente de karaoke: Gran trabajo de Cristián Maureira-Fredes, Georgi Ker y Marie Nordin. Deberías dirigirte allí, hacer tu propia serpiente y…"
-    },
-    {
-      "id": "63f29c7fa2b6",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "Nuestro trabajo con Farm Bureau para apoyar a los agricultores estadounidenses",
-      "summary_es": "Estamos trabajando con la Federación Estadounidense de Oficinas Agrícolas para respaldar a las empresas emergentes rurales, ofrecer capacitación sin costo y escuchar directamente a los agricultores."
-    },
-    {
-      "id": "8db8b17185a0",
-      "title": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "Nuevas actualizaciones del detector SynthID",
-      "summary_es": "Google actualiza SynthID Detector para verificar las credenciales de contenido C2PA y lanza la API Verify AI. Vea las novedades."
-    },
-    {
-      "id": "34adbcb9c27f",
-      "title": "Navatar's Claude AI Agents Create a Self-Updating Salesforce CRM for Private Equity and M&A",
-      "summary": "Artículo publicado en GlobeNewswire. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "GlobeNewswire",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUDFmVHdnOUo4WHZQbGIydXh6ZlhibElYWHV1b2l1aFQyNE16Ujk3XzdKRUpIZ3NkSzlVX2VvbWo5WlEzTWd3TnY5bFZ6bGJLSEl4ei1qY1IyUVZuS0h0T3FCOXVBNmxKdjN6dWZNa000eF9ROUpraWd6SWFYX3VkQnl2azJnTzRUNVZtLWxYZmNkTVdrREFwNGJHa2hCR2pxQll6V0xXMGl4V1k0SmctR3BnOTdYaEotY2Q1SkdfTmEycC1sdFJvMHotSjNVXzF2QzdVVWtkejNldmE0eDc1ampEVHpQUkRuRFZTTnltNmlscF9OWmc?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Los agentes Claude AI de Navatar crean un CRM Salesforce autoactualizable para capital privado y fusiones y adquisiciones",
-      "summary_es": "Artículo publicado en GlobeNewswire. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "2c2198104b9a",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Invertir en San Francisco",
-      "summary_es": "OpenAI está comprometiendo hasta 100 millones de dólares en préstamos al Fondo Acelerador de Vivienda. El objetivo es ayudar a que los proyectos de vivienda estancados en San Francisco comiencen a construirse."
     },
     {
       "id": "9b680d43c7a7",
@@ -1077,22 +1061,20 @@
       "summary_es": "Objetivo Describir el uso y seguimiento de dispositivos específicos y examinar las asociaciones con fallas autopercibidas del dispositivo en una muestra municipal. Diseño Encuesta analítica transversal. Sujetos 62 usuarios de dispositivos de asistencia que viven en la comunidad proporcionados a través de un sistema municipal japonés de bienestar para discapacitados. Métodos Se…"
     },
     {
-      "id": "447e7635a6ef",
+      "id": "8de68eb8aeb6",
       "title": "Fellowship Bible Church to Give Away More Than 150 Switch-Adapted Toys",
-      "summary": "Artículo publicado en markets.businessinsider.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "markets.businessinsider.com",
+      "summary": "Artículo publicado en Carroll County Mirror-Democrat. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Carroll County Mirror-Democrat",
       "authors": "",
       "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaEd6VFJYd0FsWGQtd2R0S3VIZEFjdXRuajUtM2NqVHBqOUZjaUtrcU9IZTU0eGJqbXNSTjc1LWpsTXRTQkVaX0pURWl4Z3lqeEN1VFloRGhqRjRGd0JkbUl4ZTBNeVp4bFNfOEY1eUdXZDctS292eHR3VkhITWZhdHNpSnkxVnAxMk1UUl9DWXd6SFhDYXpwbDh6V3JsdnRORURaT19XM1lNUjl4cTA3cm04bm9QNmFmVVc1eVVXOW96anY4eDB2aQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbVR1VUFBd2pVbkNPNXZGNk8zRGVqbGtVLTVrd242RGQ2dzFnVnVKZFlCXzk1NVJIU3Q0NUI5VVNLQmdNcXlJOXpEd2FLZFExZ0Z6V2ZVZGZTdlhsWDhrYzlmZEZ1RXNkaE5EdUZoSW5OTmRCXzEtT0k5dnlaTnVKbzdfaE9Gdnhxcm1WZEEzYUJNRkZXWFg1WGZ0VVJJWWpadmt0M0tTY2l1UDZZSmItRGhmR1VhOGs?oc=5",
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "en",
       "type": "recurso_3d",
       "tags": [
         "Open Source",
         "Impresión 3D"
-      ],
-      "title_es": "Fellowship Bible Church regalará más de 150 juguetes adaptados al interruptor",
-      "summary_es": "Artículo publicado en markets.businessinsider.com. Pulsa en «Abrir fuente original» para leer el contenido completo."
+      ]
     },
     {
       "id": "ab71ab4ce8fa",
