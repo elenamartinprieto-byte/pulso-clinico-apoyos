@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T08:53:38Z",
+  "updated_at": "2026-12-14T09:26:53Z",
   "stats": {
-    "total": 117,
+    "total": 118,
     "Evidencia en Fisioterapia": 32,
-    "Grandes Necesidades de Apoyo": 21,
+    "Grandes Necesidades de Apoyo": 22,
     "Impresión 3D y Ayudas Técnicas": 32,
     "IA, Agentes y Casos Prácticos": 32
   },
@@ -67,6 +67,71 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "25f791e8ced3",
+      "title": "Google Integrates Gemini AI Agents Into Workspace With New Minis And Enterprise Automation Tools",
+      "summary": "Artículo publicado en Pulse 2.0. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Pulse 2.0",
+      "authors": "",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUw0MVFvelhOMllHWXhtVkpBN0NpaGV6YzVSWU12UEtGUVZ0anBMajNRaEJzSU1YTzAteFlrSUZON1U5Z2hGa3hsS21BYVVkSFNKenV1UHhYTUd5NFVoeFpmM3psOXRjeXVoaWRjNUxnUHFpQlIzSE42MTdDM2FYSTFMZ214OS1uenlQUklzOVUxN2NrM19STjhGeDhQemJOWHA4X0lOSEp5NThIMnYtaWhfMEx3cGM?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "4f785a4bf169",
+      "title": "Aspace-Jaén archivos",
+      "summary": "Artículo publicado en Hora Jaén. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Hora Jaén",
+      "authors": "",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ISnlobnFfSGo4NGowbUdubHdNbDNfY3pGblhnSWQyc3ZGNm9LR3ZFd2VIZndCaUVZUk1XNE81bUVhTl9ZWDVNWjRzcGpLQ2E5ZDMwZkZ3?oc=5",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "es",
+      "type": "noticia",
+      "tags": [
+        "Grandes apoyos",
+        "Participación"
+      ]
+    },
+    {
+      "id": "f3d352795430",
+      "title": "¿ChatGPT tiene límite de mensajes? Cuándo se restablece",
+      "summary": "Artículo publicado en Fello AI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Fello AI",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qWnlMaDQtZ0xHcTRkLU0tOUQ0TWJfV1pJeGwwRjgxdGVXcEdpTHRBVmhLY3BBMjVjVmZqdkJ1WkNCVncxc2tweVJPTWdvSzhaUEJV?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "e029c1264b5c",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
       "id": "2506178e0b9c",
       "title": "TrackingTime Lanza Agentes de IA Gratuitos para Mejorar la Gestión de Tiempos y Facturación con Claude y ChatGPT",
       "summary": "Artículo publicado en Redes Sociales. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -90,6 +155,119 @@
       "authors": "",
       "date": "2026-12-13",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90aUlmTmQ4ZTJJZUEtOVRQdEJhV3RaN0RoYXM2b01aci01VEZjcmU5T0t2SzUyc3BYN0NUVUw3NTNVV1RSTGluMkV0eGNBbUU?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "f70bacc8892b",
+      "title": "La impresión 3D, llave para impulsar soluciones personalizadas que mejoren la autonomía de las personas con discapacidad",
+      "summary": "Artículo publicado en iSanidad. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "iSanidad",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajFSdzlUYkVJME81WmhqaC1XcE94Sk5pYlYyQXRpaE5hN2lQLUdFcVFhUFRLR0EwT3V0ZnZJUDJobkVSb2hjdWNvZHVRZXotd09FYmNMbHJ3cndFYVFqSHpQbXBmM2N4U1pwSmthZGhnZmRpUjlKeHdPVTRvNndncFdxcG9Hd2NuTFdLSU81Q0VUNHBYMDJpNnhYZ0Q5NU9MNTJHanZNZnNYRHBZQjhqR004ajBBQ1NkNUhfa2ZNU3EyOG5QemlNa2U3XzlCUDV2QzJVUy0ySG05R0ZhdHJBMUlB?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "05c82dfec34d",
+      "title": "Jabra Evolve3 suma Google Gemini y audio MySound 2026",
+      "summary": "Artículo publicado en KarloBag.eu. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "KarloBag.eu",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeFNRVnU1QTlsME1VZ3FJZ2NGMWhUelR1UWY1MlpoUVdnVkk5Y3ZxU0pOaUhmejlUNEVkZUdHSGRCekY1X0VEQVRPSXZUSXRzdGo1QmVHZHVHemZGQktEc1hKU2JaMHJFdERnbnJ5ekpwRVlwSXBPdExIeks3aG9fYVMwNWJRWEdMaHp5eF9YNkItOHJBRzlYc0Y1WlVaalBpSVg2RzJLXzZmeDdpMFFFcUxseE1CdW1VY2pONGFn?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "88230b156873",
+      "title": "I let Claude Duet manage my life, and the most useful things it did were the ones I never asked for",
+      "summary": "Artículo publicado en XDA. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "XDA",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSE1vRnFnWGcyZFktWWhLWnRDXzNuMmxNazdVRHlWNXh0TEN1dmZNM3ZESVFpWEkwSkVnR19kU2NpZVpUd2w4cmkwd0Z5LW9Vb3ZHdlZ4Tnh5bkxCRGFvQ3hJa0Vsd2JxLUU3NThsUmpQUnZVbm5rOUtLM25EQnF3UnQ4UHktWVN1eVFDS3lB?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "565cbd0235ac",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "9d50c685c0de",
+      "title": "Estudio detecta resultados económicos inconsistentes en agentes de Claude",
+      "summary": "Artículo publicado en DiarioBitcoin. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "DiarioBitcoin",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmJwZGVZTTdoOEhWRXltV1Brb3dOd25oaEROcFQ5MnRHZDlHWVJFcjdqMV9udUVOcmFLWXdLUEpUQlZNVTVsZnBXSmZ2Zmgxb0lrVlZTQnlqZE8tUVZSUFRoNGwxWU9NdXFSTlMxeXNXMFJnQWdoOEJlMnVYVXl4bkU4d0drR3N5ZUdxenJrUG9ydDZ6TnRBLWRnaURzTHZPamoyU3R4NGk5RUNQR1VWVVNERGdadw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "fc4bc330976a",
+      "title": "Advisors Can Use Morningstar Research in ChatGPT, Claude and Copilot",
+      "summary": "Artículo publicado en 401k Specialist. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "401k Specialist",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1ZuQzFIUU5pYnNsMDhSNzc0eVh0TUo0dmVzVFJrMnFsd2ZSN3B2bnQ0R3FzcUlHWXpXUGJsX01Sbm9vWVRvM0g3MlRfNUNIcmxrUkpYNjA3dWN4bHdOSFB5WkdsZ2trUjV2MnQ5MEE4VkF2cm0xajlkaVVqaFVxaVp3?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "a59f24da1e12",
+      "title": "Adiós a la IA: guía práctica para cerrar tus cuentas en ChatGPT, Gemini, Claude y Copilot sin dejar cabos sueltos",
+      "summary": "Artículo publicado en MediaMendoza. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "MediaMendoza",
+      "authors": "",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc0M0MEhWME5CZjYzeTJRNloyQ3dFZ1Q3dk04Z1BoZlh2aEN6OUFBdlQ3aGs0SWx0VGNCNHBNMjFoS1dpRFNYczVsSmhpYW13dlh1NlpUVGtQak5Yc0F3MExJM29zalQ4SjFsRFJXYXRFYlBEV21HNnlzRmh1dG80TlQ5U2p6cjJVN2xrTnd2ZUMweU55U1VOblBrcDUwR1VrclRDV01IWWEtREd5VUNxallkYmNqb0VkNGJybC10TktEVEROM0tuOHo3N3JjcjREMk8yNXc0aGdtc3Y0ZW53VzNORlp2NVpwVE1V?oc=5",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "es",
       "type": "guia_ia",
@@ -459,43 +637,6 @@
       "summary_es": "Artículo publicado en The Apple Post. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
-      "id": "dd6ab14878e0",
-      "title": "An experiment with Claude reveals why giving AI agents more freedom may backfire",
-      "summary": "Artículo publicado en CryptoSlate. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "CryptoSlate",
-      "authors": "",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSlFwM0l0bUpkbWttbzRSSGlnSEpMeF9wM3o3RnpqVVFhU3BJVy0yZkFMZDdlZUpXTjFvRnRsUkxGWEVUN0NibzRuSGRGM1pfRXoxSmZEVXlLYlFjbl9oaU9CMm8zaHRzODlHNWZkOGM5U1ZSU1pjX0QyenlMS0lrcW03WENrUGVBcHJHR2NUYnJpOHZITUFTbm8xZFNlLTlocjl1ZHRpOU8?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Un experimento con Claude revela por qué dar más libertad a los agentes de IA puede resultar contraproducente",
-      "summary_es": "Artículo publicado en CryptoSlate. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "24691a367114",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-11",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Agregar compatibilidad con GraphQL a Datasette y ensamblar consultas con Datasette Agent (día de Adviento 11)",
-      "summary_es": "Agregar compatibilidad con GraphQL a Datasette y ensamblar consultas con el Agente de Datasette (Día de Adviento 11) El complemento datasette-graphql agrega un punto final GraphQL a Datasette, para que pueda ejecutar consultas GraphQL con sus datos en SQLite. La última versión de ese complemento agrega soporte para Datasette Agent, para que pueda obtener IA..."
-    },
-    {
       "id": "24bf51649d73",
       "title": "ASPACE reclama una estrategia estatal para garantizar derechos al 80% de las personas con parálisis cerebral",
       "summary": "Artículo publicado en Radio Intereconomía. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -509,130 +650,6 @@
       "tags": [
         "Grandes apoyos",
         "Participación"
-      ]
-    },
-    {
-      "id": "27b0974f2b95",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Migraciones de sqlite-utils, para aplicar repetidamente cambios de esquema a una base de datos SQLite (Día de Adviento 10)",
-      "summary_es": "Migraciones de sqlite-utils, para aplicar repetidamente cambios de esquema a una base de datos SQLite (Día de Adviento 10). Agregué migraciones de bases de datos a sqlite-utils en la versión 4 en julio, luego hoy las amplié para agregar comandos CLI para crear nuevas migraciones en la versión 4.3. El vídeo de hoy muestra cómo puede utilizar la herramienta CLI para crear..."
-    },
-    {
-      "id": "d8c334c32bd2",
-      "title": "sqlite-utils 4.3",
-      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "utilidades sqlite 4.3",
-      "summary_es": "Lanzamiento: sqlite-utils 4.3 Como es cada vez más frecuente este mes, grabar un video de calendario de adviento sobre migraciones en sqlite-utils me inspiró a agregar una nueva característica: ahora puedes crear y actualizar archivos de migración usando la CLI. Aquí hay un ejemplo: sqlite-utils create-table Creatures.db \\ Creatures id nombre entero..."
-    },
-    {
-      "id": "b336e43ea165",
-      "title": "What Deploying Claude Into Marketing Looks Like in Practice",
-      "summary": "Artículo publicado en CMSWire. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "CMSWire",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTEoxNUs0WENMNWRVRzdiOTk3emx6eUlEbW0xcDdXQXdWME1la3R6NzVXTDZZdVpRRENpZ2lNbkhwa0tlcGJEekU0SE93VFBnMlljaVBwVERYYVIybG9RMEtleHN5aHI1NDVpM29fN0tPMDZnclhhbXRjR0FKNmN4NDYtaFYyZTJZdlFNTEpvcnI1aDZ5eUp3VTZnUTVGZkN0VjREVVl4enNueDRuQzFxTw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Cómo se ve en la práctica la implementación de Claude en marketing",
-      "summary_es": "Artículo publicado en CMSWire. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "676d03e03192",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Artículo publicado en The Verge. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "The Verge",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNlBvOW9kZEdmMjJYTU54NWFPbzFvMkhJdjZVM3dYZndaQURaYUpCTEMyeFhaVjhUb00tcHZJVXZhVk95eXEzQU5EOWl4SlFZWDBjV1hVM2hLZTEzYldFNENmUmtLNTRpb0tmRXZRUFhmRTFwNm1VSkVqUXZ3TjQxc3hSNjIwQ0Rvc3hQVWIwd3VjS3BoSG1XZGpudw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "La primera gran actualización de HomeView te permite chatear con asistentes de IA como ChatGPT y Claude",
-      "summary_es": "Artículo publicado en The Verge. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "706ac8f07a13",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "Search Live agrega nuevas respuestas visuales para sus conversaciones de voz.",
-      "summary_es": "Google Search Live ahora ofrece respuestas visuales para respaldar conversaciones de voz. Obtenga los detalles."
-    },
-    {
-      "id": "6248fcedfa44",
-      "title": "Scale AI y Google Cloud llevarán agentes Gemini a empresas con evaluaciones propias",
-      "summary": "Artículo publicado en DiarioBitcoin. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "DiarioBitcoin",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU2RPb0FVVmttc25TZXpnYV9lTVlVNWRaOGxaS1BDd0U1a0JMUGRVMnJYcW9CVUo1OUdIWGRUQ2RrTW9Zbmx0akRIUWcyakZQUGR1QVJsX0xpSWNuTm01V0RpM3pYekcxYnNWZGxvdzBzaFFlUVVUSFJ5Nmt4dG5CbkU5TTVRWkNWQko2N3JJWlpTOWNaRVFDSVFpUHRLa3ZWRERMbzJKVjBXalF1czNIbGs1S3BTTDhxN0xiaFE2T1FVUHM?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "2e18201efe06",
-      "title": "Scale AI creará y evaluará agentes Gemini en Google Cloud",
-      "summary": "Artículo publicado en Unite.AI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Unite.AI",
-      "authors": "",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSTl6NGllNlY4cmVQcjZzQ01FTjdnTVdlem93MXZ1N3JyQjl6YkhQSnVmZUZBWUhSWWlwbGFDcldnNUc4YlJ3RmVQLWNBVE0zNWlISEpCSkt1Tm1uXzh6THFFcDdkdi1zelRlNmNtZDQyMjF0OUQ5YjBzWm1XS2lVelg0ZWpNcUZza3BVRUhn?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
       ]
     },
     {
@@ -1961,24 +1978,6 @@
       ],
       "title_es": "Los efectos biomecánicos de la ortesis de tobillo-pie impresa en 3D en personas con pie caído unilateral",
       "summary_es": "Las ortesis termoplásticas para tobillo y pie (AFO) controlan eficazmente la caída del pie, pero su fabricación requiere mucho tiempo, mientras que la impresión 3D ofrece una alternativa más rápida y personalizable con resultados iniciales prometedores. Sin embargo, una adopción más amplia requiere más evidencia clínica sobre la eficacia biomecánica y la satisfacción del…"
-    },
-    {
-      "id": "7c6088851ad2",
-      "title": "Building Accessibility Through Collaboration",
-      "summary": "Artículo publicado en University of New Hampshire. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "University of New Hampshire",
-      "authors": "",
-      "date": "2026-06-23",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkS2ljV0MwbXAzWDFteFdKZWFIZDQxSlp3QzY4Ukc2akdHX2FOY2ZXVGdDaWtVWG5zZjg2ODJ1MXp4azhmaUZnTWNCLVA4cHAyUFdKb1dHbUl0RjBJQnBvT2xlTnpPS1ctV0ltWU03WW1uV1Zqa1h1dA?oc=5",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Open Source",
-        "Impresión 3D"
-      ],
-      "title_es": "Construyendo accesibilidad a través de la colaboración",
-      "summary_es": "Artículo publicado en University of New Hampshire. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "ee7ec238a829",
