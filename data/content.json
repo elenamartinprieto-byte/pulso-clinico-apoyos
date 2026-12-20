@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:40:22Z",
+  "updated_at": "2026-12-20T07:39:58Z",
   "stats": {
     "total": 119,
     "Evidencia en Fisioterapia": 32,
@@ -72,7 +72,7 @@
       "summary": "Artículo publicado en blog.google. Pulsa en «Abrir fuente original» para leer el contenido completo.",
       "source": "blog.google",
       "authors": "",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "en",
@@ -85,6 +85,55 @@
       "summary_es": "Artículo publicado en blog.google. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
+      "id": "75abc27e2bd9",
+      "title": "Claude y Sahkarmi: agentes de IA que ya controlan tu PC",
+      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Ecosistema Startup",
+      "authors": "",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYU1HN1o0WW93dWtubzJxdmlRZm02RncycWN5T0VBQmpKRkkzUjhFeVMtT2pXRWFleG0zU1I5Ym9GNWdFNl9vVjlIYTlqQm80U0UtQnZZcjVuQU9XYXJDaDFVeVJNVzlpeHdrVEE5MERINmI1SW5qRzFhb1VFVS0zMVB1NUdJUllLQ1ZERHZ3?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "eda89250e730",
+      "title": "Qué cambiará con ChatGPT y Claude en Gmail y Drive desde el 1 de febrero de 2027: nuevas reglas de Google",
+      "summary": "Artículo publicado en Infobae. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Infobae",
+      "authors": "",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcnNVZUM1MnFmU2VlVmxXdWR5VWprMHphYVB1Ny1kbWc1S09NVmpRZXZWZnFoMGliMG5oSC1YQzJLZ01Hb0o0Z0FCdk9iSDg4V1hOLUxKV0tONC1SaklDY2M1aXpncW5PRlVYNWRxSzVsblo0SmZfbzl1dmtHaXV6MWZieHZhREQza09Sek53MllJV29QaTRrOVIyTDRsMEdMQTBrMmloQlZ0QjZEYkN5aWZaM2ZMbkJLWl9UcDZfV3dLRHQwZXpoNC1pSF9nMW5TR2RKLXY1dHFpanl2d09n0gH6AUFVX3lxTE96UWp4TXlJWkQyZGlaV3RNYVRBMTVqM1NHMjZBOGFBaUU2akxKTDZxbGlfM29XTmlIWU1aanZ4bnpJV2lVTWhZdzFZRHFTSnZkbWtPTXJjNVkxMG85T1F3dEtHV2x6cGg2MTgxSEtHSU9NSFhsMldPMi1yQ1VEUmRHS1hfVDk2VDAwb04ybnVjRGZJeFhiLWFzdlVwaFE3UWQwdmtGN2hQODhFV1RJS3RKbDZFN19SdzJDeEJqQzJxMFJISXhWYngzckJDcHhFaFJWanhscW5sSlpYQjlUV2tfNE5jRklkVzhCU09lVzFEaE93bFhZRXJvdXc?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "29b0144f9f09",
+      "title": "Quoting Maciej Cegłowski",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-19",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
       "id": "59e120eb1ba5",
       "title": "OpenAI presenta GPT-Live-1.2: el modelo que permite a ChatGPT ver videos y analizar la pantalla del celular",
       "summary": "Artículo publicado en Revista Semana. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -92,6 +141,22 @@
       "authors": "",
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOczg4eUxoWS1SdUkxSUwwOHV3SG1oUFN1U0N0ZWpOdzZ6QXo2ZGkzVEpNM2xzZlEzcEZna1dhNGQtWVNPN2pTLS1FZVk2XzJqMkFickFTVlpKQ3FUeVI0LVJYVzZFQjloNklOaGV3NVBHYU9QSWtUbmstNGVvUzZiRkFjeVJDX2lnUU1Xd1VhUlhmWnEtZlA5TjFJVVVGalNod0ZGSDJWemx5SXdnZ0l0SDRxdmNvVkZDZlByS2NEc19fdVdBbmJwcmN0V3RKT2EyX0JhSTd2UUVZUldOR1Y3SWt6djBfNTRKb19Dbw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "a17f20d47e8e",
+      "title": "Modelos de Gemini 4 comparados: ¿cuál incluye tu plan?",
+      "summary": "Artículo publicado en Fello AI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Fello AI",
+      "authors": "",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkemVxbkR5d3dZQUpXbmNkU0dBblo0T0l4eFdoYmszTHRHZE05UWtsSmIyekVKX2NyMkVtRDhuZFlSNG8tOXNxajZtQmxoMnBad2c?oc=5",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "es",
       "type": "guia_ia",
@@ -113,6 +178,55 @@
       "type": "guia_ia",
       "tags": [
         "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "ea90475e8710",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-19",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "4ceece1bd4f9",
+      "title": "Gemini Decision 2, decisiones más rápidas y precisas",
+      "summary": "Artículo publicado en MuyComputer. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "MuyComputer",
+      "authors": "",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHQ2bmZWR0d6SFBWZ1dnSFBMZ2dyeTZwYWJBVXJ6WjFueW9xZ1FOS2lNNHZnM3pfX3JJd1RsS1Q0aUJ3NlUtbnpuM1R3aEtCemF0S3BDSEtZNDVyM0NqWHZCZVM3Y1hrNmtDbnZzeDNKbWJZeDUtTXJFc2Z3X1h0YlZmbzFNTkZuN2lZNEJDSXZwZ3dQU3FGSnZMNkMtNXU1eFNVYml2TVVUVm5vYkc5dVFtOA?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "d88082e76035",
+      "title": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’",
+      "summary": "Artículo publicado en Ynetnews. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Ynetnews",
+      "authors": "",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
         "Agentes"
       ]
     },
@@ -149,6 +263,22 @@
       ],
       "title_es": "ChatGPT llega al Apple Watch, pero solo para hablar con los agentes de Dot AI",
       "summary_es": "Artículo publicado en PCMag Middle East. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "52c31e95e8c7",
+      "title": "Anthropic AI agents asked for permission 61,435 times in a day",
+      "summary": "Artículo publicado en The Jerusalem Post. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "The Jerusalem Post",
+      "authors": "",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
     },
     {
       "id": "2f5363dc9b1c",
@@ -493,38 +623,6 @@
       "summary_es": "Artículo publicado en The Decoder. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
-      "id": "1c2b7a997265",
-      "title": "Google cierra 2026: Gemini, TPU y la era de agentes",
-      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "El Ecosistema Startup",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZHNqZVROYlNfQjEtYmh6VF91MjE4WWF5NXZoY05wY2Vma2JLVWxsYmlSQzdlX1hTUzExV2FNTk82aklVUFA5X0FMemZIZEVnUmFhbGU4SjZlTy1IdDlnWlc3QW5Xa1gwTFJtcy1ERXpnelVDRl9MSndzbGdaaFpzME9hTV9RUnc?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "07a4519be329",
-      "title": "Gemini Live Duplex 1: Google presenta una IA de voz que escucha, mira y habla a la vez",
-      "summary": "Artículo publicado en WWWhat's new. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "WWWhat's new",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZTI1VlVlTE9FTEZYUVlFR2FqbXBUaHJub1dxRV9kaTRLRmFLTzJhVUY5ekduYmZBOVIwbnVlY0V1ek0zNEVtd3pvSnZJa3VBdW5WYWFJRy1TQmU2Mi15YmFLc3VUS3FfMllNdVVPbHl4MzUtN0F1TEEzV3M5ZnN0RFpQekJITkpfOTdqNUpB?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
       "id": "03f4e05fb812",
       "title": "Epidemiology and functioning among children and adolescents with cerebral palsy in Minas Gerais, Brazil: a national surveillance system study",
       "summary": "Purpose To describe the epidemiology of children and adolescents with cerebral palsy, residing in Minas Gerais, Brazil, considering sociodemographic, clinical, and functioning characteristics. Materials and methods National surveillance system study using data from the Brazilian Cerebral Palsy Register, collected between August 2024 and September 2025…",
@@ -541,106 +639,6 @@
       ],
       "title_es": "Epidemiología y funcionamiento de niños y adolescentes con parálisis cerebral en Minas Gerais, Brasil: un estudio del sistema de vigilancia nacional",
       "summary_es": "Propósito Describir la epidemiología de niños y adolescentes con parálisis cerebral, residentes en Minas Gerais, Brasil, considerando características sociodemográficas, clínicas y de funcionamiento. Materiales y métodos Estudio del sistema nacional de vigilancia utilizando datos del Registro Brasileño de Parálisis Cerebral, recopilados entre agosto de 2024 y septiembre de 2025…"
-    },
-    {
-      "id": "1609c3a05f97",
-      "title": "CloudFiles Launches MCP Server, Bringing Its Salesforce Document Automation to Claude, ChatGPT and Agentforce",
-      "summary": "Artículo publicado en The Des Moines Register. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "The Des Moines Register",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQ25kbU1CZGE2Z1NQTk16Wld3aDkxMnFhQnlRdDVXNzVOOUVaaXNCM3I4VDVxaVA5THZfRkE3MFNBaWtWSHlxS1NWajJubGtOcnRFeVBsU1BvTHBvQXVaejY0R0stVHE3eGx2Ynozb3RnZ2NjcDBfZGpDcDZzYTc1MWdiT2w1VTFCZVk4ZUQ1d3c4X1FNdVIxeEZSOWhGUXlrTUJWcmNDNzNFOHJhWW1nRDkzNkZMUzB0cXVyNEZ6a1d0a0ZBYkdLS1gxd2lmSzFTZEJqNXZ5a3JzZ2xtbTZVR1ZzS09pMW5IU1F3UlZwMGpqb0dvc3pZYWF3ZHMwUQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "CloudFiles lanza el servidor MCP y lleva su automatización de documentos Salesforce a Claude, ChatGPT y Agentforce",
-      "summary_es": "Artículo publicado en The Des Moines Register. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "87a1cfc4be22",
-      "title": "Claude conjectures have nothing to do with the big problems in biology",
-      "summary": "Artículo publicado en New Scientist. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "New Scientist",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQW82b0t3TElDVFBnYWtTNzBDOXBkWFhucEhQSWhuQVo2ZXlGY2g4Ry03SXB2VzYwZVhMbjFsczJRZWs4TWVIaVBueDVZRDI0TlIyMml4a0dmaUVteDZyWjhGak5xdHRZUzVTWVpYalZxb1FnNWV1Y3RLOUstSjhWaFEwMDgzWm5xVk9nT3hYUG1uN3dnTW1TOTI3LU01YmtjQnFyT04zQUVoRzdYbVE4UW4tSHRsNjg?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Las conjeturas de Claude no tienen nada que ver con los grandes problemas de la biología.",
-      "summary_es": "Artículo publicado en New Scientist. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "ba788cd72858",
-      "title": "Claude amplía el modo de voz para ejecutar tareas y redactar correos",
-      "summary": "Artículo publicado en DiarioBitcoin. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "DiarioBitcoin",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSE16ZHpwT3U0TjlmSXptckIzWmR4LVBlWS12d0dPSXlkd2gyb2xla0tFbWs4b0ZOdHNVVUtZNmxzT0tLNG1iSnJkYUNWdWprblZMWlFDSDhFM0N3WU1LYjk0N1pjTjlyR3c1R3hXNFYyUGo1LTRwc2VXb01yaDRjMTRKZ1hLUjBoNE16clFMSFc5QW02ZEFWS2pzY1VvOF83QnNDVmJOR245cXRtZWV3?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "3e0a3642f653",
-      "title": "ChatGPT ya vive en tu Apple Watch: OpenAI estrena los agentes Dots para hacer tareas desde la muñeca",
-      "summary": "Artículo publicado en Qué.es. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Qué.es",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKbzM5dTF6aEJSb2JVMHc4VndBamU3OUtpQWduQkQ2NUp3TzBOT0FJZjZIZlVzVG9DWnpPb3VwbXBldkdnQlFtdTJTWG1ueHpyOTFjRUFKRzVjd1g4cHF0THUxY1RkTlBBaFdib0FOSUk?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "ed30d1586f77",
-      "title": "ChatGPT da el salto a tu muñeca: OpenAI estrena app para el Apple Watch con sus agentes Dots",
-      "summary": "Artículo publicado en La Razón. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "La Razón",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSFJzRHlJejV4eDhyMlFzcmZHNko2TVdzaHBrZG5pdnM3bE4wU3RzWEJ2Ri0yZE5TZUM3SGhfVnZqRHp6RU9IY1pNS09DMG9MZjZsNi12Sl93anRHcG9HQXRQT3VVOV9rUGdjLXBQbnpBT0I3bllFYlJock05RkVtQzJyTVVhUWRKX3k0elhLR0RudXdVWUozczZ6dE42TWthX3VncEZYamd0Z29hTHR6aGlSaDJhN25hb0pXN2dCTjFwYmlSM1FXXzNBR3BiT1VRbm1uMHN3?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "1045a0e494cd",
-      "title": "Así son los nuevos agentes de IA que trabajan con el ordenador o el móvil apagados",
-      "summary": "Artículo publicado en Telecinco. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Telecinco",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb0JDcWJEUTdYbERUZHZDWDFzOVpjVWN6SjNQWDlUT1UwNTdPWEZFQS1relRUbHFRSXYtZGxGOXpqLTFzT0VyaERPN2VuREVtSERyVElPME1RQk9rNmktTEprSkRDZEwtZTlYWXBtYnNkaU1VSllxZWdJSk1YdV82LU41Mzd0Tk9FWDVVMTFxbDZPXy01RW82aDNXdV9vMlRyd0dSWmE1Rk1adGNHVy1tVDd6amdxTHlWR0RuNERuNXZJOTVBNkFlR0lCU3ZrTU91ZXEtdGZXNA?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
     },
     {
       "id": "2933dba36c85",
@@ -724,6 +722,22 @@
       ],
       "title_es": "dbshare.town publica bases de datos SQLite a través del protocolo AT y Bluesky",
       "summary_es": "dbshare.town de Alex García es una nueva plataforma para compartir bases de datos SQLite sobre la red social distribuida AT Protocol de Bluesky. El protocolo AT se utiliza principalmente para publicaciones, imágenes y vídeos de redes sociales, pero el mecanismo subyacente PDS (servidor de datos personales) también puede alojar archivos de otros tipos, y..."
+    },
+    {
+      "id": "7cdb5520ae9b",
+      "title": "UNH Students Help Make Toys More Accessible",
+      "summary": "Artículo publicado en University of New Hampshire. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "University of New Hampshire",
+      "authors": "",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3UEpNb01SUFNHNk5XT3VPNUh0cG9oUEdfUWZRNHhMOGZqSGVGLVlnWXBFV09xYmx5NnFyOVdLaUZ6MUJyWDFUaWptUzhRYnNoakt1VzZLQUM1cU1CMVpCQWpGZGc3TWZjamZvSER5M0JzbmU1dVNN?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "en",
+      "type": "recurso_3d",
+      "tags": [
+        "Open Source",
+        "Impresión 3D"
+      ]
     },
     {
       "id": "a2a15f5658c7",
@@ -1961,22 +1975,6 @@
       ],
       "title_es": "Prototipo de tecnología asistiva para alimentación autónoma: pruebas preliminares en el entorno doméstico de personas con discapacidad",
       "summary_es": "Propósito Este artículo presenta el concepto propuesto, la fabricación del prototipo y la evaluación del usuario de una vajilla adaptativa innovadora para ayudar a las personas con discapacidades en las extremidades superiores durante la alimentación. Materiales y métodos A partir de una solución conceptual inicial previamente publicada por nuestro grupo de investigación, el…"
-    },
-    {
-      "id": "a11403a75c59",
-      "title": "El Living Lab Living R3D inicia la formación del Colegio Cambrils para impulsar el diseño de productos de apoyo con impresión 3D en las aulas",
-      "summary": "Artículo publicado en Universidad Pontificia Comillas. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Universidad Pontificia Comillas",
-      "authors": "",
-      "date": "2026-07-03",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVDFjdmoxd25Yc0VvcHlWN0pfdmgwUEZKbnZ0MDMyRnFJRDZja2YtZWZpaFBoVm1nc3pUUUZld3FGSUFhV0laYnNOc2ZPNEVLcVRheXFMTEw2S0RDOHoxOHVhU1ljVkc2eDVDZFpDdHhodlI3dmRQUXJndGV5T2lINnJZM0UzcF82d0FpMW9rMFpLVGd3TUF3WGtPLWNTUUgtYXV2QTg5QXJqSUVraGt1bGRGcHY4MW01MktHUWthZ0ZsYWlzWHFQVHktNXoxQXZTc0JLdXpiUWM3TFpYUmNuMHhmM0ZzM29wMTY1eUQ4RHRkUWtrYjRwZloyd2l3X1FBT1UwWUxTQQ?oc=5",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "es",
-      "type": "recurso_3d",
-      "tags": [
-        "Impresión 3D",
-        "Bajo coste"
-      ]
     },
     {
       "id": "2eabc61b7793",
