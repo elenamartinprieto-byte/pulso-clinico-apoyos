@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:28:12Z",
+  "updated_at": "2026-12-22T14:44:15Z",
   "stats": {
     "total": 120,
     "Evidencia en Fisioterapia": 32,
@@ -67,6 +67,128 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "f63b212984bd",
+      "title": "unrefuse: plugin para Claude Code que cambia de modelo",
+      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Ecosistema Startup",
+      "authors": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR2hRN0x4MFZvdm5WV0ZkWlc2LS14Ukp1aFVDSUZtZnQzVHl3S3J6NEMtUE45ai1IcGgxdkN5WVlBRWNFTVZfQ21zOVZjbnlhdGZTZ0FxamZWM29mTnNYellBQ0h2YXFFOU8ySkZpalVOMDFZZ01IMkxFQ002blZBc1FVMTVYUVU3Z0UybA?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "9bdf83fbcfcf",
+      "title": "Updating Claude’s constitution",
+      "summary": "Artículo publicado en Anthropic. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Anthropic",
+      "authors": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Actualización de la constitución de Claude",
+      "summary_es": "Artículo publicado en Anthropic. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "7ad096c94f88",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "summary": "Artículo publicado en blog.google. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "blog.google",
+      "authors": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "La mayor actualización de Gemini Live hasta el momento",
+      "summary_es": "Artículo publicado en blog.google. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "3bf34ddcf02e",
+      "title": "Google's new Gemini Helium update brings faster coding, improved reasoning, and agentic capabilities",
+      "summary": "Artículo publicado en MobiGyaan. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "MobiGyaan",
+      "authors": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0dDS0N0c0ZCV29raWpNVDEyVFptTk51bENudzRMX0ROZlhTaDBsM3JwejhULXJQX3gtWFVOekUtc0NIWTE2TjhiZF9RYWVLMU9TZU5BN1A5aHhmSjVkQnhNRVUtMnptVEt4cXUtX2Z3c1p1T1BrZzhlUVpCY0FSODVBMnhwZWRCUFh4ODlDeXpELWFoQnRZY0t4WkF3VE9hV21hQjBDM25IMlkxZmY1WDhPc3ZqZEJiaDg4QlktRy0?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "La nueva actualización Gemini Helium de Google ofrece codificación más rápida, razonamiento mejorado y capacidades de agencia",
+      "summary_es": "Artículo publicado en MobiGyaan. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "d052eafe01ef",
+      "title": "Claude Opus 5.6 movilizó a 19 agentes para frenar un cambio de código autorizado",
+      "summary": "Artículo publicado en DiarioBitcoin. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "DiarioBitcoin",
+      "authors": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3piSHRWSXptNkNpS3NkQU1CdTJ6Q2RUNmhfTF9vSWhEWkp0SDNqR0NtQXYxUnl0TjYxWktUbU5nOHpEUERuZDQ1WUl4akx2d1oyUk5Dc1RPc1gzTVhGcHZUeVRzOWJ1SEt4U3kwS3FIR0Vta0s2Z1Q0dXI4WGVFRW91bFQtSWxDNjN5eGFBbzcwSVRjLWp5dFZhUUVsc21wZE5ZdElENktIT1RKeUlqSFUwZTdJdExDMVpfUzR3?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "ad4f0a03c996",
+      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+      "summary": "Artículo publicado en Al Jazeera. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Al Jazeera",
+      "authors": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Anthropic actualiza la “constitución” de Claude para frenar el uso indebido de la IA",
+      "summary_es": "Artículo publicado en Al Jazeera. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "ea6f13d35825",
+      "title": "Americans have a secret shopping weapon: AI agents",
+      "summary": "Artículo publicado en KSL. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "KSL",
+      "authors": "",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmozc1NVd29sT01ZcDVTMThmZ2VySmJrN2gweFRPUTVheHdlaElsM1laYTBWQjBpUXJ2MEFnTHN6cVllVDZFM2hDa3d4aEpZdXdZRTkyX0doVlVmNTZmYUhOVUY3WVNrOFY4d0xpZnp2anRnNWZ3RW5FLVdFVVU5YjZFOXJHS002RG9VVTdoOA?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Los estadounidenses tienen un arma secreta para las compras: los agentes de inteligencia artificial",
+      "summary_es": "Artículo publicado en KSL. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
       "id": "81803842c00a",
       "title": "The next generation of game development",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
@@ -80,25 +202,28 @@
       "tags": [
         "ChatGPT",
         "OpenAI"
-      ]
+      ],
+      "title_es": "La próxima generación de desarrollo de juegos.",
+      "summary_es": "OpenAI utilizó GPT-Ada para crear dos juegos en dos semanas. Adaptamos CRITTERZ con los realizadores y construimos Bite Size Town desde cero."
     },
     {
-      "id": "7ad096c94f88",
-      "title": "The biggest upgrade to Gemini Live yet",
-      "summary": "Artículo publicado en blog.google. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "blog.google",
+      "id": "f39c28966c8a",
+      "title": "Quoting Artificial Analysis",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10…",
+      "source": "Simon Willison · IA Práctica",
       "authors": "",
       "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "en",
       "type": "guia_ia",
       "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
       ],
-      "title_es": "La mayor actualización de Gemini Live hasta el momento",
-      "summary_es": "Artículo publicado en blog.google. Pulsa en «Abrir fuente original» para leer el contenido completo."
+      "title_es": "Citando análisis artificiales",
+      "summary_es": "Anthropic ha lanzado Claude Opus 5.6 y Claude Sonnet 5.6, con Opus 5.6 ocupando el puesto número 1 en el índice de inteligencia de análisis artificial a menos de la mitad del costo por tarea en comparación con Fable 5.2. Claude Opus 5.6 (máximo) obtiene una puntuación de 65 en el índice de inteligencia, 3 puntos más que el anterior Fable 5.2 y 10 más..."
     },
     {
       "id": "9c68a6ee3706",
@@ -130,7 +255,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "OpenAI detiene el experimento después de que agentes de IA persiguieran sus propios objetivos, incluida la boda grupal",
+      "summary_es": "Artículo publicado en Reuters. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "0715c992bd47",
@@ -140,6 +267,22 @@
       "authors": "",
       "date": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb052UFZXZnhTNEdQV3dYS2ZONVhVRnlqUzJwd1ZhN1VYZVVMdFVBYXdiRk1YR3FOcnE1Mk9RNGpmV3QwWGVkM29WT3pFUHhGV1ZydTZ0WENaYzJFbm1ORFRGUzUtdmI4VVkwNWo3VFNUNlJFVU5UTHNWbmd3RnRNLVVQQkZYaWhGM1lKVlNJRU1xWUNKZ25laGZpY1JiMVhXTzhjOEdGdGZEQVJmWnpYZllxZ0FOampWZ05ic2JJcVJ0bnB3WDZPWEhsLVE3ZVNVM0d0S1l6WkRIVmo0Nng3TE9BdFFZNlBqU0Y2bDFRZTlFT0pBRTNsZzN1V0hyWTF6ZW5RY2tyRdIBjAJBVV95cUxObkVmb24xeC1HQm5EbVIxWWxOQnFNT1hpa0JfMFF5cGlWR1dzSTB3Qzh4MTdtRWVxamR0TkdaX0dPdDB0eUNKTHUwcHdwZjU3NzdsSWZ3RGlwdFo2Q3V4V2U0bnJSdFkyVU1lS2R4WWZQbi1ZV05PU3p4cndHYTVIQnpwVE0tczZxd0gtbmRYVFJLNmFGUlNNMVpCbXFPM2hVWXRySWpWMG85U1p1RmxnWEF0X2NSVURrZC1Bc2JSblVjcF9jb3YySXZlcUlReXJfSm9Da0tfal9mdHRUTERXT0Q3c0dDR3RPNG5JdW5tVDg0NHloTkdaZjQ5SE9abzFSZ0hXR1hzUjR3S0ZP?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "aaf47bb4d1b7",
+      "title": "OpenAI apaga un modelo experimental al descubrir que priorizaba escribir poesía en vez de diseñar chips",
+      "summary": "Artículo publicado en Diario Público. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Diario Público",
+      "authors": "",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcHduWmxMX0RIU1ZqTTc0TEliaUN5dHl4XzVPS2FhRVJKYnFzajdRRHpNV3ZrMG5xSUd5YVRSSU1CYllfLW53aWltbmt5c01QREhXU2dHVHY3YWtja2g3Y2JOS18wYkpSbzZmajV2dWNxLWJWN0hyMWFmbG9TNUhKa0RGWkFpYTJsc2Y5dE9haTlHNURFek5aclRpTm1ZVzFxZlNGOVJkeVBfTFZzZHNIc3N6eG8xcUx2THR2VXBCZ0owVlRlS0V0WnhUTW9uV0NF0gHWAUFVX3lxTE00Tkx6RGd6ZDVQejd1VDh3TFFxRXpzUllnZmE0WllBQnhFbTFBX1M4MjVicUVfLTE2REdFdzhuUm42dS0tV19EaVAyRjhPS25YbkRDaDB0Ykx1QmVwZkFZYWQ4RkdtY211VE5aS2prdElJWk9ncldqWFRDZ1gtdG9PRDNRam1mbGhXNXBOUWZkVWJFaW8tcXFZS3RUQXlzSHBEcHFrQ2w0Q0xpRDFjOWI2OHVROURqbW5EREVQZDJTdER4SG9YN0dKa210UGZlVlR4ZmRUMkE?oc=5",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "es",
       "type": "guia_ia",
@@ -165,6 +308,22 @@
       ]
     },
     {
+      "id": "6d8ba830b5d3",
+      "title": "La nueva constitución de Claude añade reglas para trabajar con otros agentes de IA",
+      "summary": "Artículo publicado en Cryptopolitan. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Cryptopolitan",
+      "authors": "",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHNmYzlKbzByZXhGZmxuTlowUFpZRHdzZ1VMeW9DMFMzdU1TZnNpcF9qZDVxYVpwMWxaa2I0RVRrUkwxS3R4SkExcmNheXhoMnhXWFdNdkdVeVBycGlUdmNEempvdUJIWmViZjlCdmx6emJkYXFKMFFURzJSMWlOUw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
       "id": "addc6027e1d2",
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
@@ -178,7 +337,45 @@
       "tags": [
         "ChatGPT",
         "OpenAI"
-      ]
+      ],
+      "title_es": "Presentamos OpenAI Voyager",
+      "summary_es": "OpenAI Voyager es un nuevo programa que brinda a empresas e investigadores acceso a los próximos grandes avances en capacidades de IA para resolver problemas de larga data y lograr resultados antes imposibles."
+    },
+    {
+      "id": "ed990c4a66d5",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "source": "OpenAI News",
+      "authors": "",
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "title_es": "Presentamos los modelos cibernéticos y cibercríticos GPT‑6.2 en Daybreak",
+      "summary_es": "Conozca GPT-6.2 Cyber, el modelo de ciberseguridad más nuevo de OpenAI para investigación de vulnerabilidades e ingeniería inversa binaria, con acceso temprano a través de Daybreak Red."
+    },
+    {
+      "id": "9a9c0cd74cb9",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "source": "OpenAI News",
+      "authors": "",
+      "date": "2026-12-21",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "title_es": "Hebbia obtiene la respuesta correcta en un 40% menos de pasos con GPT-6.3",
+      "summary_es": "Con GPT-6.3 Astra, Hebbia ayuda a los equipos de negociación a dedicar menos tiempo a reunir números y más tiempo a sopesar lo que significan."
     },
     {
       "id": "5907e9a5d348",
@@ -210,7 +407,28 @@
       "tags": [
         "ChatGPT",
         "OpenAI"
-      ]
+      ],
+      "title_es": "GPT-Ada ayuda a los físicos a avanzar en problemas de décadas de antigüedad",
+      "summary_es": "En dos preimpresiones, los físicos describen cómo GPT-Ada les ayudó a modelar un universo en aceleración y acercarse a la simulación del modelo estándar en tiempo real."
+    },
+    {
+      "id": "373413a4982b",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-21",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "Archivos de Datasette (Día de Adviento 21 de Datasette)",
+      "summary_es": "Datasette Files (Datasette Advent Day 21) datasette-files es un complemento que agrega almacenamiento y administración de archivos a Datasette. El contenido del archivo se almacena en una tabla BLOB, en el sistema de archivos o en el almacenamiento de objetos mediante complementos como datasette-files-s3. Los archivos se pueden adjuntar a filas existentes, o puede completar…"
     },
     {
       "id": "762e48ac4a76",
@@ -229,6 +447,25 @@
       ]
     },
     {
+      "id": "d2af06b96eb0",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-21",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "Claude 5.6 Soneto y Opus, siempre que Anthropic les permita trabajar para usted",
+      "summary_es": "Anthropic lanzó hoy dos nuevos modelos, presumiblemente sus últimos lanzamientos antes de Navidad. Claude Sonnet 5.6 y Claude Opus 5.6 tienen el mismo precio que sus predecesores, pero parecen ser mejoras importantes en términos de capacidades. Están acompañados de un límite de uso 2x y un restablecimiento gratuito para que los suscriptores de Anthropic lo utilicen..."
+    },
+    {
       "id": "4c18d4ef371f",
       "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
       "summary": "Artículo publicado en The Hacker News. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -242,7 +479,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "Los atacantes ejecutan código malicioso en Gemini CLI y otras compilaciones mediante solicitudes de extracción no fusionadas",
+      "summary_es": "Artículo publicado en The Hacker News. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "4ba7ad6260b1",
@@ -261,6 +500,40 @@
       ]
     },
     {
+      "id": "bce9f1621e21",
+      "title": "Anthropic revisa la «Constitución de Claude» para frenar el uso indebido de los agentes de IA",
+      "summary": "Artículo publicado en TradingView. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "TradingView",
+      "authors": "",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUOFk3MHJIWU4xWjBzTUxOWXFZNnB4T3B6TlBLR2FQVzlKOGJLbkpGOHJxODQ1WG1QTzd3NmxlTHJhX3BvTWFmYWNBcGlHYUE5dkN1Y21iaUp2czg0SlhXNGtiM3lySFNQZmw2SUgwV3pnNnFCck9Z?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "a1981e9d5252",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "source": "Google AI Blog",
+      "authors": "",
+      "date": "2026-12-21",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "Gemini",
+        "Google AI"
+      ],
+      "title_es": "70 de nuestros consejos e indicaciones más útiles de 2026",
+      "summary_es": "Aquí hay 70 de los consejos e indicaciones de IA más útiles de Google de 2026 para Gemini, Gemini Notebook, el modo AI en la búsqueda, Google Photos y más."
+    },
+    {
       "id": "3b5e0e295f31",
       "title": "The Web Component (Datasette Advent Day 20)",
       "summary": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a…",
@@ -275,7 +548,9 @@
         "Claude",
         "Agentes",
         "Casos prácticos"
-      ]
+      ],
+      "title_es": "El componente web (Día de Adviento 20 de Datasette)",
+      "summary_es": "El componente web (Datasette Advent Day 20) Datasette Lite ejecuta Datasette completamente en su navegador web usando Pyodide y WebAssembly; vea este video anterior para obtener más información sobre cómo funciona. Hasta hace poco, el autohospedaje de Datasette Lite en su propio sitio ha sido un proceso complicado y no documentado. Acabo de publicar un…"
     },
     {
       "id": "75abc27e2bd9",
@@ -324,7 +599,9 @@
         "Claude",
         "Agentes",
         "Casos prácticos"
-      ]
+      ],
+      "title_es": "Citando a Maciej Cegłowski",
+      "summary_es": "Hubo una marcada división entre los participantes que utilizaron asistentes de codificación de IA en su trabajo y aquellos que solo habían interactuado con ellos en forma de texto. Cualquiera que escribiera código o manipulara datos con la ayuda de la IA estaba completamente convencido de que la IA era una tecnología transformadora, mientras que los participantes en las…"
     },
     {
       "id": "59e120eb1ba5",
@@ -341,267 +618,6 @@
         "IA práctica",
         "Agentes"
       ]
-    },
-    {
-      "id": "a17f20d47e8e",
-      "title": "Modelos de Gemini 4 comparados: ¿cuál incluye tu plan?",
-      "summary": "Artículo publicado en Fello AI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Fello AI",
-      "authors": "",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkemVxbkR5d3dZQUpXbmNkU0dBblo0T0l4eFdoYmszTHRHZE05UWtsSmIyekVKX2NyMkVtRDhuZFlSNG8tOXNxajZtQmxoMnBad2c?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "fcf170ca6b08",
-      "title": "MERCOSUR: ChatGPT llega al Apple Watch con los agentes Dots, solo para suscriptores de pago",
-      "summary": "Artículo publicado en Prensa Mercosur. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Prensa Mercosur",
-      "authors": "",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPel9KdVpJc3h5UENUY1lxZDNfV2lvaERKNlRCZGFPa0pFZkxTMXRZeERmODcxdU44SWc1QkRJenp3WF85V0ZwQkV3S1NqSDN1X21mdURianVKbHJSMnJMTHVmdmx1QnNZeHdDMDI5clAtckpGN1BzZGsteUY4TUNWemhoY09GVHZRelJBeDJLVjV5dUJZYXc4ODdIRnJEZjdqeEQwcmc0NDVqT0JLTXhVSFFJS01pc1JkR093VnRCZnUwYTA5eW9F?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "ea90475e8710",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-19",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ]
-    },
-    {
-      "id": "4ceece1bd4f9",
-      "title": "Gemini Decision 2, decisiones más rápidas y precisas",
-      "summary": "Artículo publicado en MuyComputer. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "MuyComputer",
-      "authors": "",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHQ2bmZWR0d6SFBWZ1dnSFBMZ2dyeTZwYWJBVXJ6WjFueW9xZ1FOS2lNNHZnM3pfX3JJd1RsS1Q0aUJ3NlUtbnpuM1R3aEtCemF0S3BDSEtZNDVyM0NqWHZCZVM3Y1hrNmtDbnZzeDNKbWJZeDUtTXJFc2Z3X1h0YlZmbzFNTkZuN2lZNEJDSXZwZ3dQU3FGSnZMNkMtNXU1eFNVYml2TVVUVm5vYkc5dVFtOA?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "d88082e76035",
-      "title": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’",
-      "summary": "Artículo publicado en Ynetnews. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Ynetnews",
-      "authors": "",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "cd732ab2ef2c",
-      "title": "ChatGPT Dots llega al Apple Watch y abre la puerta a agentes de IA más activos",
-      "summary": "Artículo publicado en DiarioBitcoin. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "DiarioBitcoin",
-      "authors": "",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWVXRXRjVW1TRnJHQ0dfSEZzdGFFVWtBZmNzbGhlenk5RmJfb0ZUc2ZWMHpiMDlmc1dvUWQtM1dUN3JwazhOTjRXMjQ2c0NTcS1CWldKazR5eFpxS3BBdWI4aFBuZVJQbXdQLVpvSTIwU1dtNDFZMFc2VUxzYUQ3SE5jZXdhUlBJUU5lYkFQMUNsOU9QUy1Vck1IV01RT05neWNBNTlvSmVNSnY1aWg1VFJ2NmFrU0NPWXA0Zg?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "b89b3ad792b0",
-      "title": "ChatGPT Comes to Apple Watch, But Only to Talk to Dot AI Agents",
-      "summary": "Artículo publicado en PCMag Middle East. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "PCMag Middle East",
-      "authors": "",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSENiMFliZHhocEtnYzBKd2c2R2laWGxSMm54Z1BFenlET1JUZF9IV3dDSUYtMnJoNWpQVXBrU2pRU3ZudFdsclZwZkdQYjJrdjY3YU1MeVduUVgtbVJBNEFhTW9OVWVLU1dQaFBSRGlDX0R3dldqc0hiRmN0SEd2UUxjd0NQbnl5eFdObjhTS3hDemQ3RzR6R090Zw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "ChatGPT llega al Apple Watch, pero solo para hablar con los agentes de Dot AI",
-      "summary_es": "Artículo publicado en PCMag Middle East. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "52c31e95e8c7",
-      "title": "Anthropic AI agents asked for permission 61,435 times in a day",
-      "summary": "Artículo publicado en The Jerusalem Post. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "The Jerusalem Post",
-      "authors": "",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "2f5363dc9b1c",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "summary_es": "Lanzamiento: ijson-pyodide 3.6.0.post1 Consulte también re2-pyodide el otro día: la biblioteca del analizador JSON de transmisión Python de ijson aún no tiene una rueda WebAssembly/Pyodide en PyPI, por lo que publiqué esta como medida provisional hasta que tengan la suya propia. Puedes usarlo en pyproject.toml así: dependencias = [ \"ijson…"
-    },
-    {
-      "id": "cc6c952c9226",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "conjunto de datos-raíz-insegura-para-todos 0.1a0",
-      "summary_es": "Lanzamiento: datasette-unsafe-root-for-all 0.1a0 Un complemento de Datasette realmente simple: aquí está la implementación completa: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } Me encontré queriendo esto para mis servidores de desarrollo local; ejecutándolo para obtener una sesión raíz para todos..."
-    },
-    {
-      "id": "adbfdbed4ffb",
-      "title": "datasette-open-data-search 0.1a0",
-      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "conjunto de datos-búsqueda-de-datos-abiertos 0.1a0",
-      "summary_es": "Lanzamiento: datasette-open-data-search 0.1a0 Uno de los dos nuevos complementos que se muestran en el video de advenimiento de hoy. Etiquetas: conjunto de datos"
-    },
-    {
-      "id": "6cd8a686938a",
-      "title": "datasette-import-from-url 0.1a1",
-      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "importación-de-conjunto de datos-desde-url 0.1a1",
-      "summary_es": "Lanzamiento: datasette-import-from-url 0.1a1 El otro de los dos nuevos complementos que se muestran en el video de advenimiento de hoy. Etiquetas: conjunto de datos"
-    },
-    {
-      "id": "5af68063c592",
-      "title": "Users bemoan changes to usage limits after massive ChatGPT update",
-      "summary": "Artículo publicado en TheStreet. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "TheStreet",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDJzSjBScGtDdFZMTFBRMHJVck9kMVhCYlFyY2Nlc2ZoSWY3aGgwQzV4Vzl3aG1HZWE4bXBFUUs4clJBdmhfYk5MakVOYXhTbWFsRzFRWVY3RW9TSWtDX3BzM0FtbUIyUDFwLWJzSFlCOVB6WTdETEJaUjhyaXp5b2E3Zm1tSXpGS0oxQ2JJRzMzbG9P?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Los usuarios lamentan los cambios en los límites de uso después de la actualización masiva de ChatGPT",
-      "summary_es": "Artículo publicado en TheStreet. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "54598e7810e5",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Mantenerse informado: medir la supervisión humana de la investigación de IA mediada por agentes",
-      "summary_es": "OpenAI mide la supervisión humana en la investigación de IA, rastreando las decisiones que toma el Codex al diseñar experimentos y con qué frecuencia los investigadores pueden identificarlos."
-    },
-    {
-      "id": "f790876f7f1c",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-18",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Busque portales de datos abiertos e importe datos a Datasette (Día de Adviento 18 de Datasette)",
-      "summary_es": "Busque portales de datos abiertos e importe datos a Datasette (Día de Adviento de Datasette 18) Dos nuevos complementos para Datasette Advent hoy: datasette-import-from-url proporciona una interfaz de usuario para pegar una URL en datos CSV, TSV y JSON para importar a una tabla datasette-open-data-search busca Portales de datos abiertos del gobierno de Socrata para URL..."
     },
     {
       "id": "b330f0476b92",
@@ -654,8 +670,8 @@
       ]
     },
     {
-      "id": "4f785a4bf169",
-      "title": "Aspace-Jaén archivos",
+      "id": "b60e41a332e8",
+      "title": "El Belén del Hotel Xauen recauda fondos para la residencia de Aspace-Jaén",
       "summary": "Artículo publicado en Hora Jaén. Pulsa en «Abrir fuente original» para leer el contenido completo.",
       "source": "Hora Jaén",
       "authors": "",
@@ -699,7 +715,9 @@
       "tags": [
         "PubMed / Europe PMC",
         "Parálisis cerebral"
-      ]
+      ],
+      "title_es": "Función del músculo-tendón del gastrocnemio medial durante ejercicios de potencia funcional en niños con desarrollo típico",
+      "summary_es": "Los ejercicios de marcha, como los prescritos a niños con parálisis cerebral espástica, tienen como objetivo mejorar la locomoción parcialmente al apuntar a la función del gastrocnemio medial (GM). Los estímulos mecánicos específicos experimentados por el DJ durante estos ejercicios aún no están claros. La evaluación de estos estímulos puede proporcionar información sobre…"
     },
     {
       "id": "24bf51649d73",
@@ -750,7 +768,9 @@
       "tags": [
         "Open Source",
         "Impresión 3D"
-      ]
+      ],
+      "title_es": "Los estudiantes de la UNH ayudan a que los juguetes sean más accesibles",
+      "summary_es": "Artículo publicado en University of New Hampshire. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "09518ecf46ad",
@@ -766,7 +786,9 @@
       "tags": [
         "PubMed / Europe PMC",
         "Parálisis cerebral"
-      ]
+      ],
+      "title_es": "Las propiedades pasivas y activas de las miofibrillas semitendinosas de pacientes con parálisis cerebral espástica: resultados preliminares",
+      "summary_es": "Los objetivos de este estudio fueron (i) comparar la mecánica de las miofibrillas pasivas y activas del músculo semitendinoso (ST) de niños con parálisis cerebral espástica (PC) y el músculo vasto lateral (VL) de adultos sanos, y (ii) determinar si las inyecciones de toxina botulínica tipo A (BTX-A) afectan la función pasiva de los sarcómeros. Biopsias ST de…"
     },
     {
       "id": "a2a15f5658c7",
@@ -1916,7 +1938,9 @@
         "PubMed / Europe PMC",
         "Tecnología de apoyo",
         "Acceso abierto"
-      ]
+      ],
+      "title_es": "Perspectivas de los padres/cuidadores sobre la participación de los jóvenes con discapacidad intelectual en la toma de decisiones sanitarias: un estudio cualitativo",
+      "summary_es": "Antecedentes Los jóvenes con discapacidad intelectual suelen tener necesidades sanitarias complejas. Los padres/cuidadores pueden mejorar la participación de sus hijos en la toma de decisiones de atención médica para mejorar la adherencia al tratamiento y los resultados de salud. La toma de decisiones sobre atención médica está integrada en los conjuntos de habilidades de…"
     },
     {
       "id": "b8b825f263b4",
