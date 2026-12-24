@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:31:26Z",
+  "updated_at": "2026-12-24T14:31:36Z",
   "stats": {
     "total": 120,
     "Evidencia en Fisioterapia": 32,
@@ -68,7 +68,7 @@
     {
       "id": "52757a6704e6",
       "title": "Effectiveness of Nonmedical Interventions on Caregivers of Children With Cerebral Palsy: A Systematic Scoping Review",
-      "summary": "Cerebral palsy (CP) is leading cause of lifelong childhood disability, creating complex care needs that place heavy burdens on family caregivers. Although medical and rehabilitative strategies have been widely studied, caregiver outcomes in CP have received relatively less attention. This review aimed to map the existing evidence on nonmedical interventions…",
+      "summary": "Background Cerebral palsy (CP) is leading cause of lifelong childhood disability, creating complex care needs that place heavy burdens on family caregivers. Although medical and rehabilitative strategies have been widely studied, caregiver outcomes in CP have received relatively less attention. This review aimed to map the existing evidence on nonmedical…",
       "source": "PubMed / Europe PMC",
       "authors": "Fathi Azar E, Joveini G, Torkian A, Hejazi-Shirmard M.",
       "date": "2027-01-01",
@@ -103,6 +103,102 @@
       ],
       "title_es": "Asociaciones entre el desarrollo motor y la interacción cuidador-niño en la primera infancia: una revisión sistemática",
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
+    },
+    {
+      "id": "ab827a638411",
+      "title": "Un empleado de Anthropic usó más de 100 agentes de Claude Opus 5.6 para crear una versión en 3D de Manhattan que se puede recorrer en bicicleta y cuenta con 670 puntos de anclaje para bicicletas",
+      "summary": "Artículo publicado en Notebookcheck.org. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Notebookcheck.org",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQU3pxU0U0dFEyZWhwTHkyMHltYXhMYVNnbERaUkVZRzBzNFNyLVFpNDN2SzVBMmNtcnVUZUFac2dYRzFGU1VwZldMR1BCVUN5WUM5SWZSUl9tWlpzT0JhaGNGZDNiN21sRjhQMlZydzY3Ym9ZTF9qWE9ubjVRVzVUU05QZ01hX1NKaDBQZEl4T3JadFFPaDN5ZDlHdWVqbmwyQWc0UVc1MjJDLUJ5d2F1RE1YdXJxUGxCcVF2VFVFRE5SdGVXUXRFdkRjcm1MVmhhcU5lX0JTQzd0eDBaSjFrLUZYVnZKQlJ5dFhGdXFXLURhcjg4cWlFTzFtOVVjc2RBMng2RDJzaTUzemFnOXYyZ0ZTNW5aLWVFSTJoR1RqNUU4ZjRDckdUX3hGd2JLS1FwanNvOWRXdmJweHQtb01JVW9LU3cwZVh1RlJKVTVBUE40cnNNX3dwdVE0SQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "192382c6c3b5",
+      "title": "Resúmenes de audio inmersivos en Gemini Notebook: guía paso a paso",
+      "summary": "Artículo publicado en Incrypted. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Incrypted",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuZW1tbjItb3NlajNNanE1aEJNU2Vtb1gtRGVDOWN2MVhEb0otMkRrcTVsWU40LVlEVUo4SDZTVzBlSEdCT0N1OGYwQ3ByNm01N1RiNnlsNmVvU0lveVhEVU9pOGp6ZlMySlNEOUN4UkVhQ1hRTmVIQ2pRYw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "d726c3ee70ff",
+      "title": "Google presenta el supervisor que vigila cada acción de los agentes de IA",
+      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Pasquale Pillitteri",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbUNGY1JObVNRMmJ3UVYtamd5RE5NZkg3LUd3RUZ1MWxRTjdxR0JvcVBCSm1xeWRUSHVabm1RdjdGV3J3Vm5QamI5QXItWEEyQ1VxRkdWWWl1NHRaZi1oYmdzUm1YdEFTQksyeXYxYlNUazhmQzExb2FLb3AwZHVwcGd3S1U1NlBwbVhET2tCdXYtcklJSno4N3lVYm8?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "3d2c7ff04ede",
+      "title": "Claude’s new mobile update brings AI-built widgets to your Lock Screen and Control Center",
+      "summary": "Artículo publicado en Digital Trends. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Digital Trends",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXp3SFJnRHB4VFlQbnNkZVNuaENLUlUydDk1Y1k2bUJ5TXM0LWZiREVtYUdCajNaM3QyMmZfQ05naTA4Ymptal9uSGExYmdySUc4eldheWFPZURIN2hoaUhleTlsQ25zUkExNF90OTF1VGJ2WVBzajVCZEppbVNLU1RuMHdONUNzRkNpWnpDdW9QZ01ydlk2OUtlWENFcHkxbkdranZKQQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "0ba158fac4ae",
+      "title": "Auditoría revela fallos de supervisión en Claude",
+      "summary": "Artículo publicado en Zonamovilidad.es. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Zonamovilidad.es",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3dyaWI5VlRyY0drNDM4YmJBV2pFMXhYOWpWRGI1R3JjT3liSmVBVU93c3dZSV8wX2Y0MTNvRUQyQmFZSVV0NzBtOXF5eXlvRm8wOThBeVd2eldMX05GS2cxNUNyRWhRdWk4Zl9Ha1JvNmdtZ0thZlZ6emRxVXBNVGJ1VWc2ckNlV2xtdjVzVzA3MkRBWFRPODZpMnVVazJHQ3ZVSXB0TzJUZw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "2a3d0b1da651",
+      "title": "You, Too, Can Make Your Own AI Agent",
+      "summary": "Artículo publicado en Bloomberg.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Bloomberg.com",
+      "authors": "",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUR1cGx6eG5SUEFRZi1wQk51Q1ljUDdnRURTWm9CX0szRVNfUWZjNExmS0NFUDdjNEUzTk03MWs3dTg4NU5XQ0RjRkYwZEFNMFZhblpnbzJtM0VTeU5hMnFzMjhQMG1zekdyV1pjdnRQa1RzNUxJaXp4cFU2VWg1ODlkejJXUmVGVlVleUpqUGxjbEZGWGNka0lLX0pabXRsOHNNYQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
     },
     {
       "id": "f329d4f3c4b3",
@@ -190,6 +286,23 @@
       ]
     },
     {
+      "id": "81d26acf903b",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-23",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
       "id": "011ae15415f1",
       "title": "Anthropic publica la constitución v2 de Claude: qué cambia",
       "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -203,6 +316,38 @@
       "tags": [
         "IA práctica",
         "Agentes"
+      ]
+    },
+    {
+      "id": "84d5c7fa274e",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source": "OpenAI News",
+      "authors": "",
+      "date": "2026-12-23",
+      "url": "https://openai.com/index/animating-worlds",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "ChatGPT",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "1a4dce01745d",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source": "OpenAI News",
+      "authors": "",
+      "date": "2026-12-23",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "ChatGPT",
+        "OpenAI"
       ]
     },
     {
@@ -541,161 +686,6 @@
       ],
       "title_es": "Una actualización sobre el enfoque de OpenAI para los casos de seguridad",
       "summary_es": "OpenAI utiliza casos de seguridad para decidir cuándo iniciar o pausar una ejecución de entrenamiento. Explicamos cómo los equipos evalúan la alineación, la contención y el monitoreo."
-    },
-    {
-      "id": "ea6f13d35825",
-      "title": "Americans have a secret shopping weapon: AI agents",
-      "summary": "Artículo publicado en KSL. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "KSL",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmozc1NVd29sT01ZcDVTMThmZ2VySmJrN2gweFRPUTVheHdlaElsM1laYTBWQjBpUXJ2MEFnTHN6cVllVDZFM2hDa3d4aEpZdXdZRTkyX0doVlVmNTZmYUhOVUY3WVNrOFY4d0xpZnp2anRnNWZ3RW5FLVdFVVU5YjZFOXJHS002RG9VVTdoOA?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Los estadounidenses tienen un arma secreta para las compras: los agentes de inteligencia artificial",
-      "summary_es": "Artículo publicado en KSL. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "5af68063c592",
-      "title": "Users bemoan changes to usage limits after massive ChatGPT update",
-      "summary": "Artículo publicado en TheStreet. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "TheStreet",
-      "authors": "",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDJzSjBScGtDdFZMTFBRMHJVck9kMVhCYlFyY2Nlc2ZoSWY3aGgwQzV4Vzl3aG1HZWE4bXBFUUs4clJBdmhfYk5MakVOYXhTbWFsRzFRWVY3RW9TSWtDX3BzM0FtbUIyUDFwLWJzSFlCOVB6WTdETEJaUjhyaXp5b2E3Zm1tSXpGS0oxQ2JJRzMzbG9P?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Los usuarios lamentan los cambios en los límites de uso después de la actualización masiva de ChatGPT",
-      "summary_es": "Artículo publicado en TheStreet. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "81803842c00a",
-      "title": "The next generation of game development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-21",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "La próxima generación de desarrollo de juegos.",
-      "summary_es": "OpenAI utilizó GPT-Ada para crear dos juegos en dos semanas. Adaptamos CRITTERZ con los realizadores y construimos Bite Size Town desde cero."
-    },
-    {
-      "id": "f39c28966c8a",
-      "title": "Quoting Artificial Analysis",
-      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-21",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Citando análisis artificiales",
-      "summary_es": "Anthropic ha lanzado Claude Opus 5.6 y Claude Sonnet 5.6, con Opus 5.6 ocupando el puesto número 1 en el índice de inteligencia de análisis artificial a menos de la mitad del costo por tarea en comparación con Fable 5.2. Claude Opus 5.6 (máximo) obtiene una puntuación de 65 en el índice de inteligencia, 3 puntos más que el anterior Fable 5.2 y 10 más..."
-    },
-    {
-      "id": "9c68a6ee3706",
-      "title": "OpenAI, creadora de ChatGPT, frena un experimento tras descubrir que agentes de su IA organizaron boda virtual",
-      "summary": "Artículo publicado en NTN24. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "NTN24",
-      "authors": "",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPckl2N3UzcF9Dd29LaWNadFdCNm9BeV9QNmhXLV8yT0cxZ0xQdkg4TS1oVmJ4TGxHZEZWZHRWcURwRkliTllGMlBaMHItLXI1eXFlNFNSbXFzWk1MVTNKT2ZUTUZGanlsNzdSTEtTNWtvcVlWRW9tM3ZESkhfWlNfUnlqLTBvLU4zQ25SZGZLUmRESXJDTEVYcW1WYWZ5czM0dTFVOEJYbTZ3OFp5VFJWRGNZMlFqMVZXSTJjb1BhSTd0NUszSjdaeWZmN1ZLeTNDS1AyR09qbEZxT2t2ZWxoOUozMmpMMDhaVy0waXk3THRhMWVDVHR2RjZZNNIB-wFBVV95cUxPM2ZWOW9pd0ZyZXl3MnVnaWRKYjlBRG1GZ2U2d3VUd2k4M09yRFFEMTBOY28wYURiMkVzU1ZjTjhkTkFNVDVKTmdHeWdUR0p6cTRxRjJ1eldUWklDWjFNTFcwNmRzajYwbzB2d2F6dHc2cENwbU96VENhNC1KaHRzNEJLWWtDYVpEUDVNSFNBcFNrQnZoLXBsZ0o4R2V2YzJPM2VBTGxUekRubDlWeTJfUmQ5VGh2blEwdENNTkJPN3d0S0MwTUpxUHhjN2k5eGlwbTdCVFl0akNYLXFqOGNNeVZLUC1LV1dDSC11dDd5RkZ5OW9PY3NuMk5rRQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "9bc5384526d0",
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-      "summary": "Artículo publicado en Reuters. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Reuters",
-      "authors": "",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "OpenAI detiene el experimento después de que agentes de IA persiguieran sus propios objetivos, incluida la boda grupal",
-      "summary_es": "Artículo publicado en Reuters. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "0715c992bd47",
-      "title": "OpenAI frena a sus agentes y Anthropic limita a Claude para controlar la IA ante los ciberataques",
-      "summary": "Artículo publicado en Vozpopuli. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Vozpopuli",
-      "authors": "",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb052UFZXZnhTNEdQV3dYS2ZONVhVRnlqUzJwd1ZhN1VYZVVMdFVBYXdiRk1YR3FOcnE1Mk9RNGpmV3QwWGVkM29WT3pFUHhGV1ZydTZ0WENaYzJFbm1ORFRGUzUtdmI4VVkwNWo3VFNUNlJFVU5UTHNWbmd3RnRNLVVQQkZYaWhGM1lKVlNJRU1xWUNKZ25laGZpY1JiMVhXTzhjOEdGdGZEQVJmWnpYZllxZ0FOampWZ05ic2JJcVJ0bnB3WDZPWEhsLVE3ZVNVM0d0S1l6WkRIVmo0Nng3TE9BdFFZNlBqU0Y2bDFRZTlFT0pBRTNsZzN1V0hyWTF6ZW5RY2tyRdIBjAJBVV95cUxObkVmb24xeC1HQm5EbVIxWWxOQnFNT1hpa0JfMFF5cGlWR1dzSTB3Qzh4MTdtRWVxamR0TkdaX0dPdDB0eUNKTHUwcHdwZjU3NzdsSWZ3RGlwdFo2Q3V4V2U0bnJSdFkyVU1lS2R4WWZQbi1ZV05PU3p4cndHYTVIQnpwVE0tczZxd0gtbmRYVFJLNmFGUlNNMVpCbXFPM2hVWXRySWpWMG85U1p1RmxnWEF0X2NSVURrZC1Bc2JSblVjcF9jb3YySXZlcUlReXJfSm9Da0tfal9mdHRUTERXT0Q3c0dDR3RPNG5JdW5tVDg0NHloTkdaZjQ5SE9abzFSZ0hXR1hzUjR3S0ZP?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "aaf47bb4d1b7",
-      "title": "OpenAI apaga un modelo experimental al descubrir que priorizaba escribir poesía en vez de diseñar chips",
-      "summary": "Artículo publicado en Diario Público. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Diario Público",
-      "authors": "",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcHduWmxMX0RIU1ZqTTc0TEliaUN5dHl4XzVPS2FhRVJKYnFzajdRRHpNV3ZrMG5xSUd5YVRSSU1CYllfLW53aWltbmt5c01QREhXU2dHVHY3YWtja2g3Y2JOS18wYkpSbzZmajV2dWNxLWJWN0hyMWFmbG9TNUhKa0RGWkFpYTJsc2Y5dE9haTlHNURFek5aclRpTm1ZVzFxZlNGOVJkeVBfTFZzZHNIc3N6eG8xcUx2THR2VXBCZ0owVlRlS0V0WnhUTW9uV0NF0gHWAUFVX3lxTE00Tkx6RGd6ZDVQejd1VDh3TFFxRXpzUllnZmE0WllBQnhFbTFBX1M4MjVicUVfLTE2REdFdzhuUm42dS0tV19EaVAyRjhPS25YbkRDaDB0Ykx1QmVwZkFZYWQ4RkdtY211VE5aS2prdElJWk9ncldqWFRDZ1gtdG9PRDNRam1mbGhXNXBOUWZkVWJFaW8tcXFZS3RUQXlzSHBEcHFrQ2w0Q0xpRDFjOWI2OHVROURqbW5EREVQZDJTdER4SG9YN0dKa210UGZlVlR4ZmRUMkE?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "07e6db41f9de",
-      "title": "Les encargaron mejorar procesadores, pero los agentes de IA organizaron un casamiento virtual",
-      "summary": "Artículo publicado en TN. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "TN",
-      "authors": "",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdUVqMXN6UmdTTlZpOWdIcVoyOEh1WktTOGZUVzlSd3puR25oazNhdERwVlYtalVxdFRYS1JkamRLdHhJM0pBZDFhbWxkaDJpTkJiUjJvbjM5Zk15aUh3RnViVFhpMkxrdElCQ1JFSEZOOXZ0Wkh3VXJfX3ptLTBRRjhwb1h0OXQwQ2UtdEJwbTBNdnJvQnJpd3N0YmRRR2ZIdjhQRTlXOGJiNVZXOHVxRjZFQ19iNXR5RF9jdW9QTU05VXUyc0FCVml4dV82alpyUXZ5ddIB6AFBVV95cUxOR0tfd1BBWkpwU2pjeld2aWMwM0poOTZxM0N6Y3I4cncteng1eW1NeUVMZWt1X3Z0WXNRTGltRDVJVmk0alN3U3U4VlNmakdGSzc3NnBCNGJ0emxOOGZlcUpFMzVUcE9qQnBXdk5CZlJVeUY3eVFQWUl5bEp6VDdhVFZWcXBDUGRxWVNRQlJsR1F3aHB0RnRrdWk5eW9QclJxa2lpZkx6cno2cF83al93VTM3U05TLXBjaE1YMTBLR1VKbDBMeUFEQUxJRjU2RENia29GZU11YTg4SVh2aDlSd1I4M2VSbUFn?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
     },
     {
       "id": "b330f0476b92",
@@ -1727,13 +1717,13 @@
       "summary_es": "La amputación y las prótesis representan temas vitales en la historia de la medicina y la zooarqueología, y reflejan los límites de las capacidades terapéuticas y la evolución de las relaciones entre humanos y animales. Este estudio proporciona un análisis histórico comparativo completo de los procedimientos de amputación de extremidades, herramientas quirúrgicas, hemostasia y…"
     },
     {
-      "id": "6de5482e431c",
-      "title": "Mitte nació con parálisis cerebral leve. Link en el primer comentario.👇🏽",
-      "summary": "Artículo publicado en Facebook. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Facebook",
+      "id": "17576ee13cb1",
+      "title": "¿Qué hay detrás de 50 operaciones? RoqueStar, cuenta la otra cara de vivir con parálisis cerebral",
+      "summary": "Artículo publicado en ABC. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "ABC",
       "authors": "",
-      "date": "2026-10-12",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMENOVXJLcTdpQXFRTHpna2pmZkVZTUNkRmItclpfWHEzMlJOOE5aMnMzSVVYOVpFaTJ2SE9YTU9TNnVaRU9vb1VWMzZFR19JOV9yWGltRHNyRFo0U0EwQzFZNVZVRHAwMDZhS2RfM0lpamRLX3R2ODZENDl3VXVhdXRIRU1aVzZPM2tHNFI3dkhNTzZPUU9CSHUzMmZoMDJKdEVqUjBMZm9QZDRBRXduUloxaS1ZTm5UWjdLVVVINUJwb0J3RDZwblc2bzdJd2k4cFVyRC1iYw?oc=5",
+      "date": "2026-10-14",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQmk4UmhPZndGM2ZrOVhMRDdGbTh6OTRjbzhnN1BtSm8xeER3dTNjZ2QyclVuQVNVOFVsUXlwd1I1cUlDSzdIaXNKelNzektYRDBxamhnamkyTU1iQnZtZXJVYzdMRkdQeG83Q0ljamNqaHpQQVRDRk10eUVPNk4xQ2FKSnJ1dWd1V0lIcjU2ODc3ZkROUF9xb2R5blRzVWdoSlpWZDVydlI1cXRLbFdfLTZZSTdkc0ItcHpVNkVOOTNBdHRnem9mamx1aUh5Ml9Lajk4REpCRldnTlJzS1hMR3h0U3BrdG5OMGFuRjUyYjlGdzVjdEdV?oc=5",
       "category": "Evidencia en Fisioterapia",
       "language": "es",
       "type": "noticia",
