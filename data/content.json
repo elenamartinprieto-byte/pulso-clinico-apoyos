@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:31:36Z",
+  "updated_at": "2026-12-25T14:25:52Z",
   "stats": {
     "total": 120,
     "Evidencia en Fisioterapia": 32,
@@ -105,6 +105,103 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "67ae683c47a3",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "summary": "Artículo publicado en Al Jazeera. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Al Jazeera",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "a17f20d47e8e",
+      "title": "Modelos de Gemini 4 comparados: ¿cuál incluye tu plan?",
+      "summary": "Artículo publicado en Fello AI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Fello AI",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkemVxbkR5d3dZQUpXbmNkU0dBblo0T0l4eFdoYmszTHRHZE05UWtsSmIyekVKX2NyMkVtRDhuZFlSNG8tOXNxajZtQmxoMnBad2c?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "91d59887bca9",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "29b388fca601",
+      "title": "El atajo de Gemini que debes conocer para disparar tu productividad",
+      "summary": "Artículo publicado en LaSexta. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "LaSexta",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdE9FX05qeVZ4QjNiQkVPUWk5aGRab0x0U3N5S3AxNkI0cHdVeElGUDh3QnJBcEpfbWFBYjc3RzkwaGc5dTYwdDE5WHlmU2dWWmw2NnBNV3hBSkE5MXJHMDgzV0ZyQTJiel9tWmVDcksxYUtxaXZta09zS1ZBZ2FNWnV2cTdjcGxKbC1rVy1LMHhERHVEclQ5TlJNS1Rqd2VrYjIyX0hJQjhPbTRsTWhObUtiN3c2Q0ZrOTUxa1pJSE55Uk5SS0NlaUo4UEZ4NkM0eW9ra2tQOG1CbTTSAdsBQVVfeXFMUHZDeVNJbXVVNjQzTUVtcWc2TjFiNHdYYk5ESWtXVk9TdEYzUkZ0d3BfRldhR3lJYlEzSUdXcndxSDF2RHVpZnVNclEzRUx0Q2JsZ3hYbHNGRmNtdzhqRG1OQWxQcmJ0RDE5U1Rzbi1fazUtbU5mYTdYQll3d2E2UUZOSDhROTNYR0hhT19OclVHbHJYQ1ZYNVY2NVZxMmx2N1Z4dG83NWNzQWNxZE5RNS02TUNIUlc3amxTakstM0xoeU9oYkJkME1tQWxIQmNmeXB2blpGWldCMUpR?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "19f38fc6ec1c",
+      "title": "Anthropic y Google: el tono del prompt cambia la respuesta",
+      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Ecosistema Startup",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzdYVExVWnRmRF9oODlCMVpSYi1QZzF0REZ3eGNrbjJJdV9Xb3dlZ3l6VVhySG9KOUxodnFzZVpxS1BSVjZJU0k5UXlKRjJYTURMeVRTb0xuTU9SVVhsRmZ4dk92ZjZkVlE3Q0g0dnJpSmxXQlRIWl8wbjlJQkJMVVg1a2c4bzVTQlYxVk9BYXpqZw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "a48e586cb460",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "summary": "Artículo publicado en The Decoder. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "The Decoder",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkhiWTYwcVpJQ0Q5TEl6ZzU0bzlHR1VXVmp0MTdnUkgwQ3FQRjZCODlPQi1iOE15RFRJTXp4XzJLZWpFYnFEeGF6WnRCa3dMamczVkIxc2Y3UkM2UzB0RW1wazFiaEJmNUc4U1RGdTNqTThsb01jT3pSSGluS3VsR19USktlSTZBeU9fenhIQzZUWG9pX3dGc1NURlNmSkpGQUxWVnFSckNlcVlqTlE?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
       "id": "ab827a638411",
       "title": "Un empleado de Anthropic usó más de 100 agentes de Claude Opus 5.6 para crear una versión en 3D de Manhattan que se puede recorrer en bicicleta y cuenta con 670 puntos de anclaje para bicicletas",
       "summary": "Artículo publicado en Notebookcheck.org. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -118,6 +215,23 @@
       "tags": [
         "IA práctica",
         "Agentes"
+      ]
+    },
+    {
+      "id": "84de2efeaac7",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
       ]
     },
     {
@@ -137,6 +251,54 @@
       ]
     },
     {
+      "id": "1dc7352f885f",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Artículo publicado en TechCrunch. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "TechCrunch",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "e04d4a4c84ca",
+      "title": "How to Build MCP Tools ChatGPT Can Use Safely",
+      "summary": "Artículo publicado en SitePoint. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "SitePoint",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81TFNXWGp6LWtWNG90LWJ4Y2J5LTJ6MGF2WDhYb1pVbm1pcV9jOGJUSFcyZE42cXlrdzQ3OTdUMW1MN0hMS2tDRWZoa0ZVTlBreDdQdjlfYmJkUUZWWHdjSWtLR1JsVDRVU3FyVEpBbmROUGlteUxnc3pvV2k?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "8fb41dd2e551",
+      "title": "HProxy Opens a Free MCP Server and Proxy API for AI Agents, With a Claude Code Plugin and a Gemini CLI Extension",
+      "summary": "Artículo publicado en The Courier-Journal. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "The Courier-Journal",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNldpcG1OVkM2YnJOODZld3ZOZ0pBNUIyMXRsMTA4eWlXdVhxOU9XZmNoMkYzcERjRUNpSzZYQXNHTjRXX0xmNWZYdkRvTTNjRFFJZEl6YUhjdHRzWkxTUDJVdF8tWm9FS096UlRhdVlyMzJMZDNVMzZQaHBpa21DV20zb1gyQVRiVnNmSUNzT0hxRnVWWjRWNGJQR3dwTVFNaUZfVXhfZWRLeEgzREM4MzdjTFBseUxsaEV5NkNRVUIyNGZNbUtZSE1rdnc1emhzYUFhVGRvdnFLemlqU3Q3b1lzNFlxaHFuRVpMNW5ScGNMM0dSSHVuV0hOeDh3ZGZ5?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
       "id": "d726c3ee70ff",
       "title": "Google presenta el supervisor que vigila cada acción de los agentes de IA",
       "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -144,6 +306,22 @@
       "authors": "",
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbUNGY1JObVNRMmJ3UVYtamd5RE5NZkg3LUd3RUZ1MWxRTjdxR0JvcVBCSm1xeWRUSHVabm1RdjdGV3J3Vm5QamI5QXItWEEyQ1VxRkdWWWl1NHRaZi1oYmdzUm1YdEFTQksyeXYxYlNUazhmQzExb2FLb3AwZHVwcGd3S1U1NlBwbVhET2tCdXYtcklJSno4N3lVYm8?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "a8fa33c9f5f5",
+      "title": "Google empieza a supervisar las acciones de los agentes de IA en Antigravity y Gemini",
+      "summary": "Artículo publicado en https://fomoera.com/. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "https://fomoera.com/",
+      "authors": "",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuWGxwakh3SUFuY0hRb1ZrTWpQbGllcXhrdWtkV09UT0VCTUxyVUhqN3JNT1RCZVhFamROb3BONG9ORzlBR2ppM3ZoU0drWnByY3VnRjFSX0x5eC1NQURCWk9WM2dGbEQ1U1F3U1FWZXBLUm8?oc=5",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "es",
       "type": "guia_ia",
@@ -201,22 +379,20 @@
       ]
     },
     {
-      "id": "f329d4f3c4b3",
+      "id": "a535c2b43a91",
       "title": "UNH students modify toys for kids with disabilities for holidays",
-      "summary": "Artículo publicado en Foster's Daily Democrat. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Foster's Daily Democrat",
+      "summary": "Artículo publicado en Seacoastonline.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Seacoastonline.com",
       "authors": "",
       "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGFKb1ZQWHNpZTFad2ppYTA3OWhNVGxsOTJlOEtiOFBCbG5CTUtYaFB2cUlXbExfSVRsaGhlY2UtTEpYS0QxakJtNGpVVmwzM1g4bWZmXzJ6cFZTbDhhTkxfTEJBanFoNklxZWhYbVBGY2hwdDhPdTJWX3hCS1dIbGszSkZ4OUN6c3piQXJEMFNrWkxPeWRZS25pV1hZRTcydW9JUkZYX2hqSTdMeVJyOXJDUnY3V3dXYUEyOE9NN0FsUmoxelFiUg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU3lJbDkyekRKMlc0Y1pPcVlmOE1zSlhwVVBPY2ZRcC1BWDF5SVdndjNhSFlkR1lZV0VTb2NaaTFYcWxEc1NzZEFiMlF5OExFNHQ0Z2pLSEJCN3F5ejdiOG5EeEtod1RhREh0c25TUkpjWnpqcjItQ1JSQnU3T3FtaWNlN2dYcWY5M1V4YmlTRlRyTmNQNDJsTnMxMl84dnB5NUgxMEVJQTVRaVN0MnM3ZEl5Mm1HYlVVTjQzTV9VR2hUWEd2Yy1tYk80WDhKX1Q2SlE?oc=5",
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "en",
       "type": "recurso_3d",
       "tags": [
         "Open Source",
         "Impresión 3D"
-      ],
-      "title_es": "Estudiantes de la UNH modifican juguetes para niños con discapacidad para vacaciones",
-      "summary_es": "Artículo publicado en Foster's Daily Democrat. Pulsa en «Abrir fuente original» para leer el contenido completo."
+      ]
     },
     {
       "id": "bb1eac7c91d8",
@@ -245,6 +421,22 @@
       "authors": "",
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVFByTHpDM3NrX0U4U3A1TTJwa3hlUnlHYkQ5X0VvalBtbW9tUVF4aE5HZWFVMjdETm8zNVBFZkh1OGdlcVZOQ284d2dLYlNpelE5b3hLMGxVMFdzZUVDNmdXZjRQQjBBMVpxTVRxSnB3X2tfZ2R0UUpiSHFIRVlOS3dOcTR3NldVUkNqUGRIdlNyWnR3d3pqZHpqTTREUDRYLUoyUDA5N0lXbmFYQTFLVXg0dkVVVHN3SzFkSHJ0MWZIbUY5?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "cac5e10ffcc3",
+      "title": "METR revela fallos en cómo Anthropic controla a sus agentes Claude",
+      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Pasquale Pillitteri",
+      "authors": "",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUhDOWhUUURIdG1QeVBOcjViOU4zWUVhcGlObnlBd19MVjFheEIyX2Z1Q1ktSE0zVlRRQjd0OGhBXzRRV2xmWmE0aS1PMmc0WmRJdEtYRlZPS1dTTnExbm1iR0xsYnNBSEVRbDVQM2RPQ1Q5Y3hBeFBaUzdTb2tOVDVyM05TZEN0Y1NnaTduaDdOUHJz?oc=5",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "es",
       "type": "guia_ia",
@@ -460,182 +652,6 @@
       "summary_es": "Artículo publicado en Anthropic. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
-      "id": "702e23accc07",
-      "title": "Typeform Brings Workflows to ChatGPT, Claude",
-      "summary": "Artículo publicado en Demand Gen Report. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Demand Gen Report",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGdVWG1WUkZSeXA4bHFpdG9EWlNOQllXV2hWTW1tVnM4MWRIZGUzYkJyVWdObzhUVE5ibkFTRGZsUnFWZk5uck9YZW1wTldtX0JGOGlMVmIxMnpSUEtfcDdadmVrR1daWXltd2h1UnBNQlg1dk1sZVhYdWJEai02NGRBZWFCa3ZFbWM1TWVGWk1Cc0RoaHR3a2p3bTVFOEJ4Mmhxc0ZwZlJJYjg?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Typeform lleva flujos de trabajo a ChatGPT, Claude",
-      "summary_es": "Artículo publicado en Demand Gen Report. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "e111d095d026",
-      "title": "Things 3.26 adds ChatGPT and Claude support via MCP",
-      "summary": "Artículo publicado en 9to5Mac. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "9to5Mac",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SYTNwSjRVaUJtTUhPSjRGc2tIaG9vRl95ZGtzTmZhSTI5eEwyS2x4OTZCazlFZkowSzBqdE9XQ0ItM0JOb3dWUXpwUkpCN0pBMEpYNTJ1ODB0VkVzeGZtWGRNejRCOWJtNDFoQnBMYw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Things 3.26 agrega soporte para ChatGPT y Claude a través de MCP",
-      "summary_es": "Artículo publicado en 9to5Mac. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "4aa60929cae8",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Artículo publicado en OpenAI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "OpenAI",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "El nuevo ChatGPT para servicios financieros se vuelve más inteligente con GPT-6.3 Astra",
-      "summary_es": "Artículo publicado en OpenAI. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "7ad096c94f88",
-      "title": "The biggest upgrade to Gemini Live yet",
-      "summary": "Artículo publicado en blog.google. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "blog.google",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "La mayor actualización de Gemini Live hasta el momento",
-      "summary_es": "Artículo publicado en blog.google. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "d06eb705dac8",
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Abrir una oficina de OpenAI en Canadá",
-      "summary_es": "OpenAI abrirá una oficina en Toronto y contratará personal local. Vea cómo las empresas canadienses utilizan la IA para gestionar el inventario y revisar documentos financieros."
-    },
-    {
-      "id": "3b8ccf5f950b",
-      "title": "I tried Google Home’s big December update – now Gemini gets to the point",
-      "summary": "Artículo publicado en ZDNET. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "ZDNET",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96bkk0MzQ3b0M2MXpnT2x0T0hQQVU5Y1FXc3R2ekhhRVZ0SFJCR3V5X1VSam45anh3SnlFSlB2QUVoZVZ2aWJLZXpRWk03UTZ4S044SDhsLUxTRi0yd0Q4eUg5VXNjMkIwT2ZxdzZvSUxkYTducE9zUzVVYUFpQQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Probé la gran actualización de diciembre de Google Home; ahora Gemini va al grano",
-      "summary_es": "Artículo publicado en ZDNET. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "3bf34ddcf02e",
-      "title": "Google's new Gemini Helium update brings faster coding, improved reasoning, and agentic capabilities",
-      "summary": "Artículo publicado en MobiGyaan. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "MobiGyaan",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0dDS0N0c0ZCV29raWpNVDEyVFptTk51bENudzRMX0ROZlhTaDBsM3JwejhULXJQX3gtWFVOekUtc0NIWTE2TjhiZF9RYWVLMU9TZU5BN1A5aHhmSjVkQnhNRVUtMnptVEt4cXUtX2Z3c1p1T1BrZzhlUVpCY0FSODVBMnhwZWRCUFh4ODlDeXpELWFoQnRZY0t4WkF3VE9hV21hQjBDM25IMlkxZmY1WDhPc3ZqZEJiaDg4QlktRy0?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "La nueva actualización Gemini Helium de Google ofrece codificación más rápida, razonamiento mejorado y capacidades de agencia",
-      "summary_es": "Artículo publicado en MobiGyaan. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "4f3b171df300",
-      "title": "Google Announces New Update In Gemini",
-      "summary": "Artículo publicado en Nasdaq. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Nasdaq",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WdHBPbTlLOUs2R1hycVZpYmpabmt1czJhTk1EOVFIQXlGSFp5dWktNEdtZEhobWRPTHFVbmd0eW5DcVc0RlVoUEFITDZKeVN4U0xfYnl4WXdlQksxX1FkQndzejgwdXFESm04WVNuOUNEcUJa?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Google anuncia nueva actualización en Gemini",
-      "summary_es": "Artículo publicado en Nasdaq. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "cc81b699ae23",
-      "title": "Cómo usar Claude Opus 5.6: configuración, esfuerzo y migración",
-      "summary": "Artículo publicado en OrcaRouter. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "OrcaRouter",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2N3RvMmo1eFlMYWFMTm13UWtUNXBUcG1jc2Z2bWoyVXhNRFRLdUxjVkQtYXdMcjNJcmw5RFJEMVFKRUxPMU9SRWY0OHBGWWtQSVNmS3lJS0ducHR6VU1OMEtqS0lNb3BwV3p6Wg?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "d052eafe01ef",
-      "title": "Claude Opus 5.6 movilizó a 19 agentes para frenar un cambio de código autorizado",
-      "summary": "Artículo publicado en DiarioBitcoin. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "DiarioBitcoin",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3piSHRWSXptNkNpS3NkQU1CdTJ6Q2RUNmhfTF9vSWhEWkp0SDNqR0NtQXYxUnl0TjYxWktUbU5nOHpEUERuZDQ1WUl4akx2d1oyUk5Dc1RPc1gzTVhGcHZUeVRzOWJ1SEt4U3kwS3FIR0Vta0s2Z1Q0dXI4WGVFRW91bFQtSWxDNjN5eGFBbzcwSVRjLWp5dFZhUUVsc21wZE5ZdElENktIT1RKeUlqSFUwZTdJdExDMVpfUzR3?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
       "id": "7659cf135c71",
       "title": "Aspace Jaén tiene una sala de comunicación con la vista",
       "summary": "Artículo publicado en www.diariojaen.es. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -650,42 +666,6 @@
         "Grandes apoyos",
         "Participación"
       ]
-    },
-    {
-      "id": "ad4f0a03c996",
-      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-      "summary": "Artículo publicado en Al Jazeera. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Al Jazeera",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Anthropic actualiza la “constitución” de Claude para frenar el uso indebido de la IA",
-      "summary_es": "Artículo publicado en Al Jazeera. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "542ff4acf720",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "title_es": "Una actualización sobre el enfoque de OpenAI para los casos de seguridad",
-      "summary_es": "OpenAI utiliza casos de seguridad para decidir cuándo iniciar o pausar una ejecución de entrenamiento. Explicamos cómo los equipos evalúan la alineación, la contención y el monitoreo."
     },
     {
       "id": "b330f0476b92",
@@ -750,6 +730,22 @@
       "type": "noticia",
       "tags": [
         "Divulgación",
+        "Parálisis cerebral"
+      ]
+    },
+    {
+      "id": "ab9d74c49598",
+      "title": "Key Ingredients and Training Principles of a Mobility-Based Upper Extremity Intervention Using Ride-on Toys",
+      "summary": "Purpose Strength and Power in upper Extremities through Exploratory Driving (SPEED) is a novel technology-based intervention to promote upper extremity (UE) function in children with unilateral cerebral palsy (UCP) through 2 components-navigation and object-based tasks. This article outlines the key ingredients and principles of SPEED and describes…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Jakubowski M, Srinivasan SM.",
+      "date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191227/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
         "Parálisis cerebral"
       ]
     },
@@ -1586,6 +1582,23 @@
       "summary_es": "Artículo publicado en Rochester Business Journal. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
+      "id": "68c868a2ee58",
+      "title": "Motor manifestations of kernicterus spectrum disorder: Diagnosis and treatment",
+      "summary": "Kernicterus Spectrum Disorder (KSD) is a chronic neurologic condition resulting from bilirubin neurotoxicity and remains a leading global cause of dyskinetic cerebral palsy (CP). Injury to the globus pallidus and related neural networks leads to characteristic movement disorders, most commonly dystonia and choreoathetosis, which often emerge months after…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Can A, Gelineau-Morel R.",
+      "date": "2026-11-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42966715/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Revisión"
+      ]
+    },
+    {
       "id": "8405f35e96b2",
       "title": "Lower Urinary Tract Symptoms in Adult Males With Intellectual and Developmental Disabilities: A Primary Care Approach to Diagnostic Precision and Accessible Care",
       "summary": "Adult males with intellectual and developmental disabilities (IDD) are living longer and increasingly develop age-related urologic conditions. Lower urinary tract symptoms (LUTS) may be under-recognized in this population because of communication differences, diagnostic overshadowing, caregiver-dependent toileting, constipation, polypharmacy, and barriers…",
@@ -1695,42 +1708,6 @@
       ],
       "title_es": "Explorando las percepciones de los profesionales de rehabilitación canadienses sobre la impresión 3D: un estudio cualitativo",
       "summary_es": "Propósito Se ha promovido la tecnología de impresión tridimensional (3D) como un medio para ofrecer ayudas personalizadas y un mejor acceso a los dispositivos médicos; sin embargo, existe una comprensión limitada de lo que piensan los profesionales de la rehabilitación con respecto a su adopción en la práctica en Canadá. Por lo tanto, realizamos un estudio para investigar las…"
-    },
-    {
-      "id": "633e910800f6",
-      "title": "From Trauma to Innovation: A Comparative History of Limb Amputation and Prosthetics in Humans and Ungulates from Historical and Zooarchaeological Perspectives",
-      "summary": "Amputation and prosthetics represent vital themes in the history of medicine and zooarchaeology, reflecting the boundaries of therapeutic capabilities and evolving human-animal relationships. This study provides a comprehensive, comparative historical analysis of limb amputation procedures, surgical tools, haemostasis, and prosthetic rehabilitation in both…",
-      "source": "PubMed / Europe PMC",
-      "authors": "Siuta J, Plichta E, Pasicka E.",
-      "date": "2026-10-17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42939209/",
-      "category": "Evidencia en Fisioterapia",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Impresión 3D",
-        "Evidencia aplicada",
-        "Revisión",
-        "Acceso abierto"
-      ],
-      "title_es": "Del trauma a la innovación: una historia comparada de la amputación de extremidades y las prótesis en humanos y ungulados desde una perspectiva histórica y zooarqueológica",
-      "summary_es": "La amputación y las prótesis representan temas vitales en la historia de la medicina y la zooarqueología, y reflejan los límites de las capacidades terapéuticas y la evolución de las relaciones entre humanos y animales. Este estudio proporciona un análisis histórico comparativo completo de los procedimientos de amputación de extremidades, herramientas quirúrgicas, hemostasia y…"
-    },
-    {
-      "id": "17576ee13cb1",
-      "title": "¿Qué hay detrás de 50 operaciones? RoqueStar, cuenta la otra cara de vivir con parálisis cerebral",
-      "summary": "Artículo publicado en ABC. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "ABC",
-      "authors": "",
-      "date": "2026-10-14",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQmk4UmhPZndGM2ZrOVhMRDdGbTh6OTRjbzhnN1BtSm8xeER3dTNjZ2QyclVuQVNVOFVsUXlwd1I1cUlDSzdIaXNKelNzektYRDBxamhnamkyTU1iQnZtZXJVYzdMRkdQeG83Q0ljamNqaHpQQVRDRk10eUVPNk4xQ2FKSnJ1dWd1V0lIcjU2ODc3ZkROUF9xb2R5blRzVWdoSlpWZDVydlI1cXRLbFdfLTZZSTdkc0ItcHpVNkVOOTNBdHRnem9mamx1aUh5Ml9Lajk4REpCRldnTlJzS1hMR3h0U3BrdG5OMGFuRjUyYjlGdzVjdEdV?oc=5",
-      "category": "Evidencia en Fisioterapia",
-      "language": "es",
-      "type": "noticia",
-      "tags": [
-        "Divulgación",
-        "Parálisis cerebral"
-      ]
     },
     {
       "id": "a0b21aceb700",
