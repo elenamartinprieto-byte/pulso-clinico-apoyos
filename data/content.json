@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:25:52Z",
+  "updated_at": "2026-12-26T13:54:13Z",
   "stats": {
     "total": 120,
     "Evidencia en Fisioterapia": 32,
@@ -103,6 +103,105 @@
       ],
       "title_es": "Asociaciones entre el desarrollo motor y la interacción cuidador-niño en la primera infancia: una revisión sistemática",
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
+    },
+    {
+      "id": "f3d352795430",
+      "title": "¿ChatGPT tiene límite de mensajes? Cuándo se restablece",
+      "summary": "Artículo publicado en Fello AI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Fello AI",
+      "authors": "",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qWnlMaDQtZ0xHcTRkLU0tOUQ0TWJfV1pJeGwwRjgxdGVXcEdpTHRBVmhLY3BBMjVjVmZqdkJ1WkNCVncxc2tweVJPTWdvSzhaUEJV?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "e6413660b575",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-26",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "3e35822c3bb6",
+      "title": "Claude Opus 5.6 frena la productividad interna de Anthropic",
+      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Ecosistema Startup",
+      "authors": "",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaGlWVERZbGh6dmwzXzRlWl9UU3Rrb3U0b25XZkFFLWh1VERaRzNOWWt2REdEVlgwcmloODAxQklmZ0dGaHNJMHNJMFF2TE01SEdIZEtyTUlueS1ZLUxmNUgtQmlqZWJodjJIMl9rbmNrYlVaQTVlQkwyb3BIZG1CZnIyTVo1MnNiWHdIMWZvNkZRUERI?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "2a8e7a33aea8",
+      "title": "datasette-sparklines 0.1",
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
+    },
+    {
+      "id": "7d5ec6fe0ee1",
+      "title": "Things 3.26 opens MCP public beta to ChatGPT, Claude, Grok",
+      "summary": "Artículo publicado en AI Weekly. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "AI Weekly",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObm94V2dZT05HSFZZZkUyTjl0U0RmRFV0Zmcxa1NGTE1aX1BzYUtDS1NCLUNYcEZwbDR4ZlFZTnpoazlGVDRmbFF6TExEcVF6STc1NTM5anh2X0tINldRRWJ6cjktNEp0Tmt6QU1ETUVLWEUtOHVaLU82UXViSGQxamhHR2VLSEVqdEE?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "b941dc8e439d",
+      "title": "Pelican brass band Christmas carols",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-25",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ]
     },
     {
       "id": "67ae683c47a3",
@@ -379,13 +478,13 @@
       ]
     },
     {
-      "id": "a535c2b43a91",
+      "id": "f329d4f3c4b3",
       "title": "UNH students modify toys for kids with disabilities for holidays",
-      "summary": "Artículo publicado en Seacoastonline.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Seacoastonline.com",
+      "summary": "Artículo publicado en Foster's Daily Democrat. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Foster's Daily Democrat",
       "authors": "",
       "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU3lJbDkyekRKMlc0Y1pPcVlmOE1zSlhwVVBPY2ZRcC1BWDF5SVdndjNhSFlkR1lZV0VTb2NaaTFYcWxEc1NzZEFiMlF5OExFNHQ0Z2pLSEJCN3F5ejdiOG5EeEtod1RhREh0c25TUkpjWnpqcjItQ1JSQnU3T3FtaWNlN2dYcWY5M1V4YmlTRlRyTmNQNDJsTnMxMl84dnB5NUgxMEVJQTVRaVN0MnM3ZEl5Mm1HYlVVTjQzTV9VR2hUWEd2Yy1tYk80WDhKX1Q2SlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGFKb1ZQWHNpZTFad2ppYTA3OWhNVGxsOTJlOEtiOFBCbG5CTUtYaFB2cUlXbExfSVRsaGhlY2UtTEpYS0QxakJtNGpVVmwzM1g4bWZmXzJ6cFZTbDhhTkxfTEJBanFoNklxZWhYbVBGY2hwdDhPdTJWX3hCS1dIbGszSkZ4OUN6c3piQXJEMFNrWkxPeWRZS25pV1hZRTcydW9JUkZYX2hqSTdMeVJyOXJDUnY3V3dXYUEyOE9NN0FsUmoxelFiUg?oc=5",
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "en",
       "type": "recurso_3d",
@@ -541,115 +640,6 @@
         "ChatGPT",
         "OpenAI"
       ]
-    },
-    {
-      "id": "f63b212984bd",
-      "title": "unrefuse: plugin para Claude Code que cambia de modelo",
-      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "El Ecosistema Startup",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR2hRN0x4MFZvdm5WV0ZkWlc2LS14Ukp1aFVDSUZtZnQzVHl3S3J6NEMtUE45ai1IcGgxdkN5WVlBRWNFTVZfQ21zOVZjbnlhdGZTZ0FxamZWM29mTnNYellBQ0h2YXFFOU8ySkZpalVOMDFZZ01IMkxFQ002blZBc1FVMTVYUVU3Z0UybA?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "226c8f731bfd",
-      "title": "llm-anthropic 0.32",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "llm-antrópico 0.32",
-      "summary_es": "Lanzamiento: llm-anthropic 0.32 Se agregaron modelos claude-opus-5.6 y claude-sonnet-5.6 #110 Etiquetas: llm, anthropic, claude"
-    },
-    {
-      "id": "6c475eb6db33",
-      "title": "datasette-export-database 0.3a3",
-      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "conjunto de datos-exportación-base de datos 0.3a3",
-      "summary_es": "Lanzamiento: datasette-export-database 0.3a3 Se corrigió un error por el cual exportar una base de datos con un nombre de archivo malicioso podía desencadenar la ejecución de código. #8 Descubierto por Claude Opus 5.6 mientras integraba este complemento en otro proyecto."
-    },
-    {
-      "id": "eb44a1b9c2a2",
-      "title": "asgi-gzip 0.4",
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "summary_es": "Versión: asgi-gzip 0.4 Mi biblioteca asgi-gzip imita el soporte de compresión gzip de Starlette usando una técnica de raspado para alertarme sobre cambios en esa biblioteca. Esta versión se pone al día con la implementación más reciente de Starlette, incluida la ejecución de tareas de compresión para respuestas grandes en un hilo (excepto en Pyodide..."
-    },
-    {
-      "id": "296d81f0b569",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Uso de OpenTelemetry Traces en Datasette para corregir SQL lento (Día de Adviento 22 de Datasette)",
-      "summary_es": "Uso de OpenTelemetry Traces en Datasette para corregir SQL lento (Día de Adviento 22 de Datasette) Alex García agregó soporte de OpenTelemetry a Datasette a principios de este año. En el video de Datasette Advent de hoy, lo usa para rastrear una consulta SQL lenta en un panel creado en 7 millones de vuelos y luego la corrige con índices. El vídeo presenta…"
-    },
-    {
-      "id": "9bdf83fbcfcf",
-      "title": "Updating Claude’s constitution",
-      "summary": "Artículo publicado en Anthropic. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Anthropic",
-      "authors": "",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Actualización de la constitución de Claude",
-      "summary_es": "Artículo publicado en Anthropic. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "7659cf135c71",
