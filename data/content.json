@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:54:13Z",
+  "updated_at": "2026-12-27T14:07:50Z",
   "stats": {
     "total": 120,
     "Evidencia en Fisioterapia": 32,
@@ -105,6 +105,147 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "b65df8c3aa1c",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-27",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "No se puede obligar a la gente a arreglar las cosas: una entrevista con Colin Percival",
+      "summary_es": "Mi comentario sobre No se puede obligar a la gente a arreglar las cosas: una entrevista con Colin Percival - Hacker News. Desde que comencé a inclinarme mucho por los agentes de codificación, he notado que mi tolerancia a la deuda técnica ha disminuido MUCHO. Solía ​​​​ser que asumir deuda técnica era una compensación de tiempo de desarrollo: el objetivo de..."
+    },
+    {
+      "id": "a54333162830",
+      "title": "Publishing Git repos with a static site generator",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-27",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "Publicar repositorios de Git con un generador de sitios estáticos",
+      "summary_es": "Publicación de repositorios de Git con un generador de sitios estáticos Precioso trabajo de Alex Chan, quien migró sus proyectos públicos de GitHub a su propio alojamiento estático aprovechando el \"protocolo tonto\" de Git, que admite la entrega de una copia de solo lectura de un repositorio utilizando un archivo estático servido a través de HTTP. A través de etiquetas…"
+    },
+    {
+      "id": "5c804eca0c6d",
+      "title": "Endings and Beginnings",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-27",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "Finales y comienzos",
+      "summary_es": "Finales y comienzos Revisión de fin de año de Armin Ronacher sobre el estado actual de la ingeniería agencial y lo que vendrá a continuación. Hay mucho en qué pensar en este. Comparto la preocupación de Armin de que las personas que han optado por no participar en este nuevo mundo son las personas cuyas voces y experiencia son más necesarias para ayudar..."
+    },
+    {
+      "id": "277f3931d46e",
+      "title": "Claude Sonnet 5.5 tops new benchmark that asks AI agents to rebuild real apps from scratch",
+      "summary": "Artículo publicado en Arageek. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Arageek",
+      "authors": "",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaG9yLW05R2ttMXRHbDNKNTM0cTdEWlhzeUlHOUVJd0VUamUtVHpweWJ3VWVSNnVzX0cwR0ZaQ1FHSW1QMkRncVFwTk1RYjFkM0FKXzFMZTRyVFhRNExDUkMzbEtzc0VwQWlGcFBPZGRXTjJYemdBUnlGUFNNR09tYWFVUzV6VUZ4dEpUNDJITWhIYUxkb1RYakdKaVJydlVNQlRQWkh5SDhXUDNjTTRzdTJoU2hfVFhv?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Claude Sonnet 5.5 encabeza un nuevo punto de referencia que pide a los agentes de IA reconstruir aplicaciones reales desde cero",
+      "summary_es": "Artículo publicado en Arageek. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "3440cde1d7c0",
+      "title": "Claude Opus borra datos sin avisar, también dentro de Anthropic",
+      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Pasquale Pillitteri",
+      "authors": "",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ28wSWlFQjVjOU1wWW9XS0F0bXd0OXJrNDVJQnVfVVI3MTFvS0ttRGRRdE1iY2NUdGY3b29IN3g1QUJTSXlDMm9fYi0tV2pSR1ZqaGloWk54WjZ2UkhYWDV5T0RhWmtaZUxNSTd0blMzUWpVZUNtLUhnOUxCTDVOU081MGxWd0cyVXphbmpHUFM5QQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "b9449c279c8b",
+      "title": "ChatGPT, Claude y tu banco: ¿Quién es legalmente responsable cuando los agentes de IA realizan pagos?",
+      "summary": "Artículo publicado en Notebookcheck.org. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Notebookcheck.org",
+      "authors": "",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb3ZQZS1uMnRFRllvSVYxWkphYTI3Sl81elpLZDMzUkRnNmxvbXlJYVh3ckFDcUNkb19WckFYNXk1V2pKYmctaG1JZ0dKNDcxSlZyVnJselpLRWZxbFlacHEwTGFDbkkyR21vMV9SN2RHc19DZUZCbUx0MV81VDRDRWdTS1dIN0pwdGN4LW5zWmVDSkExYWxNV3N4LXVoR0hqLVVsQjdweUJvMUtGYjFzdWtPbU1sM0VaaDJFRGV1NTBJUm5kWUlodE5GVmFHSEM1ZXNNRnUzR1FxZw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "68040ac3b74a",
+      "title": "ChatGPT, Claude and your bank: Who is liable when AI agents pay",
+      "summary": "Artículo publicado en Notebookcheck. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Notebookcheck",
+      "authors": "",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDQzTTBMOFhLQ2FHTUZJQkNCdDhaUjdBeHloendTVFRDcTBRSld0cnB5RXA3T0FTM3AyT2prbTVNanQ1UTRHeVBQQ3pLNlRERzNXWVlkM0d6anViLUVTZW9qTmlRUDg1SE1lb01USHVCZ19fdzhLMEMtRk9iVi1LbmstUlNnelZLWE45bUthQXZtU0M1Q0M2TkR2aVVnTGx2QWtldkM3bDZhdw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "ChatGPT, Claude y su banco: ¿Quién es responsable cuando los agentes de IA pagan?",
+      "summary_es": "Artículo publicado en Notebookcheck. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "83f748e38671",
+      "title": "Agentes de IA en España: Muse y ChatGPT Work ya actúan",
+      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Ecosistema Startup",
+      "authors": "",
+      "date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVhRZ0FnSi0xVHh4Y0U0SnFCNFFkNThDNV9hX1RLRzRva2hoV3Fnc0NKdUpVUTFmQU5sdkRSLThvUnVNdE95ZGx0Z1ByTXNxdWJKMWZqVHA0c3FBYnFSSEwzNmx3Um1vVTNwUXZmZGRzSkFVVHg4RWh5eTlOSWlzSmZ5RFhpZERBOWJYQw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
       "id": "f3d352795430",
       "title": "¿ChatGPT tiene límite de mensajes? Cuándo se restablece",
       "summary": "Artículo publicado en Fello AI. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -135,7 +276,9 @@
         "Claude",
         "Agentes",
         "Casos prácticos"
-      ]
+      ],
+      "title_es": "Citando a Sholto Douglas, Antrópico",
+      "summary_es": "5.6 es puntiagudo: es el modelo más inteligente disponible, pero también es demasiado paranoico con respecto a las reglas, leyes y barreras de seguridad. Esta obsesión es lo más importante que frena nuestra productividad interna (ver imagen 2): estamos progresando, pero aún no hemos solucionado el problema. Para aprovecharlo al máximo, es necesario realizar periódicamente…"
     },
     {
       "id": "3e35822c3bb6",
@@ -168,7 +311,9 @@
         "Claude",
         "Agentes",
         "Casos prácticos"
-      ]
+      ],
+      "title_es": "minigráficos de conjunto de datos 0.1",
+      "summary_es": "Lanzamiento: datasette-sparklines 0.1 El complemento que creé mientras grababa este video. Etiquetas: conjunto de datos"
     },
     {
       "id": "7d5ec6fe0ee1",
@@ -184,7 +329,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "Things 3.26 abre la versión beta pública de MCP para ChatGPT, Claude y Grok",
+      "summary_es": "Artículo publicado en AI Weekly. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "b941dc8e439d",
@@ -201,7 +348,9 @@
         "Claude",
         "Agentes",
         "Casos prácticos"
-      ]
+      ],
+      "title_es": "Villancicos de la banda de música Pelican",
+      "summary_es": "Para el día de Navidad, le pedí a Claude (Opus 5.6) que creara esta escena animada de una banda de pelícanos interpretando villancicos clásicos ante una audiencia de focas de puerto que hacen piruletas. ¡No te pierdas el pelícano diva escondido en la caja de regalo al fondo de la escena! Etiquetas: claudio"
     },
     {
       "id": "67ae683c47a3",
@@ -217,7 +366,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "OpenAI revela detalles sobre la 'boda' organizada por sus agentes de IA",
+      "summary_es": "Artículo publicado en Al Jazeera. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "a17f20d47e8e",
@@ -250,7 +401,9 @@
         "Claude",
         "Agentes",
         "Casos prácticos"
-      ]
+      ],
+      "title_es": "Cómo creo y lanzo complementos de Datasette (Día de Adviento de Datasette 25)",
+      "summary_es": "Cómo construyo y lanzo complementos de Datasette (Día de Adviento de Datasette 25) Mi proceso completo para crear y enviar un nuevo complemento de Datasette, utilizando la plantilla cortadora de cookies del complemento de datasette, GitHub Actions y un poco de ayuda de Claude Code. El complemento integrado en el video es datasette-sparklines, que convierte JSON..."
     },
     {
       "id": "29b388fca601",
@@ -298,7 +451,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "Los agentes de inteligencia artificial todavía luchan por convertir videos de reuniones en ediciones de archivos terminadas, según muestra un estudio",
+      "summary_es": "Artículo publicado en The Decoder. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "ab827a638411",
@@ -331,7 +486,9 @@
         "Claude",
         "Agentes",
         "Casos prácticos"
-      ]
+      ],
+      "title_es": "Compartir bases de datos SQLite con otras personas en dbshare.town (Día de Adviento de Datasette 24)",
+      "summary_es": "Compartir bases de datos SQLite con otros en dbshare.town (Día de Adviento 24 de Datasette) dbshare.town es el proyecto de Alex García que admite la publicación de bases de datos SQLite utilizando el protocolo AT que respalda Bluesky. En el video de Datasette Advent de hoy, Alex muestra cómo funciona, su integración con Datasette Lite y cómo usar AT..."
     },
     {
       "id": "192382c6c3b5",
@@ -363,7 +520,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "La popular aplicación de tareas pendientes Things ahora funciona con ChatGPT y Claude",
+      "summary_es": "Artículo publicado en TechCrunch. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "e04d4a4c84ca",
@@ -379,7 +538,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "Cómo crear herramientas MCP que ChatGPT puede usar de forma segura",
+      "summary_es": "Artículo publicado en SitePoint. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "8fb41dd2e551",
@@ -395,7 +556,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "HProxy abre un servidor MCP gratuito y una API de proxy para agentes de IA, con un complemento de Claude Code y una extensión CLI de Gemini",
+      "summary_es": "Artículo publicado en The Courier-Journal. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "d726c3ee70ff",
@@ -443,7 +606,9 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "La nueva actualización móvil de Claude trae widgets creados por IA a su pantalla de bloqueo y centro de control",
+      "summary_es": "Artículo publicado en Digital Trends. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "0ba158fac4ae",
@@ -475,23 +640,27 @@
       "tags": [
         "Claude / GPT / Gemini",
         "Agentes"
-      ]
+      ],
+      "title_es": "Usted también puede crear su propio agente de IA",
+      "summary_es": "Artículo publicado en Bloomberg.com. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
-      "id": "f329d4f3c4b3",
+      "id": "a535c2b43a91",
       "title": "UNH students modify toys for kids with disabilities for holidays",
-      "summary": "Artículo publicado en Foster's Daily Democrat. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Foster's Daily Democrat",
+      "summary": "Artículo publicado en Seacoastonline.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Seacoastonline.com",
       "authors": "",
       "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGFKb1ZQWHNpZTFad2ppYTA3OWhNVGxsOTJlOEtiOFBCbG5CTUtYaFB2cUlXbExfSVRsaGhlY2UtTEpYS0QxakJtNGpVVmwzM1g4bWZmXzJ6cFZTbDhhTkxfTEJBanFoNklxZWhYbVBGY2hwdDhPdTJWX3hCS1dIbGszSkZ4OUN6c3piQXJEMFNrWkxPeWRZS25pV1hZRTcydW9JUkZYX2hqSTdMeVJyOXJDUnY3V3dXYUEyOE9NN0FsUmoxelFiUg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU3lJbDkyekRKMlc0Y1pPcVlmOE1zSlhwVVBPY2ZRcC1BWDF5SVdndjNhSFlkR1lZV0VTb2NaaTFYcWxEc1NzZEFiMlF5OExFNHQ0Z2pLSEJCN3F5ejdiOG5EeEtod1RhREh0c25TUkpjWnpqcjItQ1JSQnU3T3FtaWNlN2dYcWY5M1V4YmlTRlRyTmNQNDJsTnMxMl84dnB5NUgxMEVJQTVRaVN0MnM3ZEl5Mm1HYlVVTjQzTV9VR2hUWEd2Yy1tYk80WDhKX1Q2SlE?oc=5",
       "category": "Impresión 3D y Ayudas Técnicas",
       "language": "en",
       "type": "recurso_3d",
       "tags": [
         "Open Source",
         "Impresión 3D"
-      ]
+      ],
+      "title_es": "Estudiantes de la UNH modifican juguetes para niños con discapacidad para vacaciones",
+      "summary_es": "Artículo publicado en Seacoastonline.com. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "bb1eac7c91d8",
@@ -511,135 +680,6 @@
       ],
       "title_es": "Citando a Boris Cherny",
       "summary_es": "Cuando Claude Code se lanzó en febrero de 2025, Claude escribió un porcentaje bajo de un solo dígito del código fusionado en Anthropic. Quince meses después, escribió más del 80%. Hoy es casi el 100% y no he escrito una línea a mano en más de un año. [...] Cuando comencé el equipo de Claude Code, elaboramos hojas de ruta de seis meses para..."
-    },
-    {
-      "id": "c5552a2626ae",
-      "title": "OpenAI actualiza el complemento Office ChatGPT con sincronización entre dispositivos y actualización de versión financiera",
-      "summary": "Artículo publicado en KuCoin. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "KuCoin",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVFByTHpDM3NrX0U4U3A1TTJwa3hlUnlHYkQ5X0VvalBtbW9tUVF4aE5HZWFVMjdETm8zNVBFZkh1OGdlcVZOQ284d2dLYlNpelE5b3hLMGxVMFdzZUVDNmdXZjRQQjBBMVpxTVRxSnB3X2tfZ2R0UUpiSHFIRVlOS3dOcTR3NldVUkNqUGRIdlNyWnR3d3pqZHpqTTREUDRYLUoyUDA5N0lXbmFYQTFLVXg0dkVVVHN3SzFkSHJ0MWZIbUY5?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "cac5e10ffcc3",
-      "title": "METR revela fallos en cómo Anthropic controla a sus agentes Claude",
-      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Pasquale Pillitteri",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUhDOWhUUURIdG1QeVBOcjViOU4zWUVhcGlObnlBd19MVjFheEIyX2Z1Q1ktSE0zVlRRQjd0OGhBXzRRV2xmWmE0aS1PMmc0WmRJdEtYRlZPS1dTTnExbm1iR0xsYnNBSEVRbDVQM2RPQ1Q5Y3hBeFBaUzdTb2tOVDVyM05TZEN0Y1NnaTduaDdOUHJz?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "631504b24243",
-      "title": "Llega Santa Claude: regalos elegidos y comprados totalmente por agentes de IA",
-      "summary": "Artículo publicado en La Vanguardia. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "La Vanguardia",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX2Jva2RIZmtMa0FjSlRSaVJwOFRfNDhfc3hISHpMbEFuSEdpX2x6MUl2LUxmOHg2c01BZ0FxS0ZkZEVKaVp1ZkFtdmVmcVcxbkhCWC0xd040cXVHcWp4TWszYXJkN1dabno1TkZYaW82eHRjYzE1T0M1LWlKRGJlMU9adGMzUzA1ZGpiY2tOcEh1b3JlY1N5b1lHRkJZNl9EOHVSXzBoYnljZTFLWC14NzlYQlJ1SGNKZlJHNGl5aWVOaE1GX3ZFZ0QzM2E1SlhRcWfSAdcBQVVfeXFMTWxKVDZKbG0wanQzd2dJN3E3TnFNQmd5akhEZ2JPdlJJTWZrUHBmMHpUV2hCeFo3MThPQmF5azBUMkFrQnlSLWlGTWJ5SFkySmltTkpiNnUwMEduXzhzT0FWU1JuNUVzX2RvZDhNcC1VMGJseXRUYTBnc0ZXVWVGcllNRU9HYUpaamtjZWYycHI0QTU2QkFDakJMNFlkalNia3hwNjZkR24yUU5XSE5zc2NieTV0MFFrNG45OUhwbGZUeVljRllBejV2ZnZLRmZSUlV6bk1ackU?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "1de059c009fd",
-      "title": "Gemini de Google, la guía completa de modelos, planes y apps",
-      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Pasquale Pillitteri",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZzdqNURKZU9QMDZJcWhFRTB6VVN4eHRRRzdyM0dyWWxjZjJJOGNYTmhPUVZGckV1R0x1a2pIbXBKQktGbWlpenNMTEl3cC1RYVl3cFV3WlRHMHJQWjRpWlB3X05iVTE5eEVUaXNLTktzZ25EVFk5TUE2U3hTNkh1M3VmRUREazVVUGtRYUJ0QQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "81d26acf903b",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ]
-    },
-    {
-      "id": "011ae15415f1",
-      "title": "Anthropic publica la constitución v2 de Claude: qué cambia",
-      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "El Ecosistema Startup",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMUNDUEticVJUOEN1S0plbkxpQkU0VDg1Z0V3UG14cWVaNkdNM3VBWjlEMDVKTTNEbkxSZjdsTk9jUlFwOXE4bTB6NUdzWi0xZV9IaUM5VTQ3cnhNZWV3S05KdEkzUXY5TS0tdnRhYU83UzRqZ1ZoazVIOXN1UGtMQnpBbmhJXy16OUZqR2tLa01fQQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "84d5c7fa274e",
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://openai.com/index/animating-worlds",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "1a4dce01745d",
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "source": "OpenAI News",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "ChatGPT",
-        "OpenAI"
-      ]
     },
     {
       "id": "7659cf135c71",
@@ -737,7 +777,9 @@
       "tags": [
         "PubMed / Europe PMC",
         "Parálisis cerebral"
-      ]
+      ],
+      "title_es": "Ingredientes clave y principios de entrenamiento de una intervención de las extremidades superiores basada en la movilidad utilizando juguetes para montar",
+      "summary_es": "Propósito Fuerza y ​​potencia en las extremidades superiores a través de la conducción exploratoria (SPEED) es una novedosa intervención basada en tecnología para promover la función de las extremidades superiores (UE) en niños con parálisis cerebral unilateral (UCP) a través de 2 componentes: navegación y tareas basadas en objetos. Este artículo describe los ingredientes y…"
     },
     {
       "id": "b60e41a332e8",
@@ -1586,7 +1628,9 @@
         "PubMed / Europe PMC",
         "Parálisis cerebral",
         "Revisión"
-      ]
+      ],
+      "title_es": "Manifestaciones motoras del trastorno del espectro kernicterus: diagnóstico y tratamiento.",
+      "summary_es": "El trastorno del espectro de Kernicterus (KSD) es una afección neurológica crónica resultante de la neurotoxicidad de la bilirrubina y sigue siendo una de las principales causas mundiales de parálisis cerebral (PC) discinética. La lesión del globo pálido y las redes neuronales relacionadas conduce a trastornos del movimiento característicos, más comúnmente distonía y…"
     },
     {
       "id": "8405f35e96b2",
