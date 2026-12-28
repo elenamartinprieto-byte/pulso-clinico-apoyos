@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:07:50Z",
+  "updated_at": "2026-12-28T17:23:56Z",
   "stats": {
     "total": 120,
     "Evidencia en Fisioterapia": 32,
@@ -103,6 +103,118 @@
       ],
       "title_es": "Asociaciones entre el desarrollo motor y la interacción cuidador-niño en la primera infancia: una revisión sistemática",
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
+    },
+    {
+      "id": "c3d74ad862e7",
+      "title": "Muse, Claude y Codex: la IA reescribió la seguridad en 2026",
+      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Ecosistema Startup",
+      "authors": "",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMWJta3R6N3Y5ejNVc2JEcXc0dndSZndnQWZuUWVmTmJ0cXRscjVic0NmeU55UzlfWXRlMG5HWFZrdlpzZHlhWmZZN0FQdWNsUEZ1NzRVT0Z3X0tmYWZjdkJkaDNmc1ZEdFIyVTlVNEJCQnV6ZDkzSVVYMEItZ0ptTFVKWEZvTlctUkh2LVotdmFzUQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "b141878b638a",
+      "title": "Microsoft revela que agentes de IA programaron la Galería de Fotos de Windows 11",
+      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Pasquale Pillitteri",
+      "authors": "",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzByczZVZE1GYS1KQ1dzeDN0UVYwMjJ3cFpxWVZ5WGVhdGpvdGk3RVIyNmE5MmdIRWpLdWJKX2Y3aHNoMXRsVC1YZFhIelVuTDZJWFhXa05iMFU5NXo3RE94eGZzekc1cWhXU3ZYZktxYTdYeDNTTkZhcUNHR1dnWXBCLWlPZnJSVHlmd3pUTjlqRVRFd0hmY1lyemE?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "e207965aa9f5",
+      "title": "Mazda MX-5 Miata ya tiene una guía 3D creada con Claude",
+      "summary": "Artículo publicado en Softonic. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Softonic",
+      "authors": "",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOTFzNXBmeE1uQmRoaTB2ZzJ1YVlkYk9SeXdOenJaMXZCa3FtYlhPbVltY0YzcFZSQ0U1RzA0b2VDckprZ0RJWkI0ZmZjTDJ5NXFCaUdzckVfTGhXQ3l6ZHRLVlpKbzF2bGtvRWdBa3RGVDV2ZjI0Zk9qbFd6WWl6QnE3cUdLTjlRYWFid3VHbEM1N0c0?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "5e46ce7ed7c0",
+      "title": "España — Agentes de IA en España: Muse y ChatGPT Work ya actúan",
+      "summary": "Artículo publicado en Prensa Mercosur. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Prensa Mercosur",
+      "authors": "",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVBhUlI0WWRPSlROMWctbTlQa3F1eThSVHBMVDB6NXhZcG9jVzNucHFHbGh4YmZjdVJrUlplTUxoSjJPdlpfN3E5Q19PT3dZcHhYbFRwOVBXREJSUktrQVN6SVdnU3VUemk2WGI5UWdab1ZRRk8tbldsVUpUbERxdkdzdFZDcFIzU3hwU25aeWxST0RoajRKaGhCcFNmUnhZ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "79915a4ab747",
+      "title": "Claude Code Creator Reveals New Workflow: 90% of Tasks Handed to Projects, Approval Authority Given to Another AI",
+      "summary": "Artículo publicado en BigGo Finance. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "BigGo Finance",
+      "authors": "",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xUHQwRGduWFlVOWZITmZGbG9hc0JJaDdCZ3lnUVQxV3JhWVV6a3ItYkVqSjdydjAzemc1SU1KUTBJbHdkSlVrX25MODJVTHpPWFl3dDBLV2Yzck55ZU1zWjhKbFQwMGtmU2lSbTJYRnluV3d1N3c?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "885de562255d",
+      "title": "BBVA y HSBC ponen límites a ChatGPT, Claude y sus agentes",
+      "summary": "Artículo publicado en El Chapuzas Informático. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Chapuzas Informático",
+      "authors": "",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUW5hQmJrQ3d5dmE4cmlTWmwzMHZoc2d2VVpMa1hnWXBZUkNELTZ6UV94Z3J0NGpkelNoaHlrXy1LMXF3ZWM4bWVnY015dHhyRHpqZW1ZUS1KNnRkSXlzMzhrOGpHNDB1b1FCMi1wbXk2bjBEYzhoWUM2UUhSYUhUa0I0cWItdHFDbHdpcEJ3bUp3UENTaTBVYjN5QUJxZjRvakVqaUczaw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "e553404c4426",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "source": "Google AI Blog",
+      "authors": "",
+      "date": "2026-12-28",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "noticia",
+      "tags": [
+        "Gemini",
+        "Google AI"
+      ]
     },
     {
       "id": "b65df8c3aa1c",
@@ -279,6 +391,22 @@
       ],
       "title_es": "Citando a Sholto Douglas, Antrópico",
       "summary_es": "5.6 es puntiagudo: es el modelo más inteligente disponible, pero también es demasiado paranoico con respecto a las reglas, leyes y barreras de seguridad. Esta obsesión es lo más importante que frena nuestra productividad interna (ver imagen 2): estamos progresando, pero aún no hemos solucionado el problema. Para aprovecharlo al máximo, es necesario realizar periódicamente…"
+    },
+    {
+      "id": "4da441a88ebe",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary": "Artículo publicado en WIRED. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "WIRED",
+      "authors": "",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ]
     },
     {
       "id": "3e35822c3bb6",
@@ -525,126 +653,6 @@
       "summary_es": "Artículo publicado en TechCrunch. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
-      "id": "e04d4a4c84ca",
-      "title": "How to Build MCP Tools ChatGPT Can Use Safely",
-      "summary": "Artículo publicado en SitePoint. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "SitePoint",
-      "authors": "",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81TFNXWGp6LWtWNG90LWJ4Y2J5LTJ6MGF2WDhYb1pVbm1pcV9jOGJUSFcyZE42cXlrdzQ3OTdUMW1MN0hMS2tDRWZoa0ZVTlBreDdQdjlfYmJkUUZWWHdjSWtLR1JsVDRVU3FyVEpBbmROUGlteUxnc3pvV2k?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Cómo crear herramientas MCP que ChatGPT puede usar de forma segura",
-      "summary_es": "Artículo publicado en SitePoint. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "8fb41dd2e551",
-      "title": "HProxy Opens a Free MCP Server and Proxy API for AI Agents, With a Claude Code Plugin and a Gemini CLI Extension",
-      "summary": "Artículo publicado en The Courier-Journal. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "The Courier-Journal",
-      "authors": "",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNldpcG1OVkM2YnJOODZld3ZOZ0pBNUIyMXRsMTA4eWlXdVhxOU9XZmNoMkYzcERjRUNpSzZYQXNHTjRXX0xmNWZYdkRvTTNjRFFJZEl6YUhjdHRzWkxTUDJVdF8tWm9FS096UlRhdVlyMzJMZDNVMzZQaHBpa21DV20zb1gyQVRiVnNmSUNzT0hxRnVWWjRWNGJQR3dwTVFNaUZfVXhfZWRLeEgzREM4MzdjTFBseUxsaEV5NkNRVUIyNGZNbUtZSE1rdnc1emhzYUFhVGRvdnFLemlqU3Q3b1lzNFlxaHFuRVpMNW5ScGNMM0dSSHVuV0hOeDh3ZGZ5?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "HProxy abre un servidor MCP gratuito y una API de proxy para agentes de IA, con un complemento de Claude Code y una extensión CLI de Gemini",
-      "summary_es": "Artículo publicado en The Courier-Journal. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "d726c3ee70ff",
-      "title": "Google presenta el supervisor que vigila cada acción de los agentes de IA",
-      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Pasquale Pillitteri",
-      "authors": "",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbUNGY1JObVNRMmJ3UVYtamd5RE5NZkg3LUd3RUZ1MWxRTjdxR0JvcVBCSm1xeWRUSHVabm1RdjdGV3J3Vm5QamI5QXItWEEyQ1VxRkdWWWl1NHRaZi1oYmdzUm1YdEFTQksyeXYxYlNUazhmQzExb2FLb3AwZHVwcGd3S1U1NlBwbVhET2tCdXYtcklJSno4N3lVYm8?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "a8fa33c9f5f5",
-      "title": "Google empieza a supervisar las acciones de los agentes de IA en Antigravity y Gemini",
-      "summary": "Artículo publicado en https://fomoera.com/. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "https://fomoera.com/",
-      "authors": "",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuWGxwakh3SUFuY0hRb1ZrTWpQbGllcXhrdWtkV09UT0VCTUxyVUhqN3JNT1RCZVhFamROb3BONG9ORzlBR2ppM3ZoU0drWnByY3VnRjFSX0x5eC1NQURCWk9WM2dGbEQ1U1F3U1FWZXBLUm8?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "3d2c7ff04ede",
-      "title": "Claude’s new mobile update brings AI-built widgets to your Lock Screen and Control Center",
-      "summary": "Artículo publicado en Digital Trends. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Digital Trends",
-      "authors": "",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXp3SFJnRHB4VFlQbnNkZVNuaENLUlUydDk1Y1k2bUJ5TXM0LWZiREVtYUdCajNaM3QyMmZfQ05naTA4Ymptal9uSGExYmdySUc4eldheWFPZURIN2hoaUhleTlsQ25zUkExNF90OTF1VGJ2WVBzajVCZEppbVNLU1RuMHdONUNzRkNpWnpDdW9QZ01ydlk2OUtlWENFcHkxbkdranZKQQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "La nueva actualización móvil de Claude trae widgets creados por IA a su pantalla de bloqueo y centro de control",
-      "summary_es": "Artículo publicado en Digital Trends. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "0ba158fac4ae",
-      "title": "Auditoría revela fallos de supervisión en Claude",
-      "summary": "Artículo publicado en Zonamovilidad.es. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Zonamovilidad.es",
-      "authors": "",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3dyaWI5VlRyY0drNDM4YmJBV2pFMXhYOWpWRGI1R3JjT3liSmVBVU93c3dZSV8wX2Y0MTNvRUQyQmFZSVV0NzBtOXF5eXlvRm8wOThBeVd2eldMX05GS2cxNUNyRWhRdWk4Zl9Ha1JvNmdtZ0thZlZ6emRxVXBNVGJ1VWc2ckNlV2xtdjVzVzA3MkRBWFRPODZpMnVVazJHQ3ZVSXB0TzJUZw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "2a3d0b1da651",
-      "title": "You, Too, Can Make Your Own AI Agent",
-      "summary": "Artículo publicado en Bloomberg.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Bloomberg.com",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUR1cGx6eG5SUEFRZi1wQk51Q1ljUDdnRURTWm9CX0szRVNfUWZjNExmS0NFUDdjNEUzTk03MWs3dTg4NU5XQ0RjRkYwZEFNMFZhblpnbzJtM0VTeU5hMnFzMjhQMG1zekdyV1pjdnRQa1RzNUxJaXp4cFU2VWg1ODlkejJXUmVGVlVleUpqUGxjbEZGWGNka0lLX0pabXRsOHNNYQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Usted también puede crear su propio agente de IA",
-      "summary_es": "Artículo publicado en Bloomberg.com. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
       "id": "a535c2b43a91",
       "title": "UNH students modify toys for kids with disabilities for holidays",
       "summary": "Artículo publicado en Seacoastonline.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -661,25 +669,6 @@
       ],
       "title_es": "Estudiantes de la UNH modifican juguetes para niños con discapacidad para vacaciones",
       "summary_es": "Artículo publicado en Seacoastonline.com. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "bb1eac7c91d8",
-      "title": "Quoting Boris Cherny",
-      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-23",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Citando a Boris Cherny",
-      "summary_es": "Cuando Claude Code se lanzó en febrero de 2025, Claude escribió un porcentaje bajo de un solo dígito del código fusionado en Anthropic. Quince meses después, escribió más del 80%. Hoy es casi el 100% y no he escrito una línea a mano en más de un año. [...] Cuando comencé el equipo de Claude Code, elaboramos hojas de ruta de seis meses para..."
     },
     {
       "id": "7659cf135c71",
@@ -1726,6 +1715,22 @@
       ]
     },
     {
+      "id": "abf182a4943b",
+      "title": "Astronomía, impresión 3D y programación: la ULP dictará talleres para personas con discapacidad",
+      "summary": "Artículo publicado en El Chorrillero. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "El Chorrillero",
+      "authors": "",
+      "date": "2026-10-24",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2k0VE9WUHBsZUtzV1dtNmZNMXlzYXNFMDg0al9FNWlRY2NzeWlvbHNyN0hxellLWTRUeVpDd1ktc0NsNUQyaWE1VjJjanFlQ2owR3ZJTmlBT0xIMy1WSXNDb053azRnQ3d5UExxS3dCVTB3MEFweTRpRFMzT2ZDWFBUNzJBUjhaMzFSRjZvNnJ2cjViZUVRbXlvVHI2R08tTUJibDc4MkdURGFtRzE0X25tM0FkY3luTWxuNC1sVUJYR0xlYXVMMTZySXJhSF93aDZZTHo1bTJiSXVKdnhRa9IB4AFBVV95cUxPN2k0VE9WUHBsZUtzV1dtNmZNMXlzYXNFMDg0al9FNWlRY2NzeWlvbHNyN0hxellLWTRUeVpDd1ktc0NsNUQyaWE1VjJjanFlQ2owR3ZJTmlBT0xIMy1WSXNDb053azRnQ3d5UExxS3dCVTB3MEFweTRpRFMzT2ZDWFBUNzJBUjhaMzFSRjZvNnJ2cjViZUVRbXlvVHI2R08tTUJibDc4MkdURGFtRzE0X25tM0FkY3luTWxuNC1sVUJYR0xlYXVMMTZySXJhSF93aDZZTHo1bTJiSXVKdnhRaw?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
       "id": "96a5c55cb737",
       "title": "Exploring Canadian rehabilitation professionals' perceptions about 3D printing: a qualitative study",
       "summary": "Purpose Three-dimensional (3D) printing technology has been promoted as a means to offer customised aids and improved access to medical devices; however, there is limited understanding of rehabilitation professionals' thoughts regarding its adoption into practice in Canada. Therefore, we conducted a study to investigate the perceptions of rehabilitation…",
@@ -2034,24 +2039,6 @@
         "Impresión 3D",
         "Bajo coste"
       ]
-    },
-    {
-      "id": "721a2bfb6fd7",
-      "title": "Design for replicability in open-source distributed assistive technology for low-resource settings: a case study of two-piece 3D-printed forearm crutches",
-      "summary": "Purpose Distributed manufacturing of open-source assistive technology shows potential to offer accessible, affordable, and customisable solutions for users in low-resource contexts. Their real-world adoption, however, depends not only on the availability of openly shared designs but also on their replicability when fabricated in different local contexts…",
-      "source": "PubMed / Europe PMC",
-      "authors": "Romani A, Nansubuga RK, Mottaghi M, Munang D, Bow Pearce E, Viswanathan P, Jenkyn T, Loubani T, Reeves JM, Pearce JM.",
-      "date": "2026-07-20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42475284/",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Impresión 3D",
-        "Evidencia aplicada"
-      ],
-      "title_es": "Diseño para la replicabilidad en tecnología de asistencia distribuida de código abierto para entornos de bajos recursos: un estudio de caso de muletas de antebrazo de dos piezas impresas en 3D",
-      "summary_es": "Propósito La fabricación distribuida de tecnología de asistencia de código abierto muestra potencial para ofrecer soluciones accesibles, asequibles y personalizables para usuarios en contextos de bajos recursos. Sin embargo, su adopción en el mundo real depende no sólo de la disponibilidad de diseños abiertamente compartidos sino también de su replicabilidad cuando se fabrican…"
     },
     {
       "id": "2eabc61b7793",
