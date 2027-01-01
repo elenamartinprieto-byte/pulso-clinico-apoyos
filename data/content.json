@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:59:12Z",
+  "updated_at": "2027-01-01T15:29:17Z",
   "stats": {
     "total": 120,
     "Evidencia en Fisioterapia": 32,
@@ -26,6 +26,22 @@
       ],
       "title_es": "Necesitamos encontrar nuevos caminos juntos: un estudio cualitativo que explora las experiencias de madres de niños con parálisis cerebral con automovilidad limitada",
       "summary_es": "Antecedentes Las madres de niños con parálisis cerebral (PC) con movilidad limitada tienen experiencias únicas con el diagnóstico, pronóstico, cuidado infantil y servicios de rehabilitación. El objetivo de este estudio fue comprender las experiencias y necesidades de las madres que cuidan a niños con parálisis cerebral clasificados en el Nivel IV o V en la Clasificación de la…"
+    },
+    {
+      "id": "baa3eff0b785",
+      "title": "Una actualización falsa de Chrome apunta a las credenciales de Claude y Codex en Mac",
+      "summary": "Artículo publicado en Notebookcheck.org. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Notebookcheck.org",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1NuN1p1bnFJWEpMVE1UclNoS3VVSDJKb2t1bHhPRHR3TGZYOUNHekk1dUM5dVI3RFdfcy1ZaThGdzdTQnBtdl9BdzZkMzVDUGZpVGs2NjRkdkxhSTY0VGY5VEZDOUltYk01ZjZDY3JYRXhScGczclJGaFFoSTlvSjJtSDZ2N0ZCNXdqWkE2dFVSdHBrQ19ieU5YbWRVb3VFQnpRU3dLa3p6cThzQ3AyLUppVXE2Z19RNnh1Q2NrdE83M1pIRU9fMQ?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
     },
     {
       "id": "dc6b17e60f2a",
@@ -66,6 +82,25 @@
       "summary_es": "Antecedentes Los niños con encefalopatía hipóxica isquémica (EHI) grave tienen necesidades médicas complejas y son usuarios frecuentes de los servicios sanitarios. Los padres buscan orientación sobre las trayectorias esperadas de atención médica, pero se sabe poco sobre la intensidad de la atención requerida en los primeros años de vida. Este estudio tuvo como objetivo…"
     },
     {
+      "id": "a28650cd7a14",
+      "title": "Quoting Ben Collins",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "Citando a Ben Collins",
+      "summary_es": "El mejor propósito de Año Nuevo que he tenido fue el año en el que prometí que si un artículo, una canción, un chiste, una pintura, un programa de televisión, una película o cualquier cosa me conmovía de alguna manera nueva o real, haría un verdadero esfuerzo por acercarme a esa persona y hacerle saber que mi vida era mejor. Muchos respondieron. Siempre les alegraba el día…"
+    },
+    {
       "id": "4465403b425a",
       "title": "Professional Perspectives on the Barriers and Facilitators to Implementation of Early-Identification Tools in the Follow-Up of Neurodevelopmentally High-Risk Infants in the United Kingdom",
       "summary": "Background Early diagnosis of cerebral palsy (CP) allows timely intervention during a critical window of neuroplasticity, improving developmental outcomes and reducing parental stress. Despite international guidelines recommending early-identification (EI) tools such as Prechtl's General Movements Assessment (GMA) and the Hammersmith Infant Neurological…",
@@ -83,6 +118,24 @@
       ],
       "title_es": "Perspectivas profesionales sobre las barreras y facilitadores para la implementación de herramientas de identificación temprana en el seguimiento de bebés con alto riesgo de desarrollo neurológico en el Reino Unido",
       "summary_es": "Antecedentes El diagnóstico temprano de la parálisis cerebral (PC) permite una intervención oportuna durante una ventana crítica de neuroplasticidad, mejorando los resultados del desarrollo y reduciendo el estrés de los padres. A pesar de las directrices internacionales que recomiendan herramientas de identificación temprana (IE), como la Evaluación de Movimientos Generales…"
+    },
+    {
+      "id": "67ea1ef01592",
+      "title": "Fake Chrome update targets Claude and Codex logins on Macs",
+      "summary": "Artículo publicado en Notebookcheck. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Notebookcheck",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejZ4bUd6aHUtbk8tR3h6aExZRExOMkxpWHAzVmtydWJTQi1kaDBFeHpIRUxjZUpWMnZ3ZVNzQVdGMnlwNVlDVlBSZ3Nnc1lBQ1F3eXVxVmxlelB5NUkxZzV1TVFVMk5OSDhBUUFBQm9kY3JkdlhBUlhVeVhUNzVyTXZvZnViUjNUU1B4VGpxQ2N6M3dmakl0UTJwM2V4ZmJoT1hsTjhR?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Actualización falsa de Chrome apunta a los inicios de sesión de Claude y Codex en Mac",
+      "summary_es": "Artículo publicado en Notebookcheck. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
       "id": "6ade902169b0",
@@ -123,6 +176,56 @@
       "summary_es": "La parálisis cerebral (PC) es la principal causa de discapacidad infantil de por vida, lo que crea necesidades de atención complejas que imponen una pesada carga a los cuidadores familiares. Aunque las estrategias médicas y de rehabilitación se han estudiado ampliamente, los resultados de los cuidadores en la parálisis cerebral han recibido relativamente menos atención. Esta…"
     },
     {
+      "id": "f78e51a89ca1",
+      "title": "Dot de ChatGPT y Minis de Gemini, ¿en qué se diferencian los nuevos asistentes de IA agéntica?",
+      "summary": "Artículo publicado en LaSexta. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "LaSexta",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYTV1eHpvWms5V0M2TUhQcVdXQ0hJc04yYVN1MUtwSjlwUkJGRUdRcndWbkVqa3loc1RxUWZabVh2Slg3VEs5MkZ6XzI5S3FmaXY3d1I5ZGMwZlZNTkpxWUJoSnB0UVUxUURaYlVIcXI3MGE0YUpGdlpwUmo1UXhGeWl3RE9OM3pMbnliMmtWN0Z4Mm5BcDVzZnlqQzRYZzFYeEhFVjVic0U5V29NR2lRaklVU0ZucERsV3AtV1BtUkhCRnB2VHU3U3JBZUswT0thMjBybzY1TzB1Vzd6OVBvWnByVm9UTlFaSXVtend30gHuAUFVX3lxTFBHdHBOWVdEcWN4LVRrenIzNW5fNlY5WWgzLUxReU9sUFUzLWdZaVZ2endnNjF1aWxTcUFVb1NNQkMwUHJKMW96WkFMMVhPQV9keEZIa1BkSWp0dmo3UjlKNG1xakFJdEdSYkZPcUhHWUVwQnVTeEcyMHM1SHU2Yi01b04wZGtOZnREUWxseVRGZjhzM0VmWEpNbUlIMlJWajNIQ2hfdTJFeVB0TWV0WmFDZ3FGUG9wYlhuYWFsaHdQWDVweDNPcFBlZDlwMUlkVnN2bzBXWTFnVjNtX1RBekY3NGZhTzlSaHk2TWdacXc?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "7b96dfd995b7",
+      "title": "Cómo reconocer agentes de IA en los logs y Google Analytics",
+      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Pasquale Pillitteri",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXlxQ1J0RHFaZEFsYmx4TTQ2aTJnZE5rQUN6SEpLRnNDVXlDUUE0X3k0RDJiLXZPeXRaTDd2VjIxeF9LRGNaWGdYZjBUNTlTb3pjNU84Y25xay1sOEZTY0toQ05GT0xtVDZKaXNRbGU3cGJRSXZOb0UyenF1VDhUOWF3OERmZGtnYjktTmtSdw?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "73c6236a7cda",
+      "title": "Chrome's @ menu is opening up to AI agents. Gemini won't be alone for long",
+      "summary": "Artículo publicado en PiunikaWeb. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "PiunikaWeb",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zR1RVZmNmVWN2VjR2TTBCdFdfdjhNWlQ3UTRqNmItekdhQXY2REdRbFA3ZVk2QjhRbldzMkNKNDJ4c3RHTmZENlVNWURNRm0xNFdPclNoOWplS2hsSlg0a05CeURlYU8tMXFieS1MRVRWSzFlYlRITW1n?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "El menú @ de Chrome se está abriendo a los agentes de IA. Géminis no estará solo por mucho tiempo",
+      "summary_es": "Artículo publicado en PiunikaWeb. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
       "id": "d918ebca151b",
       "title": "Associations Between Motor Development and Caregiver-Child Interaction in Early Childhood: A Systematic Review",
       "summary": "The association between motor development and caregiver-child interaction is central to early development; motor abilities support children's exploration of the environment, and caregiver actions change with the acquisition of new motor milestones. Although empirical studies suggest that interaction may contribute to early motor development, findings have…",
@@ -143,6 +246,59 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "93a6ffc34f5f",
+      "title": "AI Agents Beat Minecraft: Two of Five Survive",
+      "summary": "Artículo publicado en Technology Org. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Technology Org",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRkJJZHRLSTBzODI1aFpjU1lod1hKemdvazdzNWJyZ0tkWmstYmdrZHNYblF4RDhZUG1faTJ0Y3dhWl9DcUxGdFZIVXJqcmt6enhZbGJBSVJrc2RaSHg0aEVVYXJaejFaUEt2UTVnalpEbWlzWVdaN3F0VFBZTzdLZEszdDFUWU15M05xc2o3N1RfOVdkbXBqZU1XZExmclE3ekJr?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Agentes de IA vencen a Minecraft: dos de cinco sobreviven",
+      "summary_es": "Artículo publicado en Technology Org. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "c493095d295e",
+      "title": "unkernel",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-31",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "núcleo",
+      "summary_es": "unkernel unkernel se describe a sí mismo como \"un kernel de Linux real, compilado en WebAssembly\". Es un nuevo proyecto de Pooya Parsa, quien tiene serias credenciales de código abierto como mantenedor/creador de Nitro, H3 y UnJS. Anteriormente experimenté con v86 para ejecutar Linux en WebAssembly, pero ese proyecto emula un..."
+    },
+    {
+      "id": "97698a46c4c8",
+      "title": "Impresión 3D: una ONG crea dispositivos para mejorar la vida de personas con discapacidad",
+      "summary": "Artículo publicado en Elonce.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Elonce.com",
+      "authors": "",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc2tVLWlnRWJ4Zl9mMTFXNGVvcXJQQ21xWk9jbTZBbFZJUXh2UE84OFBHWGtFenBybS14STNNcUZ1R09xcm1nVWtRR2NJZk5zR3cxZFVXZWRMaDJ2eEVEcnlkVlE1ZURHVWpCeFR3S1lGV0ExU1RNcGVHSnV6S050a2RZTE9oZXdONmsxc3V3dWlrQzdhd2Noc2pjaUVDOWFya0k3czRZM1NqSl8tOU43eWsySnFsUC1tV0dlMzhFVkU0QdIBuwFBVV95cUxPTFg0UEw5NXV4cjdmSWp3MkVmaE1MbHM3aU5hTG82dDJuMHJJaVRhLVYyX0ZTSEo2bmlfVDRCZkV3LXVOWkowdkU3QWxnRllOOWNqb3FPV1hpamJpOFhmaXlDRE12NU9tMmJQd1M2Z2Rqa3NxcHVBWkFjQTdRR2JMX1U3M0cwOGpQb0p1ajJGLXNEc0JUOVdnRXFTaW5HNzJNblVvbGJ2WXJpZHpVNUkzT2Fydm1QSEpMTF9V?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
       "id": "f0134be1ced1",
       "title": "How to connect Notion to Claude and Claude Code with MCP",
       "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -161,6 +317,25 @@
       "summary_es": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
+      "id": "157c89a1bff0",
+      "title": "Grok 5 and River-1-Base",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2026-12-31",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "Grok 5 y River-1-Base",
+      "summary_es": "Es el último día de 2026 y dos laboratorios separados están lanzando un último modelo. SpaceX Super Intelligence (aceptaron la vergüenza de \"SI\" al cambiar el nombre de SpaceXSI a principios de este año; el nombre cambió en sus Términos de servicio el 12 de octubre) acaba de anunciar Grok 5. Sus puntos de referencia internos lo clasifican altamente..."
+    },
+    {
       "id": "cf56be8dd249",
       "title": "Dots, Muse, Grok Bot y Claude Duet, conoce lo que estos agentes de IA pueden hacer por ti",
       "summary": "Artículo publicado en El Universal. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -168,6 +343,22 @@
       "authors": "",
       "date": "2026-12-31",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUZQejBiSjJHemxjQXRXREVCVzNLWGJod0RIZkJSdGIxQXo5T1FJV1d3dGc4OWRkU0t6TnRuMjVDaXdPenV0bExmNVZ5OHAxcXJvTVRJZjlxaVdDUmJZbzJwRlpnSTJKOUw0SEs2emlTYWdSWXlGcEQ4NExPOTdmcHhqcmlUTzk2WGVxUkFTQk1OM2gwY2Q0VzRCMzB0N0sxZUpRejNlWGRVX3V4TFBRdFNHYTE3YUdtUVpUclBWVzBTVzA5YUHSAdoBQVVfeXFMTUhpbFB3azlRMEoxSndiZkU2LXYtaTRlQmVFNHV1dkRCcnBYNk9weHVoYzUzRDJCMTg2Z1Rzb3FkSmp3QmtZT09aS2gzUS04N2R6VktlbVRCZ2JKNVdiOWsxU3FxMWpaV25vcHllalF3OWNxQW1hTU9WRFVSM2tXbVlCOUVuM3Boa0RaMVZnOHFKV2tYcVRuQ0pLYTlMeFlZQV9rUGM5Q1VRbEtDT2txS2ZnRHFCNHNVNjNfbnBHM2xfTmFTRWh1aHpFVDJIUlpKQ3c0Z0JPSWh6aXc?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "962853fc1427",
+      "title": "Cómo instalar Claude en Windows y Mac: descarga, requisitos y problemas",
+      "summary": "Artículo publicado en Profesional Review. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Profesional Review",
+      "authors": "",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Bc01mc3R5Q2lBQzgxbDY1VWhNdXZHOHcyejJiYjhQMVdpcDlLOFBjZUtCMTF4a1QyNmdOb3dDY1lXX3pJLUVYQlY0a2pkRlJWdV9VOEZCS1JBSklQYUVYcFQ5T0szZk1Dd2kzS2wxeVpvWXp5Q1VHTFRWWHFCZ9IBgwFBVV95cUxOZDcteGtUQUJLa3BtbzZOT2cycFlvbUQ4MW9zZmdMLXpLME0xbUtHdGloMFNtYVVyMU4zMlBnblJRVmVqR0w4UElpdTlad203N18yc3RBRjV1TFRvaWg3c0pRUEIzX05aZmdoaDI3cVdCSGpjcDI2UDFLaDlBRXlWdWJWOA?oc=5",
       "category": "IA, Agentes y Casos Prácticos",
       "language": "es",
       "type": "guia_ia",
@@ -357,6 +548,26 @@
       "summary_es": "Artículo publicado en WeRSM. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
+      "id": "cee6d9628f32",
+      "title": "Determining Common Outcome Domains Across Core Outcome Sets for Neurological Conditions Primarily Affecting Mobility: Systematic Review",
+      "summary": "Background Neurological conditions are the largest contributor to years lived with a disability. These often result in impairments to motor function which can severely limit engagement in activities of daily living, workforce participation, and quality of life. Core outcome sets (COS) recommend a minimum set of outcomes that should be measured for a given…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Ceroni I, Robertson LS, Quel De Oliveira C, Saragiotto BT, Stubbs P.",
+      "date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261384/",
+      "category": "Evidencia en Fisioterapia",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Parálisis cerebral",
+        "Revisión",
+        "Acceso abierto"
+      ],
+      "title_es": "Determinación de dominios de resultados comunes en conjuntos de resultados básicos para afecciones neurológicas que afectan principalmente la movilidad: revisión sistemática",
+      "summary_es": "Antecedentes Las afecciones neurológicas son las que más contribuyen a los años vividos con una discapacidad. Estos a menudo resultan en deterioros de la función motora que pueden limitar gravemente la participación en las actividades de la vida diaria, la participación laboral y la calidad de vida. Los conjuntos de resultados básicos (COS) recomiendan un conjunto mínimo de…"
+    },
+    {
       "id": "20a8fa016c8c",
       "title": "Claude Platform 101, guía en español del curso sobre la API de Claude",
       "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -459,6 +670,22 @@
       "summary_es": "Artículo publicado en Demand Gen Report. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
+      "id": "83ceb1d63232",
+      "title": "Google jubila a Gemini 3.8 Flash y presenta Gemini 4 Hydrogen",
+      "summary": "Artículo publicado en Blogthinkbig.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Blogthinkbig.com",
+      "authors": "",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTUJJZUV0X2pnNHVTcnY1WDhMcVBKbXZkdXdlTkJRTTdMYzNFSjFJOTBoZmh0aEFUcTlXSWlNX2dOa3pnT0toR0pxZzFaaGJTNi1id0NvemE2c01NbGdsc1dUdTA5QzFpUzYxZ0ZybVRNLXZnLWZ1c3J4bWRxd3k2eEV2SFpJLUtYanc?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "es",
+      "type": "guia_ia",
+      "tags": [
+        "IA práctica",
+        "Agentes"
+      ]
+    },
+    {
       "id": "8009786098c5",
       "title": "Datasette video advent calendar retrospective",
       "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big…",
@@ -548,197 +775,6 @@
       ]
     },
     {
-      "id": "b141878b638a",
-      "title": "Microsoft revela que agentes de IA programaron la Galería de Fotos de Windows 11",
-      "summary": "Artículo publicado en Pasquale Pillitteri. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Pasquale Pillitteri",
-      "authors": "",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzByczZVZE1GYS1KQ1dzeDN0UVYwMjJ3cFpxWVZ5WGVhdGpvdGk3RVIyNmE5MmdIRWpLdWJKX2Y3aHNoMXRsVC1YZFhIelVuTDZJWFhXa05iMFU5NXo3RE94eGZzekc1cWhXU3ZYZktxYTdYeDNTTkZhcUNHR1dnWXBCLWlPZnJSVHlmd3pUTjlqRVRFd0hmY1lyemE?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "e207965aa9f5",
-      "title": "Mazda MX-5 Miata ya tiene una guía 3D creada con Claude",
-      "summary": "Artículo publicado en Softonic. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Softonic",
-      "authors": "",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOTFzNXBmeE1uQmRoaTB2ZzJ1YVlkYk9SeXdOenJaMXZCa3FtYlhPbVltY0YzcFZSQ0U1RzA0b2VDckprZ0RJWkI0ZmZjTDJ5NXFCaUdzckVfTGhXQ3l6ZHRLVlpKbzF2bGtvRWdBa3RGVDV2ZjI0Zk9qbFd6WWl6QnE3cUdLTjlRYWFid3VHbEM1N0c0?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "5e46ce7ed7c0",
-      "title": "España — Agentes de IA en España: Muse y ChatGPT Work ya actúan",
-      "summary": "Artículo publicado en Prensa Mercosur. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Prensa Mercosur",
-      "authors": "",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVBhUlI0WWRPSlROMWctbTlQa3F1eThSVHBMVDB6NXhZcG9jVzNucHFHbGh4YmZjdVJrUlplTUxoSjJPdlpfN3E5Q19PT3dZcHhYbFRwOVBXREJSUktrQVN6SVdnU3VUemk2WGI5UWdab1ZRRk8tbldsVUpUbERxdkdzdFZDcFIzU3hwU25aeWxST0RoajRKaGhCcFNmUnhZ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "3ab1b0e06101",
-      "title": "Cómo medir la visibilidad en ChatGPT y Gemini: guía práctica para empresas españolas",
-      "summary": "Artículo publicado en Reporte Asia. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Reporte Asia",
-      "authors": "",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFE3RVFPTDNRc1VSVlZuOEhKMzNIbnZRNTd0S2N1SDI0VDNzOWZJaUV3Nm8wSjlmVzUwWURuSW42X3EzamNsMFJnVTNsanJDbzRMWW40cGNLOFBNWm1nMkR3YnVSODZTdHlYZWlGMWIzXzcxbUJKQzBQX1VHN1NJQjJrM2JWMkNZaGhpcEZLS1YwLVhZT0M4QjEtR1pIRno3NnJRLXYyUGt4TGs3d084Wjh5UVBlVzZ0bmhkcG5fcERVdC1TM0xmalBR?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "79915a4ab747",
-      "title": "Claude Code Creator Reveals New Workflow: 90% of Tasks Handed to Projects, Approval Authority Given to Another AI",
-      "summary": "Artículo publicado en BigGo Finance. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "BigGo Finance",
-      "authors": "",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xUHQwRGduWFlVOWZITmZGbG9hc0JJaDdCZ3lnUVQxV3JhWVV6a3ItYkVqSjdydjAzemc1SU1KUTBJbHdkSlVrX25MODJVTHpPWFl3dDBLV2Yzck55ZU1zWjhKbFQwMGtmU2lSbTJYRnluV3d1N3c?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Claude Code Creator revela un nuevo flujo de trabajo: el 90% de las tareas se entregan a proyectos, la autoridad de aprobación se otorga a otra IA",
-      "summary_es": "Artículo publicado en BigGo Finance. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "885de562255d",
-      "title": "BBVA y HSBC ponen límites a ChatGPT, Claude y sus agentes",
-      "summary": "Artículo publicado en El Chapuzas Informático. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "El Chapuzas Informático",
-      "authors": "",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUW5hQmJrQ3d5dmE4cmlTWmwzMHZoc2d2VVpMa1hnWXBZUkNELTZ6UV94Z3J0NGpkelNoaHlrXy1LMXF3ZWM4bWVnY015dHhyRHpqZW1ZUS1KNnRkSXlzMzhrOGpHNDB1b1FCMi1wbXk2bjBEYzhoWUM2UUhSYUhUa0I0cWItdHFDbHdpcEJ3bUp3UENTaTBVYjN5QUJxZjRvakVqaUczaw?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "e553404c4426",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-28",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "Seis formas de cumplir tus propósitos para 2027 con la Búsqueda",
-      "summary_es": "Vea cómo AI Mode, Search Live, Personal Intelligence y Google Flights pueden ayudarle a cumplir sus propósitos de Año Nuevo en 2027."
-    },
-    {
-      "id": "b65df8c3aa1c",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-27",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "No se puede obligar a la gente a arreglar las cosas: una entrevista con Colin Percival",
-      "summary_es": "Mi comentario sobre No se puede obligar a la gente a arreglar las cosas: una entrevista con Colin Percival - Hacker News. Desde que comencé a inclinarme mucho por los agentes de codificación, he notado que mi tolerancia a la deuda técnica ha disminuido MUCHO. Solía ​​​​ser que asumir deuda técnica era una compensación de tiempo de desarrollo: el objetivo de..."
-    },
-    {
-      "id": "a54333162830",
-      "title": "Publishing Git repos with a static site generator",
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-27",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Publicar repositorios de Git con un generador de sitios estáticos",
-      "summary_es": "Publicación de repositorios de Git con un generador de sitios estáticos Precioso trabajo de Alex Chan, quien migró sus proyectos públicos de GitHub a su propio alojamiento estático aprovechando el \"protocolo tonto\" de Git, que admite la entrega de una copia de solo lectura de un repositorio utilizando un archivo estático servido a través de HTTP. A través de etiquetas…"
-    },
-    {
-      "id": "5c804eca0c6d",
-      "title": "Endings and Beginnings",
-      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-27",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Finales y comienzos",
-      "summary_es": "Finales y comienzos Revisión de fin de año de Armin Ronacher sobre el estado actual de la ingeniería agencial y lo que vendrá a continuación. Hay mucho en qué pensar en este. Comparto la preocupación de Armin de que las personas que han optado por no participar en este nuevo mundo son las personas cuyas voces y experiencia son más necesarias para ayudar..."
-    },
-    {
-      "id": "277f3931d46e",
-      "title": "Claude Sonnet 5.5 tops new benchmark that asks AI agents to rebuild real apps from scratch",
-      "summary": "Artículo publicado en Arageek. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Arageek",
-      "authors": "",
-      "date": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaG9yLW05R2ttMXRHbDNKNTM0cTdEWlhzeUlHOUVJd0VUamUtVHpweWJ3VWVSNnVzX0cwR0ZaQ1FHSW1QMkRncVFwTk1RYjFkM0FKXzFMZTRyVFhRNExDUkMzbEtzc0VwQWlGcFBPZGRXTjJYemdBUnlGUFNNR09tYWFVUzV6VUZ4dEpUNDJITWhIYUxkb1RYakdKaVJydlVNQlRQWkh5SDhXUDNjTTRzdTJoU2hfVFhv?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "Claude Sonnet 5.5 encabeza un nuevo punto de referencia que pide a los agentes de IA reconstruir aplicaciones reales desde cero",
-      "summary_es": "Artículo publicado en Arageek. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
       "id": "a535c2b43a91",
       "title": "UNH students modify toys for kids with disabilities for holidays",
       "summary": "Artículo publicado en Seacoastonline.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -823,19 +859,19 @@
       "summary_es": "Propósito Describir la epidemiología de niños y adolescentes con parálisis cerebral, residentes en Minas Gerais, Brasil, considerando características sociodemográficas, clínicas y de funcionamiento. Materiales y métodos Estudio del sistema nacional de vigilancia utilizando datos del Registro Brasileño de Parálisis Cerebral, recopilados entre agosto de 2024 y septiembre de 2025…"
     },
     {
-      "id": "41c841104289",
+      "id": "7167aed761a6",
       "title": "A decade after the Zika epidemic: adolescents with congenital Zika syndrome need participation, not only survival",
       "summary": "Publicación científica indexada en Europe PMC / PubMed. Tipo: Letter.",
       "source": "PubMed / Europe PMC",
-      "authors": "da Fonseca Filho G, Santino T, Cibulski S.",
+      "authors": "da Fonseca Filho GG, Santino TA, Cibulski SP.",
       "date": "2026-12-18",
-      "url": "https://europepmc.org/article/PMC/PMC13925751",
-      "category": "Grandes Necesidades de Apoyo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261163/",
+      "category": "Evidencia en Fisioterapia",
       "language": "en",
       "type": "cientifico",
       "tags": [
         "PubMed / Europe PMC",
-        "Tecnología de apoyo",
+        "Parálisis cerebral",
         "Acceso abierto"
       ],
       "title_es": "Una década después de la epidemia de Zika: los adolescentes con síndrome congénito de Zika necesitan participación, no sólo supervivencia",
@@ -1670,44 +1706,6 @@
       "summary_es": "Antecedentes La rehabilitación debería permitir a las personas con problemas de salud cuidar de su propia salud más allá de la atención supervisada; sin embargo, la evidencia sobre el autocuidado está fragmentada entre condiciones, intervenciones y resultados. Objetivos Sintetizar y mapear evidencia sobre la efectividad de las intervenciones de rehabilitación versus controles…"
     },
     {
-      "id": "b8902d98ff4d",
-      "title": "Online information about selective dorsal rhizotomy: An evaluation of pediatric hospital websites as patient education resources",
-      "summary": "Objectives This study evaluated the content and readability of online health information about selective dorsal rhizotomy (SDR) for children with cerebral palsy (CP) from internationally ranked pediatric hospital websites, and assessed alignment with shared decision-making principles. Methods We analyzed English-language (or translated) webpages from…",
-      "source": "PubMed / Europe PMC",
-      "authors": "Lewis JA, Stewart K, Bonner C, R Zadro J, Fajardo MA, J McKay M.",
-      "date": "2026-11-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43019648/",
-      "category": "Evidencia en Fisioterapia",
-      "language": "en",
-      "type": "cientifico",
-      "tags": [
-        "PubMed / Europe PMC",
-        "Parálisis cerebral"
-      ],
-      "title_es": "Información en línea sobre rizotomía dorsal selectiva: una evaluación de los sitios web de hospitales pediátricos como recursos educativos para el paciente",
-      "summary_es": "Objetivos Este estudio evaluó el contenido y la legibilidad de la información de salud en línea sobre la rizotomía dorsal selectiva (SDR) para niños con parálisis cerebral (PC) de sitios web de hospitales pediátricos clasificados internacionalmente y evaluó la alineación con los principios compartidos de toma de decisiones. Métodos Analizamos páginas web en inglés (o…"
-    },
-    {
-      "id": "a0be04987132",
-      "title": "Implementation of home-based Digital Rehabilitation in sub-Saharan Africa: a scoping review",
-      "summary": "Background The need for rehabilitation in sub-Saharan Africa is largely unmet due to challenges such as limited access to rehabilitation, lack of healthcare professionals, high costs, challenging geographical distance and poor health infrastructure. Home-based Digital Rehabilitation may offer an opportunity to overcome some challenges. However, little is…",
-      "source": "PubMed / Europe PMC",
-      "authors": "Arntz A, Vuori M, Oltman R, Handgraaf M, Weber F, Ngwakongnwi E, Ames M, Tawa N, Mumbi C, Jokinen K, Tumusiime D…",
-      "date": "2026-11-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42995597/",
-      "category": "Evidencia en Fisioterapia",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Impresión 3D",
-        "Evidencia aplicada",
-        "Revisión",
-        "Acceso abierto"
-      ],
-      "title_es": "Implementación de la rehabilitación digital domiciliaria en el África subsahariana: una revisión del alcance",
-      "summary_es": "Antecedentes La necesidad de rehabilitación en el África subsahariana está en gran medida insatisfecha debido a desafíos como el acceso limitado a la rehabilitación, la falta de profesionales de la salud, los altos costos, la distancia geográfica desafiante y la infraestructura de salud deficiente. La rehabilitación digital en el hogar puede ofrecer una oportunidad para…"
-    },
-    {
       "id": "f519d6b19fe9",
       "title": "Lifetime Assistance launches 3D-printed assistive device business",
       "summary": "Artículo publicado en Rochester Business Journal. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -1903,13 +1901,13 @@
       "summary_es": "Artículo publicado en 3DPrint.com. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
-      "id": "536be8b8a9ae",
+      "id": "823e3b86bbf5",
       "title": "Confederación Aspace lanza su campaña '#CuidarSinRenunciar' de la mano de ILUNION Comunicación Social",
       "summary": "Artículo publicado en Servimedia. Pulsa en «Abrir fuente original» para leer el contenido completo.",
       "source": "Servimedia",
       "authors": "",
       "date": "2026-09-30",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSnJiZU1HcVQtZVNSSDhmVzlENVJnWHdzN2U0Y3J1SVp4aFVvLUhnWWRIdHNKbkNJbDhIbWx4U0FMdHItdkh2N2dxWG03a2Y2NTF2RmxPLV9XLWJhclcwTmJ3WDlYOTd2RE55cXI3V2VkYThLNFJ4VnlMZGxuVVZVOW5xWFY3TGNRMzg3RUxmaHVSN1Q4dUFPUVBFM3psUlVUdHZuVEhza3NFV19wWGVDSWpiOFBfMjJ5cVlINzd1eUFNLUFEWTlmaHMwZm8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUnc5WVgwak9PMVN1ZlM3ejRJcmZGclFDQjhPSWVJN0dqSmI0alhVZFNGYW5EclVCVHU4a3pGQmFrTWhvZ0pTVUtpTldXT0ZWSmVSdFlNMTllbmMxLWpyRnRoLXFIOTF3eUxFbFNPQUJlMjRqb1NTc1Jzc1g4Ym1XRkJrNU92am9kQTdsSUdsQnNDcTdBZjgxSEtOdndySTdWT3ZKLVlLWThBb0x2cFRGZzltZjV5U3BzczN2R0lCUlc3MDFCZUpyQl9sV2RHMkVWbXBLTlM5dzVmQQ?oc=5",
       "category": "Grandes Necesidades de Apoyo",
       "language": "es",
       "type": "noticia",
@@ -2069,24 +2067,6 @@
       ]
     },
     {
-      "id": "503130dbb1e8",
-      "title": "Engineering Independence: Assistive Devices for an Assist Device-Enabling Single-Handed Left Ventricular Assist Device Self-Management",
-      "summary": "Publicación científica indexada en Europe PMC / PubMed. Tipo: Journal Article.",
-      "source": "PubMed / Europe PMC",
-      "authors": "Volis I, Yoffe S, Artzy-Schnirman A, Alagem N, Moshe I, Sabra O, Abbo AR, Elad B, Caspi O.",
-      "date": "2026-08-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42641084/",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "en",
-      "type": "recurso_3d",
-      "tags": [
-        "Impresión 3D",
-        "Evidencia aplicada"
-      ],
-      "title_es": "Independencia de ingeniería: dispositivos de asistencia para un dispositivo de asistencia que permite la autogestión del dispositivo de asistencia ventricular izquierdo con una sola mano",
-      "summary_es": "Publicación científica indexada en Europe PMC / PubMed. Tipo: Journal Article."
-    },
-    {
       "id": "e0e9b52a0fdb",
       "title": "Parent/Caregiver Perspectives on the Healthcare Decision-Making Involvement of Young People With Intellectual Disability: A Qualitative Study",
       "summary": "Background Young people with intellectual disability often have complex healthcare needs. Parent/caregivers can enhance their child's involvement in healthcare decision-making to improve treatment adherence and health outcomes. Healthcare decision-making is embedded within health literacy skillsets, and for people with intellectual disability additional…",
@@ -2124,6 +2104,26 @@
       ],
       "title_es": "EEG-FM-Compass: progreso, evaluación comparativa y direcciones futuras para los modelos básicos de EEG",
       "summary_es": "Los modelos básicos (FM) de electroencefalografía (EEG) han surgido recientemente como un paradigma prometedor para las interfaces cerebro-computadora, con el objetivo de aprender representaciones neuronales transferibles a partir de grabaciones heterogéneas a gran escala. A pesar del rápido progreso, aún falta una comparación justa y completa de los EEG FM existentes, debido…"
+    },
+    {
+      "id": "b5132db76771",
+      "title": "Intervention outcomes of children with non-degenerative dystonia and associated hyperkinetic movement disorders: A scoping review",
+      "summary": "Aim To identify the outcomes reported in published studies of intervention approaches used with non-degenerative childhood hyperkinetic movement disorders, including dystonia, dyskinesia, hypertonia, athetosis, chorea, cerebral palsy, involuntary movement, and kernicterus, and map them to the International Classification of Functioning, Disability and…",
+      "source": "PubMed / Europe PMC",
+      "authors": "Gimeno H, Scott H, Sanchez RM, Doohan A, Chugh D, Harvey A, Stewart K, Rosenbaum P, Stynes G, Edwards K, Knighting K.",
+      "date": "2026-06-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42324642/",
+      "category": "Grandes Necesidades de Apoyo",
+      "language": "en",
+      "type": "cientifico",
+      "tags": [
+        "PubMed / Europe PMC",
+        "Tecnología de apoyo",
+        "Revisión",
+        "Acceso abierto"
+      ],
+      "title_es": "Resultados de la intervención en niños con distonía no degenerativa y trastornos del movimiento hipercinético asociados: una revisión del alcance",
+      "summary_es": "Objetivo Identificar los resultados informados en estudios publicados sobre enfoques de intervención utilizados con trastornos del movimiento hipercinético infantil no degenerativos, incluida la distonía, la discinesia, la hipertonía, la atetosis, la corea, la parálisis cerebral, el movimiento involuntario y el kernicterus, y asignarlos a la Clasificación Internacional del…"
     }
   ]
 }
