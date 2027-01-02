@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:29:17Z",
+  "updated_at": "2027-01-02T14:11:07Z",
   "stats": {
     "total": 120,
     "Evidencia en Fisioterapia": 32,
@@ -8,6 +8,77 @@
     "IA, Agentes y Casos Prácticos": 32
   },
   "items": [
+    {
+      "id": "3d0002a72fc2",
+      "title": "Un universitario con discapacidad visual emprende un negocio de impresión 3D para ayudar a personas ciegas",
+      "summary": "Artículo publicado en Rti 中央廣播電臺. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Rti 中央廣播電臺",
+      "authors": "",
+      "date": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41NXpVaXkxT3pTRlNiY25lbUpkbG5HaF9UYWUxdzJmaFJTb3ItTlN4ZU5pVmFBQWxVLWthWmQ0N2lJSDJpNXdaOWtYRTdXRGNxdjRJQUxrS200aGhW?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
+    },
+    {
+      "id": "4a302b3a2629",
+      "title": "The Claude Code Starter Kit for 2027: Skills, Hooks and MCP Servers Worth Installing",
+      "summary": "Artículo publicado en KDnuggets. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "KDnuggets",
+      "authors": "",
+      "date": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUzloUmxhdW1MV0JqQkJRTUgydmlUS2dVUFRITnI1Rmh0TUNmZG9xZlJEMEFIa3JUbnRwN3hac2RYMG9IQnpRT0FXSF90bGJvT1h1YVBxbzYxZUNVNER2UWJ1cE5DejdMbGROaXhjQVRQbFFXdzdNOVdQa2FESnNtOUN1cVRvTFplQl9fU296QWFjTWREdTdMSDM1dmpzU0hUX3hpbU5kSDRkS1Jl?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "El kit de inicio de Claude Code para 2027: habilidades, ganchos y servidores MCP que vale la pena instalar",
+      "summary_es": "Artículo publicado en KDnuggets. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "834273bd4f9c",
+      "title": "No more trivial problems",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming …",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2027-01-02",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "No más problemas triviales",
+      "summary_es": "Solía ​​bromear diciendo que si un programador decía que algo era \"trivial\", significaba que sabía cómo construirlo, y \"no trivial\" significaba que no sabía cómo construirlo. Lamentablemente, esa broma ya no funciona tan bien, porque los modelos de imaginación hacen que casi todo sea \"trivial\" según esa definición. Etiquetas: programación…"
+    },
+    {
+      "id": "b0d58e160572",
+      "title": "Fake Chrome Update, Claude Code Access Theft, and Other Cybersecurity Events",
+      "summary": "Artículo publicado en ForkLog. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "ForkLog",
+      "authors": "",
+      "date": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTENDOGtFcXZ2X2h0aHZBX3hjVkJYRy0wLUVnTmZucVFBTGtfLUJiNXFrV0JwSThRbm11WHBuOFMtTnhtZ3NqSV80MU00UXR0LWJ2dUxqc2VQQ2kwNkU5a09oOXJBQzZkWGduVDBNYlFodklpODdZSHBNYm96alIyYlJ0dl9qTmZDRGwxVTFIbFlkRDh5S0FEc19TTjBpWnc?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Actualización falsa de Chrome, robo de acceso al código Claude y otros eventos de ciberseguridad",
+      "summary_es": "Artículo publicado en ForkLog. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
     {
       "id": "0c0c2a71d4b7",
       "title": "We Need to Find New Paths Together: A Qualitative Study Exploring the Experiences of Mothers of Children With Cerebral Palsy With Limited Self-Mobility",
@@ -246,6 +317,24 @@
       "summary_es": "La asociación entre el desarrollo motor y la interacción entre el cuidador y el niño es fundamental para el desarrollo temprano; Las habilidades motoras apoyan la exploración del entorno por parte de los niños y las acciones de los cuidadores cambian con la adquisición de nuevos hitos motores. Aunque los estudios empíricos sugieren que la interacción puede contribuir al…"
     },
     {
+      "id": "813fd50ef578",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "summary": "Artículo publicado en The Hacker News. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "The Hacker News",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzdXR3ZvaERKek5hYkRmLTlkeHhxakdIaldnNGY0eERzeDN6d09vU2JGQzZqUkpZY0xDVy1rMFdaSHg2VGtGNUR2MDhVRnNiUFRobXNBZEU3THVweFRqMWFfR28zbFB0YllwcDhxVjlBcXpqSTlfaVBzajdCbF9qRA?oc=5",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude / GPT / Gemini",
+        "Agentes"
+      ],
+      "title_es": "Anthropic admite haber compartido títulos de Claude Chat con una empresa de detección de fraude durante dos años y medio",
+      "summary_es": "Artículo publicado en The Hacker News. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
       "id": "93a6ffc34f5f",
       "title": "AI Agents Beat Minecraft: Two of Five Survive",
       "summary": "Artículo publicado en Technology Org. Pulsa en «Abrir fuente original» para leer el contenido completo.",
@@ -262,6 +351,25 @@
       ],
       "title_es": "Agentes de IA vencen a Minecraft: dos de cinco sobreviven",
       "summary_es": "Artículo publicado en Technology Org. Pulsa en «Abrir fuente original» para leer el contenido completo."
+    },
+    {
+      "id": "733f5e6a42df",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer…",
+      "source": "Simon Willison · IA Práctica",
+      "authors": "",
+      "date": "2027-01-01",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "category": "IA, Agentes y Casos Prácticos",
+      "language": "en",
+      "type": "guia_ia",
+      "tags": [
+        "Claude",
+        "Agentes",
+        "Casos prácticos"
+      ],
+      "title_es": "2026 en LLM: el año de las herramientas en bucle",
+      "summary_es": "2026 fue un año extraordinario para los LLM. Los laboratorios de IA encontraron un modelo de negocio que le valió a Anthropic una oferta pública inicial de un billón de dólares. Los agentes son una categoría útil de software ahora. La práctica del desarrollo de software se ha transformado hasta dejarla casi irreconocible: decir que el 95% de su código fue escrito por IA ya no…"
     },
     {
       "id": "c493095d295e",
@@ -670,77 +778,6 @@
       "summary_es": "Artículo publicado en Demand Gen Report. Pulsa en «Abrir fuente original» para leer el contenido completo."
     },
     {
-      "id": "83ceb1d63232",
-      "title": "Google jubila a Gemini 3.8 Flash y presenta Gemini 4 Hydrogen",
-      "summary": "Artículo publicado en Blogthinkbig.com. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Blogthinkbig.com",
-      "authors": "",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTUJJZUV0X2pnNHVTcnY1WDhMcVBKbXZkdXdlTkJRTTdMYzNFSjFJOTBoZmh0aEFUcTlXSWlNX2dOa3pnT0toR0pxZzFaaGJTNi1id0NvemE2c01NbGdsc1dUdTA5QzFpUzYxZ0ZybVRNLXZnLWZ1c3J4bWRxd3k2eEV2SFpJLUtYanc?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
-    },
-    {
-      "id": "8009786098c5",
-      "title": "Datasette video advent calendar retrospective",
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big…",
-      "source": "Simon Willison · IA Práctica",
-      "authors": "",
-      "date": "2026-12-29",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude",
-        "Agentes",
-        "Casos prácticos"
-      ],
-      "title_es": "Retrospectiva del calendario de adviento en vídeo de Datasette",
-      "summary_es": "Del 1 al 25 de diciembre publiqué un breve video diario que ilustra una de las características que agregamos al ecosistema de herramientas de Datasette a lo largo de 2026. Grabé 22 de estos videos y Alex García hizo los otros 3. Aquí hay una retrospectiva del proyecto del calendario de adviento de Datasette. Objetivos del proyecto Grande..."
-    },
-    {
-      "id": "b0bb3516dfc6",
-      "title": "Claude update allowed it to collect information about your computer",
-      "summary": "Artículo publicado en The Independent. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "The Independent",
-      "authors": "",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEZYNldtQU5obkZaQnZTWjRLMDF2VTZXaUs0YmIyVmdJQzFEejhtX0otOFJxVDYwbEgxdjl1NmE4QkF0WjZzVGNjRG4zYlNaMlRNM2pyYmRQd18wOEtIVnplTkVDbWt6Z3ZxNm12TnR2V2hXQUk1Z0dNeEpiQ2ctQ3ZFVkNuTVhLSFlMdDhOVQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "guia_ia",
-      "tags": [
-        "Claude / GPT / Gemini",
-        "Agentes"
-      ],
-      "title_es": "La actualización de Claude le permitió recopilar información sobre su computadora",
-      "summary_es": "Artículo publicado en The Independent. Pulsa en «Abrir fuente original» para leer el contenido completo."
-    },
-    {
-      "id": "c5d8c94ebbf9",
-      "title": "60 of our biggest announcements in 2026",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "source": "Google AI Blog",
-      "authors": "",
-      "date": "2026-12-29",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "en",
-      "type": "noticia",
-      "tags": [
-        "Gemini",
-        "Google AI"
-      ],
-      "title_es": "60 de nuestros anuncios más importantes en 2026",
-      "summary_es": "Un cronograma mes a mes de 60 de nuestros principales lanzamientos de IA de Google en 2026, incluidos Gemini 4, Gemini Omni, Pixel 11 y más."
-    },
-    {
       "id": "c1a658eb0ae5",
       "title": "Patient-Specific Instrumentation-Assisted Distal Femoral Extension Osteotomy With Concomitant Patellar Tendon Advancement for Fixed Knee Flexion Contracture in a Child With Cerebral Palsy and Crouch Gait: A Case Report",
       "summary": "Patient-specific instrumentation can help execute planned multiplanar distal femoral correction in a child with cerebral palsy. When distal femoral extension osteotomy is combined with patellar tendon advancement, patellar height, extensor-mechanism protection, and rehabilitation-related complications require careful attention. This single case does not…",
@@ -757,22 +794,6 @@
       ],
       "title_es": "Osteotomía de extensión femoral distal asistida por instrumentación específica del paciente con avance concomitante del tendón rotuliano para contractura fija en flexión de rodilla en un niño con parálisis cerebral y marcha agachada: informe de un caso",
       "summary_es": "La instrumentación específica del paciente puede ayudar a ejecutar la corrección femoral distal multiplanar planificada en un niño con parálisis cerebral. Cuando la osteotomía de extensión femoral distal se combina con el avance del tendón rotuliano, la altura rotuliana, la protección del mecanismo extensor y las complicaciones relacionadas con la rehabilitación requieren…"
-    },
-    {
-      "id": "c3d74ad862e7",
-      "title": "Muse, Claude y Codex: la IA reescribió la seguridad en 2026",
-      "summary": "Artículo publicado en El Ecosistema Startup. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "El Ecosistema Startup",
-      "authors": "",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMWJta3R6N3Y5ejNVc2JEcXc0dndSZndnQWZuUWVmTmJ0cXRscjVic0NmeU55UzlfWXRlMG5HWFZrdlpzZHlhWmZZN0FQdWNsUEZ1NzRVT0Z3X0tmYWZjdkJkaDNmc1ZEdFIyVTlVNEJCQnV6ZDkzSVVYMEItZ0ptTFVKWEZvTlctUkh2LVotdmFzUQ?oc=5",
-      "category": "IA, Agentes y Casos Prácticos",
-      "language": "es",
-      "type": "guia_ia",
-      "tags": [
-        "IA práctica",
-        "Agentes"
-      ]
     },
     {
       "id": "a535c2b43a91",
@@ -876,6 +897,22 @@
       ],
       "title_es": "Una década después de la epidemia de Zika: los adolescentes con síndrome congénito de Zika necesitan participación, no sólo supervivencia",
       "summary_es": "Publicación científica indexada en Europe PMC / PubMed. Tipo: Letter."
+    },
+    {
+      "id": "a2a15f5658c7",
+      "title": "8ª Muestra de productos de apoyo de bajo coste",
+      "summary": "Artículo publicado en Universidad de Burgos. Pulsa en «Abrir fuente original» para leer el contenido completo.",
+      "source": "Universidad de Burgos",
+      "authors": "",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JTDIwdzFlRm9BQUlGWmRvZnNETUFoSTBiWDdIVndsc0hwaDhNdS10QTg5eWJuRF8xekVFT3RlbWlHbXNQbFI1MXc1MnYtc3FVT3pLcUR0VUFIMUVjTlBseGtRSkJXTHZWR0hzU3d2T1RJdklZd2lnVTJuOWM?oc=5",
+      "category": "Impresión 3D y Ayudas Técnicas",
+      "language": "es",
+      "type": "recurso_3d",
+      "tags": [
+        "Impresión 3D",
+        "Bajo coste"
+      ]
     },
     {
       "id": "2933dba36c85",
@@ -1049,22 +1086,6 @@
       ],
       "title_es": "Las propiedades pasivas y activas de las miofibrillas semitendinosas de pacientes con parálisis cerebral espástica: resultados preliminares",
       "summary_es": "Los objetivos de este estudio fueron (i) comparar la mecánica de las miofibrillas pasivas y activas del músculo semitendinoso (ST) de niños con parálisis cerebral espástica (PC) y el músculo vasto lateral (VL) de adultos sanos, y (ii) determinar si las inyecciones de toxina botulínica tipo A (BTX-A) afectan la función pasiva de los sarcómeros. Biopsias ST de…"
-    },
-    {
-      "id": "a2a15f5658c7",
-      "title": "8ª Muestra de productos de apoyo de bajo coste",
-      "summary": "Artículo publicado en Universidad de Burgos. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "Universidad de Burgos",
-      "authors": "",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JTDIwdzFlRm9BQUlGWmRvZnNETUFoSTBiWDdIVndsc0hwaDhNdS10QTg5eWJuRF8xekVFT3RlbWlHbXNQbFI1MXc1MnYtc3FVT3pLcUR0VUFIMUVjTlBseGtRSkJXTHZWR0hzU3d2T1RJdklZd2lnVTJuOWM?oc=5",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "es",
-      "type": "recurso_3d",
-      "tags": [
-        "Impresión 3D",
-        "Bajo coste"
-      ]
     },
     {
       "id": "5549048c87f0",
@@ -2048,22 +2069,6 @@
       "tags": [
         "Grandes apoyos",
         "Participación"
-      ]
-    },
-    {
-      "id": "036a28ee5975",
-      "title": "Impresión 3D de productos de apoyo al servicio de las personas con discapacidad",
-      "summary": "Artículo publicado en esmartcity. Pulsa en «Abrir fuente original» para leer el contenido completo.",
-      "source": "esmartcity",
-      "authors": "",
-      "date": "2026-08-26",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdHdxdUJwUGpLdEFiSmFpYWJIazFfOUZWV3J4Y3B0SGcyWWFfWEcwWXNLUFNYU2JpSFpsWkU2RnVqdGNOb1phc3RPckxnNHBtMEV3MDNfeHhJcmp6eXh0cjFaM1ZVcmxSU0IxMWUtOEVsaUxIdGMwMXVxN0dTNWNoSDVOck1YU1lBZFFYVmNXczRhT0l5VDBIVWpRb1BuRTRH?oc=5",
-      "category": "Impresión 3D y Ayudas Técnicas",
-      "language": "es",
-      "type": "recurso_3d",
-      "tags": [
-        "Impresión 3D",
-        "Bajo coste"
       ]
     },
     {
